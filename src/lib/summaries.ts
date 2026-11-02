@@ -26,6 +26,9 @@ const TOPIC_SUMMARY_FILES: Record<string, string> = {
   // Movement of Substances (Pure Biology + Combined Science share the sheet)
   "2db5a461-038c-4b10-aba6-45adb651657f": "movement-of-substances.png",
   "f13eeb66-e051-4b81-ad69-e632cf4cd5ed": "movement-of-substances.png",
+  // Experimental Chemistry (Pure Chemistry + Combined Science share the sheet)
+  "26c35d55-6e0e-41ce-af41-f8b1801a57f2": "experimental-chemistry.png",
+  "8415b89f-def2-4bec-b2a1-fcdc943d1612": "experimental-chemistry.png",
 };
 
 /**
@@ -42,6 +45,15 @@ const TOPIC_SUMMARY_PDF_PAGES: Record<string, string[]> = {
   "f10538b5-b552-494b-b3da-aa3ef6e2f459": [
     "nutrition-in-humans-p1.png",
     "nutrition-in-humans-p2.png",
+  ],
+  // Experimental Chemistry — two A4 pages (shared by both syllabuses).
+  "26c35d55-6e0e-41ce-af41-f8b1801a57f2": [
+    "experimental-chemistry-p1.png",
+    "experimental-chemistry-p2.png",
+  ],
+  "8415b89f-def2-4bec-b2a1-fcdc943d1612": [
+    "experimental-chemistry-p1.png",
+    "experimental-chemistry-p2.png",
   ],
 };
 

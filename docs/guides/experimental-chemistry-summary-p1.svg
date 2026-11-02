@@ -1,0 +1,50 @@
+<svg viewBox="0 0 1000 1414" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs>
+ <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#1d2430" flood-opacity="0.08"/></filter>
+ <marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M4 0 L1 4 L4 8 M4 0 L7 4 L4 8" fill="none" stroke="#5e6673" stroke-width="1.2"/></marker>
+ <style>
+  .card{fill:#ffffff;stroke:#e7e7ee;stroke-width:1.2;filter:url(#soft)}
+  .sect{font-size:22px;font-weight:800;fill:#1d2430}
+  .sub{font-size:12.5px;font-weight:700;fill:#5e6673;letter-spacing:1px}
+ </style>
+</defs>
+<rect width="1000" height="1414" fill="#f7f7fb"/>
+
+<text x="40" y="66" font-size="38" font-weight="800" fill="#1d2430">Experimental Chemistry</text>
+<rect x="40" y="82" width="246" height="30" rx="15" fill="#eeeefb"/>
+<text x="56" y="103" font-size="13.5" font-weight="700" fill="#5b5bd6" letter-spacing="1.4">CHEMISTRY · AT A GLANCE</text>
+<text x="960" y="70" text-anchor="end" font-size="15" font-weight="600" fill="#5e6673">G3 Chemistry · summary · 1 of 2</text>
+
+<rect x="40" y="140" width="920" height="316" rx="20" class="card"/><rect x="40" y="140" width="6" height="316" rx="3" fill="#5b5bd6"/><text x="70" y="180" class="sect">Measuring apparatus</text><text x="70" y="202" class="sub">PICK THE RIGHT TOOL</text>
+<text x="70" y="236" font-size="13" font-weight="800" fill="#5e6673">Measure</text><text x="370" y="236" font-size="13" font-weight="800" fill="#5e6673">Apparatus</text><text x="710" y="236" font-size="13" font-weight="800" fill="#5e6673">Note</text>
+<line x1="70" y1="244" x2="930" y2="244" stroke="#e4e8f1" stroke-width="1.4"/>
+<text x="70" y="272" font-size="13" font-weight="800" fill="#1d2430">Time</text><text x="370" y="272" font-size="13" font-weight="800" fill="#1d2430">stopwatch</text><text x="710" y="272" font-size="13" font-weight="800" fill="#1d2430"></text>
+<text x="70" y="300" font-size="13" font-weight="800" fill="#1d2430">Temperature</text><text x="370" y="300" font-size="13" font-weight="800" fill="#1d2430">thermometer</text><text x="710" y="300" font-size="13" font-weight="800" fill="#1d2430"></text>
+<text x="70" y="328" font-size="13" font-weight="800" fill="#1d2430">Mass</text><text x="370" y="328" font-size="13" font-weight="800" fill="#1d2430">balance</text><text x="710" y="328" font-size="13" font-weight="800" fill="#1d2430"></text>
+<text x="70" y="356" font-size="13" font-weight="800" fill="#1d2430">Volume of liquid (rough)</text><text x="370" y="356" font-size="13" font-weight="800" fill="#1d2430">measuring cylinder</text><text x="710" y="356" font-size="13" font-weight="800" fill="#1d2430">least accurate</text>
+<text x="70" y="384" font-size="13" font-weight="800" fill="#1d2430">Fixed volume of liquid</text><text x="370" y="384" font-size="13" font-weight="800" fill="#1d2430">pipette</text><text x="710" y="384" font-size="13" font-weight="800" fill="#1d2430">one fixed volume</text>
+<text x="70" y="412" font-size="13" font-weight="800" fill="#1d2430">Any accurate volume</text><text x="370" y="412" font-size="13" font-weight="800" fill="#1d2430">burette</text><text x="710" y="412" font-size="13" font-weight="800" fill="#1d2430">titrations</text>
+<rect x="70" y="424" width="860" height="22" rx="8" fill="#eeeefb"/><text x="84" y="439.5" font-size="12.5" font-weight="700" fill="#3b3b86">Accuracy: pipette and burette are more accurate than a measuring cylinder.</text>
+
+<rect x="40" y="476" width="920" height="300" rx="20" class="card"/><rect x="40" y="476" width="6" height="300" rx="3" fill="#5b5bd6"/><text x="70" y="516" class="sect">Drying a gas</text><text x="70" y="538" class="sub">PASS IT THROUGH A DRYING AGENT</text>
+<text x="70" y="572" font-size="13" font-weight="800" fill="#5e6673">Drying agent</text><text x="390" y="572" font-size="13" font-weight="800" fill="#5e6673">Dries</text><text x="690" y="572" font-size="13" font-weight="800" fill="#5e6673">Cannot dry</text>
+<line x1="70" y1="580" x2="930" y2="580" stroke="#e4e8f1" stroke-width="1.4"/>
+<text x="70" y="608" font-size="13" font-weight="800" fill="#1d2430">concentrated sulfuric acid</text><text x="390" y="608" font-size="13" font-weight="800" fill="#1d2430">acidic + neutral gases</text><text x="690" y="608" font-size="13" font-weight="800" fill="#1d2430">ammonia</text>
+<text x="70" y="636" font-size="13" font-weight="800" fill="#1d2430">fused calcium chloride</text><text x="390" y="636" font-size="13" font-weight="800" fill="#1d2430">most gases</text><text x="690" y="636" font-size="13" font-weight="800" fill="#1d2430">ammonia</text>
+<text x="70" y="664" font-size="13" font-weight="800" fill="#1d2430">calcium oxide</text><text x="390" y="664" font-size="13" font-weight="800" fill="#1d2430">neutral + basic gases</text><text x="690" y="664" font-size="13" font-weight="800" fill="#1d2430">acidic gases</text>
+<rect x="70" y="676" width="860" height="30" rx="8" fill="#fff3bf"/><text x="84" y="695.5" font-size="13" font-weight="700" fill="#6b5300">Exam catch: ammonia is the awkward one. Only calcium oxide can dry ammonia.</text>
+<rect x="70" y="714" width="860" height="26" rx="8" fill="#eeeefb"/><text x="84" y="731.5" font-size="12.5" font-weight="700" fill="#3b3b86">Calcium oxide cannot dry acidic gases (carbon dioxide, sulfur dioxide, hydrogen chloride).</text>
+
+<rect x="40" y="796" width="920" height="340" rx="20" class="card"/><rect x="40" y="796" width="6" height="340" rx="3" fill="#5b5bd6"/><text x="70" y="836" class="sect">Collecting a gas</text><text x="70" y="858" class="sub">CHOOSE BY SOLUBILITY AND DENSITY</text>
+<rect x="90" y="990" width="160" height="48" rx="5" fill="#cfe0f3" stroke="#1d2430" stroke-width="2.5"/><path d="M 138 1022 L 138 912 L 202 912 L 202 1022" fill="none" stroke="#1d2430" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><rect x="141" y="992" width="58" height="30" fill="#cfe0f3"/><path d="M 100 968 L 100 1022 L 164 1022" fill="none" stroke="#1d2430" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="166" cy="1000" r="4" fill="#ffffff" stroke="#1d2430" stroke-width="1"/><circle cx="180" cy="984" r="3.5" fill="#ffffff" stroke="#1d2430" stroke-width="1"/><text x="170" y="1064" font-size="13" font-weight="800" fill="#1d2430" text-anchor="middle">Insoluble gas</text><text x="170" y="1082" font-size="11.5" font-weight="500" fill="#5e6673" text-anchor="middle">e.g. hydrogen, oxygen</text>
+<path d="M 468 912 L 468 1022 L 532 1022 L 532 912" fill="none" stroke="#1d2430" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 438 894 L 500 894 L 500 994" fill="none" stroke="#1d2430" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 500 996 l -8 -14 M 500 996 l 8 -14" stroke="#5b5bd6" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="500" y="1064" font-size="13" font-weight="800" fill="#1d2430" text-anchor="middle">Denser than air</text><text x="500" y="1082" font-size="11.5" font-weight="500" fill="#5e6673" text-anchor="middle">e.g. carbon dioxide</text>
+<path d="M 798 1022 L 798 912 L 862 912 L 862 1022" fill="none" stroke="#1d2430" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 768 1042 L 830 1042 L 830 944" fill="none" stroke="#1d2430" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 830 944 l -8 14 M 830 944 l 8 14" stroke="#5b5bd6" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="830" y="1064" font-size="13" font-weight="800" fill="#1d2430" text-anchor="middle">Less dense than air</text><text x="830" y="1082" font-size="11.5" font-weight="500" fill="#5e6673" text-anchor="middle">e.g. ammonia</text>
+<rect x="70" y="1092" width="860" height="30" rx="8" fill="#eeeefb"/><text x="84" y="1111.5" font-size="12.5" font-weight="700" fill="#3b3b86">A very soluble gas cannot be collected over water: collect it by displacement of air instead.</text>
+
+<rect x="40" y="1156" width="920" height="200" rx="20" class="card"/><rect x="40" y="1156" width="6" height="200" rx="3" fill="#5b5bd6"/><text x="70" y="1196" class="sect">Following the rate of a reaction</text><text x="70" y="1218" class="sub">WHEN A GAS IS GIVEN OFF</text>
+<text x="84" y="1256" font-size="15" font-weight="800" fill="#1d2430" text-anchor="start">Volume of gas vs time</text>
+<text x="84" y="1278" font-size="12.5" font-weight="500" fill="#5e6673" text-anchor="start">gas syringe (or measuring cylinder over water) + stopwatch</text>
+<text x="540" y="1256" font-size="15" font-weight="800" fill="#1d2430" text-anchor="start">Loss of mass vs time</text>
+<text x="540" y="1278" font-size="12.5" font-weight="500" fill="#5e6673" text-anchor="start">balance: the flask gets lighter as gas escapes</text>
+
+</svg>

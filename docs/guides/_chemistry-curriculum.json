@@ -1,0 +1,1557 @@
+[
+  {
+    "id": "794b1077-34a4-4beb-9de6-9e068b95dd28",
+    "name": "Chemistry",
+    "topics": [
+      {
+        "id": "26c35d55-6e0e-41ce-af41-f8b1801a57f2",
+        "name": "Experimental Chemistry",
+        "subtopics": [
+          {
+            "id": "b747c387-49b1-49ee-83f6-b31feae0d99c",
+            "name": "Experimental Design",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "e57dff0c-ea57-455a-b696-426b8b3cad8f",
+                "code": "1.1a",
+                "statement": "name appropriate apparatus for the measurement of time, temperature, mass and volume; including burettes, pipettes, measuring cylinders and gas syringes",
+                "frequency_score": 3
+              },
+              {
+                "id": "be96e092-554a-4578-9451-e36d7f97ddb4",
+                "code": "1.1b",
+                "statement": "suggest suitable apparatus, given relevant information, for a variety of simple experiments, including drying and collection of gases and measurement of rates of reaction (drying agents will be limited to calcium oxide, concentrated sulfuric acid and fused calcium chloride).",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "beae9d01-137d-43e7-ae84-2c80d06cff64",
+            "name": "Methods of Purification and Analysis",
+            "sort_order": 1,
+            "learning_outcomes": [
+              {
+                "id": "52c7f88f-fa12-4066-81b0-2ce68305c846",
+                "code": "1.2a",
+                "statement": "describe methods of separation and purification for the components of mixtures, to include: (i) use of a suitable solvent, filtration and crystallisation or evaporation (ii) sublimation (iii) distillation and fractional distillation (see also 11.1(b)) (iv) use of a separating funnel (v) paper chromatography",
+                "frequency_score": 3
+              },
+              {
+                "id": "e04c1cda-bcb7-4226-b52b-87603a96551b",
+                "code": "1.2b",
+                "statement": "suggest suitable separation and purification methods, given information about the substances involved in the following types of mixtures: (i) solid-solid (ii) solid-liquid (iii) liquid-liquid (miscible and immiscible)",
+                "frequency_score": 3
+              },
+              {
+                "id": "76f0df35-e724-4eb2-bd75-e3359320337e",
+                "code": "1.2c",
+                "statement": "interpret paper chromatograms including comparison with 'known' samples and the use of Rf values",
+                "frequency_score": 3
+              },
+              {
+                "id": "c6db2d03-fb7d-4329-9324-4ca0e3722881",
+                "code": "1.2d",
+                "statement": "explain the need to use locating agents in the chromatography of colourless compounds (knowledge of specific locating agents is not required)",
+                "frequency_score": 3
+              },
+              {
+                "id": "6b762c6c-90e6-4e92-bbb7-5cc1e1139ffe",
+                "code": "1.2e",
+                "statement": "deduce from given melting point and boiling point data the identities of substances and their purity",
+                "frequency_score": 3
+              },
+              {
+                "id": "897af58c-0d2f-4735-9f21-e7efc775ad7a",
+                "code": "1.2f",
+                "statement": "explain the importance of measuring the purity in substances used in everyday life, e.g. foodstuffs and drugs.",
+                "frequency_score": 3
+              }
+            ]
+          }
+        ],
+        "sort_order": 0
+      },
+      {
+        "id": "c9482c5f-adba-4462-a187-2be23f7a33b3",
+        "name": "The Particulate Nature of Matter",
+        "subtopics": [
+          {
+            "id": "44d11a31-15f8-4868-95d5-4f003439f80b",
+            "name": "Kinetic Particle Theory",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "1a91c4a7-cf04-4782-90e3-272ca1f93875",
+                "code": "2.1a",
+                "statement": "describe the solid, liquid and gaseous states of matter and explain their interconversion in terms of the kinetic particle theory and of the energy changes involved",
+                "frequency_score": 3
+              },
+              {
+                "id": "49677c46-e1fe-4c5f-afbd-6e672922bb2d",
+                "code": "2.1b",
+                "statement": "describe and explain evidence for the movement of particles in liquids and gases (the treatment of Brownian motion is not required)",
+                "frequency_score": 3
+              },
+              {
+                "id": "a8c2080b-22a1-45fe-aee3-63cb1d9dc4df",
+                "code": "2.1c",
+                "statement": "explain everyday effects of diffusion in terms of particles, e.g. the spread of perfumes and cooking aromas; tea and coffee grains in water",
+                "frequency_score": 3
+              },
+              {
+                "id": "0b33a6bc-16ba-4ee8-af6f-fa7f48d00606",
+                "code": "2.1d",
+                "statement": "state qualitatively the effect of molecular mass on the rate of diffusion and explain the dependence of rate of diffusion on temperature.",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "81dba7d5-e2f0-428c-8b21-ba20c6497ed1",
+            "name": "Atomic Structure",
+            "sort_order": 1,
+            "learning_outcomes": [
+              {
+                "id": "2dc25b33-1688-4fe0-9ee2-7c10cdb17406",
+                "code": "2.2a",
+                "statement": "state the relative charges and approximate relative masses of a proton, a neutron and an electron",
+                "frequency_score": 3
+              },
+              {
+                "id": "29defd8f-a7a8-4ec9-ba17-08c17c37fb97",
+                "code": "2.2b",
+                "statement": "describe, with the aid of diagrams, the structure of an atom as consisting of protons and neutrons (nucleons) in the nucleus and electrons arranged in shells (energy levels) (knowledge of s, p, d and f classification is not required; a copy of the Periodic Table will be available in Papers 1 and 2)",
+                "frequency_score": 3
+              },
+              {
+                "id": "12dcdd4b-b5cb-45b7-a47f-6545d73e55c0",
+                "code": "2.2c",
+                "statement": "define proton (atomic) number and nucleon (mass) number",
+                "frequency_score": 3
+              },
+              {
+                "id": "5c8e8222-8a9d-4aa4-8a48-5448b2f4297a",
+                "code": "2.2d",
+                "statement": "interpret and use nuclide notations such as $\\ce{^{12}_{6}C}$",
+                "frequency_score": 3
+              },
+              {
+                "id": "306ee1c3-139a-4783-bc1d-3e026bef5a3e",
+                "code": "2.2e",
+                "statement": "define the term isotopes",
+                "frequency_score": 3
+              },
+              {
+                "id": "6b9a5e20-7f72-4359-a86a-ca98b256e0c4",
+                "code": "2.2f",
+                "statement": "deduce the numbers of protons, neutrons and electrons in atoms and ions given proton and nucleon numbers.",
+                "frequency_score": 3
+              }
+            ]
+          }
+        ],
+        "sort_order": 1
+      },
+      {
+        "id": "d6733975-5b2f-4690-b3ac-97f7a1911a9e",
+        "name": "Chemical Bonding and Structure",
+        "subtopics": [
+          {
+            "id": "8085dddc-b460-4e7a-8cf9-1e7905ac1780",
+            "name": "Ionic Bonding",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "388f203c-9515-4eb8-bdc8-4a3f798e1e9d",
+                "code": "3.1a",
+                "statement": "describe the formation of ions by electron loss/gain and that these ions usually have the electronic configuration of a noble gas",
+                "frequency_score": 3
+              },
+              {
+                "id": "e88c5095-fa9d-4d21-83c3-6f9100f0b606",
+                "code": "3.1b",
+                "statement": "describe, including the use of 'dot-and-cross' diagrams, the formation of ionic bonds between metals and non-metals, e.g. $\\ce{NaCl}$; $\\ce{MgCl2}$",
+                "frequency_score": 3
+              },
+              {
+                "id": "8fa92772-35cc-4e28-b1da-3e8c167fd4d4",
+                "code": "3.1c",
+                "statement": "state that ionic materials contain a giant lattice in which the ions are held by electrostatic attraction, e.g. $\\ce{NaCl}$ (candidates will not be required to draw diagrams of ionic lattices)",
+                "frequency_score": 3
+              },
+              {
+                "id": "2dadaf94-bee1-43c1-8b30-a962260feb8e",
+                "code": "3.1d",
+                "statement": "relate the physical properties (including electrical property) of ionic compounds to their lattice structure (see also 3.4(g)).",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "dd3f7180-1677-45b7-8836-348b251fd658",
+            "name": "Covalent Bonding",
+            "sort_order": 1,
+            "learning_outcomes": [
+              {
+                "id": "36f67fc3-da16-4b6f-a404-0a79107a3216",
+                "code": "3.2a",
+                "statement": "describe the formation of a covalent bond by the sharing of a pair of electrons and that the atoms in the molecules usually have the electronic configuration of a noble gas",
+                "frequency_score": 3
+              },
+              {
+                "id": "443db908-1483-4faa-bfad-67266db3ff73",
+                "code": "3.2b",
+                "statement": "describe, using 'dot-and-cross' diagrams, the formation of covalent bonds between non-metallic elements, e.g. $\\ce{H2}$; $\\ce{O2}$; $\\ce{H2O}$; $\\ce{CH4}$; $\\ce{CO2}$",
+                "frequency_score": 3
+              },
+              {
+                "id": "696aae62-2e62-4e01-bf25-b3de60ad9425",
+                "code": "3.2c",
+                "statement": "deduce the arrangement of electrons in other covalent molecules",
+                "frequency_score": 3
+              },
+              {
+                "id": "991ed7b1-4140-4509-8659-e356e66061ac",
+                "code": "3.2d",
+                "statement": "relate the physical properties (including electrical property) of covalent substances to their structure and bonding (see also 3.4(g)).",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "91e33463-48e2-40e1-857b-aac6091788fc",
+            "name": "Metallic Bonding",
+            "sort_order": 2,
+            "learning_outcomes": [
+              {
+                "id": "cdea2993-798c-45f0-a373-2d778ee7262d",
+                "code": "3.3a",
+                "statement": "describe metals as a lattice of positive ions in a 'sea of electrons'",
+                "frequency_score": 3
+              },
+              {
+                "id": "8d39a3e2-a286-4027-84a0-97b52018b478",
+                "code": "3.3b",
+                "statement": "describe the general physical properties of metals as solids having high melting and boiling points, malleable, good conductors of heat and electricity in terms of their structure (see also 3.4(g)).",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "26676e4a-347c-4144-9a1a-eb11bbe91b54",
+            "name": "Structure and Properties of Materials",
+            "sort_order": 3,
+            "learning_outcomes": [
+              {
+                "id": "e91219d2-e905-46c6-8920-737122bf3c04",
+                "code": "3.4a",
+                "statement": "describe the differences between elements, compounds and mixtures",
+                "frequency_score": 3
+              },
+              {
+                "id": "af85288d-fd96-42db-bb74-1666cb601130",
+                "code": "3.4b",
+                "statement": "describe an alloy as a mixture of a metal with another element, e.g. brass; stainless steel",
+                "frequency_score": 3
+              },
+              {
+                "id": "3471d6fb-edc9-4a6e-b423-b98d2bbe2f39",
+                "code": "3.4c",
+                "statement": "identify representations of metals and alloys from diagrams of structures",
+                "frequency_score": 3
+              },
+              {
+                "id": "9dd0f4a5-e5b2-4e78-a081-bcc72114372b",
+                "code": "3.4d",
+                "statement": "explain why alloys have different physical properties to their constituent elements",
+                "frequency_score": 3
+              },
+              {
+                "id": "3c27091d-627a-40ef-9ce4-143db0fe2613",
+                "code": "3.4e",
+                "statement": "compare the structures of the following substances in order to deduce their properties: (i) simple molecular substances, e.g. methane, iodine (ii) macromolecules, e.g. poly(ethene) (iii) giant covalent substances, e.g. sand (silicon dioxide), diamond, graphite (see also 3.4(g))",
+                "frequency_score": 3
+              },
+              {
+                "id": "a301d176-cf12-49be-bee2-fd2982e5fdd4",
+                "code": "3.4f",
+                "statement": "compare the bonding and structures of diamond and graphite in order to deduce their properties such as electrical conductivity, lubricating or cutting action (candidates will not be required to draw the structures)",
+                "frequency_score": 3
+              },
+              {
+                "id": "e24f0122-c42a-4e6f-af90-1f1d0e7b78f7",
+                "code": "3.4g",
+                "statement": "deduce the physical and chemical properties of substances from their structures and bonding and vice versa (see also 3.1(d), 3.2(d), 3.3(b) and 3.4(e)).",
+                "frequency_score": 3
+              }
+            ]
+          }
+        ],
+        "sort_order": 2
+      },
+      {
+        "id": "0e8a26c4-beac-44f1-871b-1c0b9931f5f5",
+        "name": "Chemical Calculations",
+        "subtopics": [
+          {
+            "id": "c606222a-3ddc-4cdc-92fb-afe69cb802d0",
+            "name": "Formulae and Equation Writing",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "b025db57-3604-481d-b539-1c1402c121a4",
+                "code": "4.1a",
+                "statement": "state the symbols of the elements and formulae of the compounds mentioned in the syllabus",
+                "frequency_score": 3
+              },
+              {
+                "id": "5a6dd601-8f45-48fe-8bf3-767b1aab3c4f",
+                "code": "4.1b",
+                "statement": "deduce the formulae of simple compounds from the relative numbers of atoms present and vice versa",
+                "frequency_score": 3
+              },
+              {
+                "id": "4bddc04b-f9ce-465f-a0a9-52add285cf55",
+                "code": "4.1c",
+                "statement": "deduce the formulae of ionic compounds from the charges on the ions present and vice versa",
+                "frequency_score": 3
+              },
+              {
+                "id": "dc508f38-5707-4b37-aaab-f379f881ff9c",
+                "code": "4.1d",
+                "statement": "interpret chemical equations with state symbols",
+                "frequency_score": 3
+              },
+              {
+                "id": "fbacab46-8cf4-461f-b2aa-2549bfe9f43c",
+                "code": "4.1e",
+                "statement": "construct chemical equations, with state symbols, including ionic equations.",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "be573039-242a-4b8b-8023-4ef4042e561f",
+            "name": "The Mole Concept and Stoichiometry",
+            "sort_order": 1,
+            "learning_outcomes": [
+              {
+                "id": "99fd226f-a90d-4abe-b6bc-8eb8911832bf",
+                "code": "4.2a",
+                "statement": "define relative atomic mass, $A_r$",
+                "frequency_score": 3
+              },
+              {
+                "id": "35fb35d2-fc34-4996-a41e-da758eb347c6",
+                "code": "4.2b",
+                "statement": "define relative molecular mass, $M_r$, and calculate relative molecular mass (and relative formula mass) as the sum of relative atomic masses",
+                "frequency_score": 3
+              },
+              {
+                "id": "f99e5806-6ddd-431b-97e0-3a4e71a3f620",
+                "code": "4.2c",
+                "statement": "define the term mole in terms of the Avogadro constant",
+                "frequency_score": 3
+              },
+              {
+                "id": "a00c9d94-b648-40c5-a48f-e1645814d64f",
+                "code": "4.2d",
+                "statement": "calculate the percentage mass of an element in a compound when given appropriate information",
+                "frequency_score": 3
+              },
+              {
+                "id": "dd7b3950-b928-4840-b798-66cad2abb2b7",
+                "code": "4.2e",
+                "statement": "calculate empirical and molecular formulae from relevant data",
+                "frequency_score": 3
+              },
+              {
+                "id": "40cc6d0a-55e0-4bd2-8a0f-25d9d0667040",
+                "code": "4.2f",
+                "statement": "calculate stoichiometric reacting masses and volumes of gases (one mole of gas occupies $24\\text{ dm}^3$ at room temperature and pressure); calculations involving the idea of limiting reactants may be set (knowledge of the gas laws and the calculations of gaseous volumes at different temperatures and pressures are not required)",
+                "frequency_score": 3
+              },
+              {
+                "id": "4661d033-1015-45fc-a613-23063bba788b",
+                "code": "4.2g",
+                "statement": "apply the concept of solution concentration (in $\\text{mol/dm}^3$ or $\\text{g/dm}^3$) to process the results of volumetric experiments (e.g. titration) and to solve simple problems (appropriate guidance will be provided where unfamiliar reactions are involved)",
+                "frequency_score": 3
+              },
+              {
+                "id": "2c4a37af-1521-4dd1-a193-a66cc4f00a4e",
+                "code": "4.2h",
+                "statement": "calculate % yield and % purity.",
+                "frequency_score": 3
+              }
+            ]
+          }
+        ],
+        "sort_order": 3
+      },
+      {
+        "id": "d737c344-e563-4396-88f3-f6d139243b33",
+        "name": "Acid-Base Chemistry",
+        "subtopics": [
+          {
+            "id": "9f0bb2ce-c027-437c-aa9b-1ee6ba66294d",
+            "name": "Acid-Base Properties and Reactions",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "4358d922-03c6-4a53-890c-c12aa7fe0981",
+                "code": "5a",
+                "statement": "describe the meanings of the terms acid and alkali in terms of the ions they produce in aqueous solution and their effects on Universal Indicator",
+                "frequency_score": 3
+              },
+              {
+                "id": "6aa0ea2b-a09e-4d17-b4f0-d9841b2a43b5",
+                "code": "5b",
+                "statement": "describe neutrality and relative acidity and alkalinity, in terms of (i) relative $\\ce{H^+}$ and $\\ce{OH^-}$ ion concentrations, (ii) colour in Universal Indicator, and (iii) the pH scale",
+                "frequency_score": 3
+              },
+              {
+                "id": "d767ea1e-9226-449b-ab70-731ac3e51866",
+                "code": "5c",
+                "statement": "describe the characteristic properties of acids as in reactions with metals, bases and carbonates to form salts",
+                "frequency_score": 3
+              },
+              {
+                "id": "d07dbd28-b693-47cb-a0c6-e8c2e1864288",
+                "code": "5d",
+                "statement": "describe the reaction between hydrogen ions and hydroxide ions to produce water, $\\ce{H^+ + OH^- -> H2O}$, as neutralisation",
+                "frequency_score": 3
+              },
+              {
+                "id": "61894da4-c978-4269-b6b8-70d8e52e6866",
+                "code": "5e",
+                "statement": "describe the importance of controlling the pH in soils and how excess acidity can be treated using calcium hydroxide",
+                "frequency_score": 3
+              },
+              {
+                "id": "2fab0e1d-b848-4af6-8ff1-1bed83f809f9",
+                "code": "5f",
+                "statement": "describe the characteristic properties of bases in reactions with acids and with ammonium salts",
+                "frequency_score": 3
+              },
+              {
+                "id": "ec7bac8f-6be9-4a97-8d4d-ae29ae1a179b",
+                "code": "5g",
+                "statement": "classify oxides as acidic, basic, amphoteric or neutral based on metallic/non-metallic character.",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "055b5b7c-1b2b-4bcd-8667-f7693d138708",
+            "name": "Acids and Bases",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "f2c3ab55-d40d-4e6a-a72a-4733d6e938c4",
+                "code": "5.1a",
+                "statement": "describe the meanings of the terms acid and alkali in terms of the ions they produce in aqueous solution and their effects on Universal Indicator",
+                "frequency_score": 3
+              },
+              {
+                "id": "0faf1e30-a14a-4593-a69f-e8d7983263c6",
+                "code": "5.1b",
+                "statement": "describe neutrality and relative acidity and alkalinity, in terms of (i) relative $\\ce{H^+}$ and $\\ce{OH^-}$ ion concentrations, (ii) colour in Universal Indicator, and (iii) the $\\text{pH}$ scale (calculation of $\\text{pH}$ from hydrogen ion concentration is not required)",
+                "frequency_score": 3
+              },
+              {
+                "id": "f55d3f92-e8cf-4f00-afa8-96046b7943c7",
+                "code": "5.1c",
+                "statement": "describe qualitatively the difference between strong and weak acids in terms of the extent of ionisation",
+                "frequency_score": 3
+              },
+              {
+                "id": "8e780242-da8a-4bbd-83f3-16d1e197a7cb",
+                "code": "5.1d",
+                "statement": "describe the characteristic properties of acids as in reactions with metals, bases and carbonates to form salts",
+                "frequency_score": 3
+              },
+              {
+                "id": "810d76ac-36be-4f97-89ad-993f7742c924",
+                "code": "5.1e",
+                "statement": "describe the reaction between hydrogen ions and hydroxide ions to produce water, $\\ce{H^+ + OH^- -> H2O}$, as neutralisation",
+                "frequency_score": 3
+              },
+              {
+                "id": "a146ae8f-1dd4-48a7-a469-3446d88b67ca",
+                "code": "5.1f",
+                "statement": "describe the importance of controlling the $\\text{pH}$ in soils and how excess acidity can be treated using calcium hydroxide",
+                "frequency_score": 3
+              },
+              {
+                "id": "47cd32bc-395c-4fab-98c2-dcd34d09e045",
+                "code": "5.1g",
+                "statement": "describe the characteristic properties of bases in reactions with acids and with ammonium salts",
+                "frequency_score": 3
+              },
+              {
+                "id": "4e214fbb-3967-484f-91f6-074b997037ee",
+                "code": "5.1h",
+                "statement": "classify oxides as acidic, basic, amphoteric or neutral based on metallic/non-metallic character.",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "7e8c7499-bb89-44c6-a409-d611d767091b",
+            "name": "Salts",
+            "sort_order": 1,
+            "learning_outcomes": [
+              {
+                "id": "1fe89614-b219-477c-89c7-c0816d3c4eef",
+                "code": "5.2a",
+                "statement": "describe the techniques used in the preparation, separation and purification of salts as examples of some of the techniques specified in Section 1.2(a) (methods for preparation should include precipitation and titration together with reactions of acids with metals, insoluble bases and insoluble carbonates)",
+                "frequency_score": 3
+              },
+              {
+                "id": "3069cc3b-137e-40d2-a979-3c6bb4d370b0",
+                "code": "5.2b",
+                "statement": "describe the general rules of solubility for common salts to include nitrates, chlorides (including those of silver and lead), sulfates (including those of barium, calcium and lead), carbonates, hydroxides, salts of Group 1 cations and ammonium salts",
+                "frequency_score": 3
+              },
+              {
+                "id": "fc6ab7bd-c628-437c-9a98-c5d94dc83d51",
+                "code": "5.2c",
+                "statement": "suggest a method of preparing a given salt from suitable starting materials, given appropriate information.",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "d4adb57c-8126-4035-82fa-0e7d5fe73ed0",
+            "name": "Ammonia",
+            "sort_order": 2,
+            "learning_outcomes": [
+              {
+                "id": "1bce5379-633d-4804-a624-486e9219b041",
+                "code": "5.3a",
+                "statement": "describe the use of nitrogen, from air, and hydrogen, from the cracking of crude oil, in the manufacture of ammonia",
+                "frequency_score": 3
+              },
+              {
+                "id": "1d56d431-f594-48e5-a39b-878e5daf8176",
+                "code": "5.3b",
+                "statement": "state that some chemical reactions are reversible, e.g. manufacture of ammonia",
+                "frequency_score": 3
+              },
+              {
+                "id": "d0f641b2-ca76-4075-98c6-9b4143fe7f5a",
+                "code": "5.3c",
+                "statement": "interpret data relating to the conditions used in industry for processes involving reversible reactions, e.g. manufacture of ammonia by the Haber Process (knowledge of Le Chatelier's Principle is not required).",
+                "frequency_score": 3
+              }
+            ]
+          }
+        ],
+        "sort_order": 4
+      },
+      {
+        "id": "dc45640c-1007-490f-ab92-ccae80109674",
+        "name": "Qualitative Analysis",
+        "subtopics": [
+          {
+            "id": "0ca1b8ed-b578-4b99-ab10-39b33eb34900",
+            "name": "Identification of Ions and Gases",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "9116bf1b-2969-4197-bb41-eee5d30269e3",
+                "code": "6a",
+                "statement": "describe the use of aqueous sodium hydroxide and/or aqueous ammonia to identify the following aqueous cations through the formation of precipitates (if any) and their subsequent solubility: aluminium, ammonium (together with evolution of ammonia gas upon warming), calcium, copper(II), iron(II), iron(III) and zinc",
+                "frequency_score": 3
+              },
+              {
+                "id": "be10da4e-cb8d-40c7-8cfa-bbbf905130f6",
+                "code": "6b",
+                "statement": "describe tests to identify the following anions: carbonate (by the addition of dilute acid and subsequent use of limewater); chloride (by reaction of an aqueous solution with nitric acid and aqueous silver nitrate); nitrate (by reduction with aluminium in aqueous sodium hydroxide to ammonia and subsequent use of damp red litmus paper) and sulfate (by reaction of an aqueous solution with nitric acid and aqueous barium nitrate)",
+                "frequency_score": 3
+              },
+              {
+                "id": "4d07eaa5-3f54-499b-9d71-765d4048acbb",
+                "code": "6c",
+                "statement": "describe tests to identify the following gases: ammonia (using damp red litmus paper); carbon dioxide (using limewater); chlorine (using damp litmus paper); hydrogen (using a burning splint); oxygen (using a glowing splint) and sulfur dioxide (using acidified potassium manganate(VII)).",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "f4e7836f-cf85-47dd-b2c1-4c78a02f5b8e",
+            "name": "Qualitative Analysis",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "bdee30d9-39b9-4bf3-91f0-f10ed1dc2859",
+                "code": "6a",
+                "statement": "describe the use of aqueous sodium hydroxide and/or aqueous ammonia to identify the following aqueous cations through the formation of precipitates (if any) and their subsequent solubility: aluminium, ammonium (together with evolution of ammonia gas upon warming), calcium, copper(II), iron(II), iron(III) and zinc (formulae of complex ions are not required)",
+                "frequency_score": 3
+              },
+              {
+                "id": "6a9717f9-ac62-47ee-94ad-9fd90704c9ca",
+                "code": "6b",
+                "statement": "describe tests to identify the following anions: carbonate (by the addition of dilute acid and subsequent use of limewater); chloride (by reaction of an aqueous solution with nitric acid and aqueous silver nitrate); iodide (by reaction of an aqueous solution with nitric acid and aqueous silver nitrate); nitrate (by reduction with aluminium in aqueous sodium hydroxide to ammonia and subsequent use of damp red litmus paper) and sulfate (by reaction of an aqueous solution with nitric acid and aqueous barium nitrate)",
+                "frequency_score": 3
+              },
+              {
+                "id": "1847d4be-688c-4b63-a593-7b0a44a50d05",
+                "code": "6c",
+                "statement": "describe tests to identify the following gases: ammonia (using damp red litmus paper); carbon dioxide (using limewater); chlorine (using damp litmus paper); hydrogen (using a burning splint); oxygen (using a glowing splint) and sulfur dioxide (using acidified potassium manganate(VII)).",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "5a6bf280-df80-47e5-9ab0-ca52086fabf8",
+            "name": "Qualitative Analysis Learning Outcomes",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "38fa8455-4679-4c14-b386-c1361eb5d8ca",
+                "code": "6a",
+                "statement": "describe the use of aqueous sodium hydroxide and/or aqueous ammonia to identify the following aqueous cations through the formation of precipitates (if any) and their subsequent solubility: aluminium, ammonium (together with evolution of ammonia gas upon warming), calcium, copper(II), iron(II), iron(III) and zinc (formulae of complex ions are not required)",
+                "frequency_score": 3
+              },
+              {
+                "id": "d25b06de-8e92-492c-8332-6cfd85239e4b",
+                "code": "6b",
+                "statement": "describe tests to identify the following anions: carbonate (by the addition of dilute acid and subsequent use of limewater); chloride (by reaction of an aqueous solution with nitric acid and aqueous silver nitrate); iodide (by reaction of an aqueous solution with nitric acid and aqueous silver nitrate); nitrate (by reduction with aluminium in aqueous sodium hydroxide to ammonia and subsequent use of damp red litmus paper) and sulfate (by reaction of an aqueous solution with nitric acid and aqueous barium nitrate)",
+                "frequency_score": 3
+              },
+              {
+                "id": "14c47802-1015-4816-888c-e623c3621d9c",
+                "code": "6c",
+                "statement": "describe tests to identify the following gases: ammonia (using damp red litmus paper); carbon dioxide (using limewater); chlorine (using damp litmus paper); hydrogen (using a burning splint); oxygen (using a glowing splint) and sulfur dioxide (using acidified potassium manganate(VII)).",
+                "frequency_score": 3
+              }
+            ]
+          }
+        ],
+        "sort_order": 5
+      },
+      {
+        "id": "5aeb5a90-5dc8-4238-9e81-9f46ee18bf9e",
+        "name": "Redox Chemistry",
+        "subtopics": [
+          {
+            "id": "c7cddaf1-642e-4a8f-8b25-ef6c26c148af",
+            "name": "Oxidation and Reduction",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "5cb18639-2a13-4423-a789-4808f5f3214d",
+                "code": "7.1a",
+                "statement": "define oxidation and reduction (redox) in terms of oxygen/hydrogen gain/loss",
+                "frequency_score": 3
+              },
+              {
+                "id": "a1785e24-74c3-4251-acb1-63a625f52b9a",
+                "code": "7.1b",
+                "statement": "define redox in terms of electron transfer and changes in oxidation state",
+                "frequency_score": 3
+              },
+              {
+                "id": "15f82097-f36a-40f5-94c2-2bf861670b52",
+                "code": "7.1c",
+                "statement": "identify redox reactions in terms of oxygen/hydrogen gain/loss, electron gain/loss and changes in oxidation state",
+                "frequency_score": 3
+              },
+              {
+                "id": "80e2d023-6883-40ea-abac-c944204baa24",
+                "code": "7.1d",
+                "statement": "describe the use of aqueous potassium iodide and acidified potassium manganate(VII) in testing for oxidising and reducing agents from the resulting colour changes.",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "3413ea52-417a-421a-b852-3a60627766c7",
+            "name": "Electrochemistry",
+            "sort_order": 1,
+            "learning_outcomes": [
+              {
+                "id": "6dbb2e96-5da6-4e0f-8192-35849fd182d3",
+                "code": "7.2a",
+                "statement": "describe electrolysis as the conduction of electricity through an ionic compound (an electrolyte), when molten or dissolved in water, leading to chemical changes (including decomposition) at the electrodes",
+                "frequency_score": 3
+              },
+              {
+                "id": "9c564c16-659b-4123-8abe-3859156a770d",
+                "code": "7.2b",
+                "statement": "describe electrolysis as evidence for the existence of ions which are held in a lattice when solid but which are free to move when molten or in solution",
+                "frequency_score": 3
+              },
+              {
+                "id": "a03dffa3-6b45-483b-b91b-17eab6500d45",
+                "code": "7.2c",
+                "statement": "describe, in terms of the mobility of ions present and the electrode products, the electrolysis of molten sodium chloride, using inert electrodes",
+                "frequency_score": 3
+              },
+              {
+                "id": "c9d524b9-41e8-40d5-a6e1-0c0bb6f8f199",
+                "code": "7.2d",
+                "statement": "predict the likely products of the electrolysis of a molten binary ionic compound using inert electrodes",
+                "frequency_score": 3
+              },
+              {
+                "id": "15b6cf9b-8bca-495f-a77e-b4ba07a3d2e7",
+                "code": "7.2e",
+                "statement": "apply the idea of selective discharge based on (i) cations: linked to the reactivity series (see also 8.4) (ii) anions: halides, hydroxides and sulfates (e.g. aqueous copper(II) sulfate and dilute sodium chloride solution (as essentially the electrolysis of water)) (iii) concentration effects (as in the electrolysis of concentrated and dilute aqueous sodium chloride) (in all cases above, inert electrodes are used)",
+                "frequency_score": 3
+              },
+              {
+                "id": "9cecc52c-9148-40f9-a0e4-8d8e6be94430",
+                "code": "7.2f",
+                "statement": "predict the likely products of the electrolysis of an aqueous electrolyte, given relevant information",
+                "frequency_score": 3
+              },
+              {
+                "id": "19d5566a-f292-4382-8c51-6d0d1902dbb8",
+                "code": "7.2g",
+                "statement": "construct ionic equations for the reactions occurring at the electrodes during the electrolysis, given relevant information",
+                "frequency_score": 3
+              },
+              {
+                "id": "f38122b3-b21a-410e-bb7f-0b6a8fcb26b3",
+                "code": "7.2h",
+                "statement": "describe the electrolysis of aqueous copper(II) sulfate with copper electrodes as a means of purifying copper (no technical details are required)",
+                "frequency_score": 3
+              },
+              {
+                "id": "ae2e7e61-e6c2-4209-9219-db393c52a4b2",
+                "code": "7.2i",
+                "statement": "describe the electroplating of metals, e.g. copper plating, and state one use of electroplating",
+                "frequency_score": 3
+              },
+              {
+                "id": "010b686f-517b-47f4-90a1-1ca9681cde4d",
+                "code": "7.2j",
+                "statement": "describe the production of electrical energy from simple cells (i.e. two electrodes in an electrolyte) linked to the reactivity series (see also 8.4) and redox reactions (in terms of electron transfer)",
+                "frequency_score": 3
+              },
+              {
+                "id": "d6d2e565-0bd0-4122-bdce-47f43ada8ab7",
+                "code": "7.2k",
+                "statement": "describe hydrogen, derived from water or hydrocarbons, as a potential fuel, reacting with oxygen to generate electricity directly in a hydrogen fuel cell (details of the construction and operation of a fuel cell are not required).",
+                "frequency_score": 3
+              }
+            ]
+          }
+        ],
+        "sort_order": 6
+      },
+      {
+        "id": "d5ee1b75-031a-47de-8a75-3f7152d2de0a",
+        "name": "Patterns in the Periodic Table",
+        "subtopics": [
+          {
+            "id": "294e2e93-3785-407c-a5d1-50bdc22c010b",
+            "name": "Periodic Trends",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "688b57af-6437-4fac-ad9e-dbe994d79414",
+                "code": "8.1a",
+                "statement": "describe the Periodic Table as an arrangement of the elements in the order of increasing proton (atomic) number",
+                "frequency_score": 3
+              },
+              {
+                "id": "3145f6ba-ae7d-43e1-8868-e981db73d95e",
+                "code": "8.1b",
+                "statement": "describe how the position of an element in the Periodic Table is related to proton number and electronic configuration",
+                "frequency_score": 3
+              },
+              {
+                "id": "b0fef417-5303-4540-980e-e018b248e080",
+                "code": "8.1c",
+                "statement": "describe the relationship between number of outer (valence) electrons and the ionic charge of an ion for the first twenty elements",
+                "frequency_score": 3
+              },
+              {
+                "id": "5ee6583e-3156-4ff1-85ac-f36b3c71262f",
+                "code": "8.1d",
+                "statement": "explain the similarities between the elements in the same group of the Periodic Table in terms of their electronic configuration",
+                "frequency_score": 3
+              },
+              {
+                "id": "44f98f00-86c4-423e-accc-546d75ba84b1",
+                "code": "8.1e",
+                "statement": "describe the change from metallic to non-metallic character from left to right across a period of the Periodic Table",
+                "frequency_score": 3
+              },
+              {
+                "id": "528264b0-2a02-44bc-94f8-38d422af2e75",
+                "code": "8.1f",
+                "statement": "describe the relationship between number of outer (valence) electrons and metallic/non-metallic character",
+                "frequency_score": 3
+              },
+              {
+                "id": "6b26085e-df95-4b57-b7e7-75d33098173d",
+                "code": "8.1g",
+                "statement": "predict the properties of elements in Group 1 and Group 17 using the Periodic Table.",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "d961c25a-1335-48ae-afc0-16af579ac56e",
+            "name": "Group Properties",
+            "sort_order": 1,
+            "learning_outcomes": [
+              {
+                "id": "8d8b955b-371a-4037-b081-97f7178ea078",
+                "code": "8.2a",
+                "statement": "describe lithium, sodium and potassium in Group 1 (the alkali metals) as a collection of relatively soft, low density metals showing a trend in melting point and in their reaction with water",
+                "frequency_score": 3
+              },
+              {
+                "id": "1b7d506d-5a26-4925-9a9d-02ded0f654d3",
+                "code": "8.2b",
+                "statement": "describe chlorine, bromine and iodine in Group 17 (the halogens) as a collection of diatomic non-metals showing a trend in colour, state and their displacement reactions with solutions of other halide ions",
+                "frequency_score": 3
+              },
+              {
+                "id": "7bbf38ac-bcb8-4fb4-bfff-380939ad6898",
+                "code": "8.2c",
+                "statement": "describe the elements in Group 18 (the noble gases) as a collection of monoatomic elements that are chemically unreactive and hence important in providing an inert environment, e.g. argon and neon in light bulbs; helium in balloons; argon in the manufacture of steel",
+                "frequency_score": 3
+              },
+              {
+                "id": "144a6be0-f939-41e2-8864-044b4b0ea2cc",
+                "code": "8.2d",
+                "statement": "describe the lack of reactivity of the noble gases in terms of their electronic configurations.",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "08df1eff-ff2f-463f-be9f-c29fc4a485a9",
+            "name": "Transition Elements",
+            "sort_order": 2,
+            "learning_outcomes": [
+              {
+                "id": "783f846c-5d9a-429e-bf87-eb3db344402c",
+                "code": "8.3a",
+                "statement": "describe typical transition elements as metals having high melting point, high density, variable oxidation state and forming coloured compounds",
+                "frequency_score": 3
+              },
+              {
+                "id": "2f56100c-e7d0-482c-8044-1dea14ba9ce3",
+                "code": "8.3b",
+                "statement": "state that the elements and/or their compounds are often able to act as catalysts (see also 10(d)).",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "b2b82a95-2e8d-4cfa-bebe-fbadf6938b01",
+            "name": "Reactivity Series",
+            "sort_order": 3,
+            "learning_outcomes": [
+              {
+                "id": "430d21c5-fea9-459b-adb6-e0d7ddd12509",
+                "code": "8.4a",
+                "statement": "place in order of reactivity calcium, copper, (hydrogen), iron, lead, magnesium, potassium, silver, sodium and zinc by reference to (i) the reactions, if any, of the metals with water, steam and dilute hydrochloric acid (ii) the reduction, if any, of their oxides by carbon and/or by hydrogen",
+                "frequency_score": 3
+              },
+              {
+                "id": "3655d7d4-aef6-4753-bf48-22fcfba28efd",
+                "code": "8.4b",
+                "statement": "describe the reactivity series as related to the tendency of a metal to form its positive ion, illustrated by its reaction with (i) the aqueous ions of the other listed metals (ii) the oxides of the other listed metals",
+                "frequency_score": 3
+              },
+              {
+                "id": "dff2750d-bdf1-45fd-9b75-92aba27f6815",
+                "code": "8.4c",
+                "statement": "deduce the order of reactivity from a given set of experimental results",
+                "frequency_score": 3
+              },
+              {
+                "id": "4c7b5183-acf5-4ba4-bba4-61830c3723f0",
+                "code": "8.4d",
+                "statement": "describe the action of heat on the carbonates of the listed metals and relate thermal stability to the reactivity series",
+                "frequency_score": 3
+              },
+              {
+                "id": "e7284dfa-ecaa-4c99-be02-97419e16b949",
+                "code": "8.4e",
+                "statement": "describe the ease of obtaining metals from their ores by relating the elements to their positions in the reactivity series",
+                "frequency_score": 3
+              },
+              {
+                "id": "e1e2f7bc-87c5-4f73-b7c3-95562515c77b",
+                "code": "8.4f",
+                "statement": "describe the essential conditions for the corrosion (rusting) of iron as the presence of oxygen and water; prevention of rusting can be achieved by placing a barrier around the metal, e.g. painting; greasing; plastic coating; galvanising",
+                "frequency_score": 3
+              },
+              {
+                "id": "402db676-525a-47d9-b635-17f5210fc1d6",
+                "code": "8.4g",
+                "statement": "describe the sacrificial protection of iron by a more reactive metal in terms of the reactivity series where the more reactive metal corrodes preferentially, e.g. underwater pipes have a piece of magnesium attached to them.",
+                "frequency_score": 3
+              }
+            ]
+          }
+        ],
+        "sort_order": 7
+      },
+      {
+        "id": "13f110b0-652e-4f12-aaf5-65d8d7b2722d",
+        "name": "Chemical Energetics",
+        "subtopics": [
+          {
+            "id": "8ab529ec-b9aa-458e-b8da-39289c835e0f",
+            "name": "Chemical Energetics",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "55da899b-e614-4ad5-9958-e2c599cf49f5",
+                "code": "9a",
+                "statement": "describe the meaning of enthalpy change in terms of exothermic ($\\Delta H$ negative) and endothermic ($\\Delta H$ positive) reactions",
+                "frequency_score": 3
+              },
+              {
+                "id": "6acd1703-39ed-4052-ac91-1808b58be58f",
+                "code": "9b",
+                "statement": "represent energy changes by energy profile diagrams, including reaction enthalpy changes and activation energies (see also 10(c), 10(d))",
+                "frequency_score": 3
+              },
+              {
+                "id": "0087a466-a393-465e-98f1-0c66ee7c00bb",
+                "code": "9c",
+                "statement": "describe bond breaking as an endothermic process and bond making as an exothermic process",
+                "frequency_score": 3
+              },
+              {
+                "id": "5d76c020-38bc-46ef-9564-f2a95fe588a3",
+                "code": "9d",
+                "statement": "explain qualitatively overall enthalpy changes in terms of the energy changes associated with the breaking and making of covalent bonds.",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "43554f42-9de5-439e-9a4d-ec7ad68545a4",
+            "name": "Chemical Energetics Learning Outcomes",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "eba31404-c814-472f-b979-022b71c0c029",
+                "code": "9a",
+                "statement": "describe the meaning of enthalpy change in terms of exothermic ($\\Delta H$ negative) and endothermic ($\\Delta H$ positive) reactions",
+                "frequency_score": 3
+              },
+              {
+                "id": "46b95049-2765-435d-b6ea-64890329baac",
+                "code": "9b",
+                "statement": "represent energy changes by energy profile diagrams, including reaction enthalpy changes and activation energies (see also 10(c), 10(d))",
+                "frequency_score": 3
+              },
+              {
+                "id": "bb3a6ef1-53cc-440d-b261-9f8ccc1680a3",
+                "code": "9c",
+                "statement": "describe bond breaking as an endothermic process and bond making as an exothermic process",
+                "frequency_score": 3
+              },
+              {
+                "id": "f1504285-0f8c-4417-9733-36435001d81d",
+                "code": "9d",
+                "statement": "explain qualitatively overall enthalpy changes in terms of the energy changes associated with the breaking and making of covalent bonds.",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "2e576a5e-74c1-46a7-badb-f8b86d34a381",
+            "name": "Exothermic and Endothermic Processes",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "71c25b4f-dbd8-453d-a3f6-a8e756007a5a",
+                "code": "9a",
+                "statement": "describe the term exothermic as a process or chemical reaction which transfers energy, often in the form of heat, to the surroundings and may be detected by an increase in temperature, e.g. the reaction between sodium hydroxide and hydrochloric acid",
+                "frequency_score": 3
+              },
+              {
+                "id": "f7fff876-3570-4c93-a025-c90b28e9f030",
+                "code": "9b",
+                "statement": "describe the term endothermic as a process or chemical reaction which takes in energy, often in the form of heat, from the surroundings and may be detected by a decrease in temperature, e.g. the dissolving of ammonium nitrate in water.",
+                "frequency_score": 3
+              }
+            ]
+          }
+        ],
+        "sort_order": 8
+      },
+      {
+        "id": "31fba9e1-4a8a-4d01-8730-9813ef8095c0",
+        "name": "Rate of Reactions",
+        "subtopics": [
+          {
+            "id": "eb52fda1-2bde-4ade-8b38-4d5bb7c42911",
+            "name": "Factors Affecting Rate of Reaction",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "4ccb633b-4eaa-422c-952b-83eafd1bca30",
+                "code": "10a",
+                "statement": "describe the effect of concentration, pressure, particle size and temperature on the rates of reactions and explain these effects in terms of collisions between reacting particles",
+                "frequency_score": 3
+              },
+              {
+                "id": "6c212fc7-0c58-4a96-b64e-feaa1d4d8799",
+                "code": "10b",
+                "statement": "interpret data obtained from experiments concerned with rate of reaction.",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "e22f7575-c972-402c-9dfd-1eb757b6df83",
+            "name": "Rate of Reactions",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "354b30f5-8cfb-474c-97fc-6233b71c5cdd",
+                "code": "10a",
+                "statement": "describe the effect of concentration, pressure, particle size and temperature on the rates of reactions and explain these effects in terms of collisions between reacting particles",
+                "frequency_score": 3
+              },
+              {
+                "id": "4e80d74e-1521-4a5a-b661-df6427a0ef09",
+                "code": "10b",
+                "statement": "define the term catalyst and describe the effect of catalysts (including enzymes) on the rates of reactions",
+                "frequency_score": 3
+              },
+              {
+                "id": "f368c6e4-9c60-4b14-8e9e-22c851e85805",
+                "code": "10c",
+                "statement": "explain how pathways with lower activation energies account for the increase in rates of reactions (see also 9(b))",
+                "frequency_score": 3
+              },
+              {
+                "id": "fb3ced34-2b5a-4ba0-afcb-e788c1d6986f",
+                "code": "10d",
+                "statement": "state that some compounds act as catalysts in a range of industrial processes and that enzymes are biological catalysts (see also 8.3(b), 9(b), 10(c) and 12(d))",
+                "frequency_score": 3
+              },
+              {
+                "id": "47253d0c-d5c1-4295-9223-89f0157a1834",
+                "code": "10e",
+                "statement": "suggest a suitable method for investigating the effect of a given variable on the rate of a reaction",
+                "frequency_score": 3
+              },
+              {
+                "id": "931d1182-d854-4e80-bb13-b28dd919b00b",
+                "code": "10f",
+                "statement": "interpret data obtained from experiments concerned with rate of reaction.",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "bbff8199-a507-4a21-9467-966e51fa1cab",
+            "name": "Rate of Reactions Learning Outcomes",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "8408a8f6-d648-45d7-a005-390ac7d483b4",
+                "code": "10a",
+                "statement": "describe the effect of concentration, pressure, particle size and temperature on the rates of reactions and explain these effects in terms of collisions between reacting particles",
+                "frequency_score": 3
+              },
+              {
+                "id": "0887aa84-8ba5-41b6-99ba-21ed8487d8b6",
+                "code": "10b",
+                "statement": "define the term catalyst and describe the effect of catalysts (including enzymes) on the rates of reactions",
+                "frequency_score": 3
+              },
+              {
+                "id": "c354709c-b648-4271-a21d-197eeb77c2ad",
+                "code": "10c",
+                "statement": "explain how pathways with lower activation energies account for the increase in rates of reactions (see also 9(b))",
+                "frequency_score": 3
+              },
+              {
+                "id": "016dae39-1386-4995-af10-7bb3205df126",
+                "code": "10d",
+                "statement": "state that some compounds act as catalysts in a range of industrial processes and that enzymes are biological catalysts (see also 8.3(b), 9(b), 10(c) and 12(d))",
+                "frequency_score": 3
+              },
+              {
+                "id": "cbbd8bab-3a16-45f9-9a3c-34973234f2bc",
+                "code": "10e",
+                "statement": "suggest a suitable method for investigating the effect of a given variable on the rate of a reaction",
+                "frequency_score": 3
+              },
+              {
+                "id": "02992352-7cd8-4cfa-b721-be5676d1ba00",
+                "code": "10f",
+                "statement": "interpret data obtained from experiments concerned with rate of reaction.",
+                "frequency_score": 3
+              }
+            ]
+          }
+        ],
+        "sort_order": 9
+      },
+      {
+        "id": "3706bbfd-1e98-49f5-88bd-720e0cfa79c5",
+        "name": "Organic Chemistry",
+        "subtopics": [
+          {
+            "id": "85def7a0-405f-4a58-a45b-6a50163c9dbc",
+            "name": "Fuels and Crude Oil",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "1e191f37-c73a-4951-8ded-e79144c3a808",
+                "code": "11.1a",
+                "statement": "name natural gas, mainly methane, and crude oil as non-renewable sources of energy",
+                "frequency_score": 3
+              },
+              {
+                "id": "13d26bf5-8816-4659-afcf-ebdc814c252d",
+                "code": "11.1b",
+                "statement": "describe crude oil as a mixture of hydrocarbons and its separation by fractional distillation to yield fractions which have competing uses as fuels and as a source of chemicals (see also 1.2(a))",
+                "frequency_score": 3
+              },
+              {
+                "id": "9d342d58-80ff-4166-bdb0-33f630851ecc",
+                "code": "11.1c",
+                "statement": "describe biofuel (exemplified by bioethanol from sugarcane) as a renewable alternative to natural gas and crude oil",
+                "frequency_score": 3
+              },
+              {
+                "id": "f3de95d2-8f7d-4e4e-b07b-a7e979e1e141",
+                "code": "11.1d",
+                "statement": "describe how biofuel, when compared to fossil fuels, can be more environmentally sustainable in terms of carbon dioxide emission (see also 12(g)).",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "795647af-623d-4c3f-a830-b382111bddae",
+            "name": "Hydrocarbons",
+            "sort_order": 1,
+            "learning_outcomes": [
+              {
+                "id": "7fc60b57-7a3b-45ee-94d4-76de7e341615",
+                "code": "11.2a",
+                "statement": "describe a homologous series as a group of compounds with a general formula, similar chemical properties and showing a gradation in physical properties as a result of increase in the size and mass of the molecules, e.g. melting and boiling points; viscosity",
+                "frequency_score": 3
+              },
+              {
+                "id": "e6d5935b-7c1c-405e-802a-c01ec33b7c64",
+                "code": "11.2b",
+                "statement": "describe the alkanes as a homologous series of saturated hydrocarbons with the general formula $\\ce{C_nH_{2n+2}}$",
+                "frequency_score": 3
+              },
+              {
+                "id": "a85bce11-9d82-44c2-b224-17b48bffe9b5",
+                "code": "11.2c",
+                "statement": "draw the structures of branched and unbranched alkanes, $\\text{C}_1$ to $\\text{C}_4$, and name the unbranched alkanes methane to butane",
+                "frequency_score": 3
+              },
+              {
+                "id": "0b092e1d-569c-4967-8ab2-f0996066e09c",
+                "code": "11.2d",
+                "statement": "define isomerism and identify isomers",
+                "frequency_score": 3
+              },
+              {
+                "id": "df864c56-7ae8-40b5-9a07-8d3d3629711e",
+                "code": "11.2e",
+                "statement": "describe alkanes (exemplified by methane) as being generally unreactive except in terms of combustion and substitution by chlorine",
+                "frequency_score": 3
+              },
+              {
+                "id": "8e8feec5-9224-4e77-a751-9e0f54df6f9c",
+                "code": "11.2f",
+                "statement": "describe the alkenes as a homologous series of unsaturated hydrocarbons with the general formula $\\ce{C_nH_{2n}}$",
+                "frequency_score": 3
+              },
+              {
+                "id": "e4c96f88-f4ba-444a-9341-f654561ac1a2",
+                "code": "11.2g",
+                "statement": "draw the structures of branched and unbranched alkenes, $\\text{C}_2$ to $\\text{C}_4$, and name the unbranched alkenes ethene to butene",
+                "frequency_score": 3
+              },
+              {
+                "id": "bf479a6d-eeff-4360-9f6b-00801780f736",
+                "code": "11.2h",
+                "statement": "describe the manufacture of alkenes and hydrogen by cracking hydrocarbons and recognise that cracking is essential to match the demand for fractions containing smaller molecules from the refinery process",
+                "frequency_score": 3
+              },
+              {
+                "id": "1baf3e98-cb5f-4597-9883-b3c3a5b65c4f",
+                "code": "11.2i",
+                "statement": "describe the difference between saturated and unsaturated hydrocarbons from their molecular structures and by using aqueous bromine",
+                "frequency_score": 3
+              },
+              {
+                "id": "5447bcdc-7264-4174-8952-a893df0ee36b",
+                "code": "11.2j",
+                "statement": "describe the reactions of alkenes (exemplified by ethene) in terms of combustion, polymerisation (see also 11.4(b)), and the addition with bromine, steam and hydrogen",
+                "frequency_score": 3
+              },
+              {
+                "id": "924ba7a1-56b0-4b56-8b6f-7efda59ab6c2",
+                "code": "11.2k",
+                "statement": "state the meaning of polyunsaturated when applied to food products",
+                "frequency_score": 3
+              },
+              {
+                "id": "37e453e5-9d5d-43ee-a5dc-4dbae18fbd73",
+                "code": "11.2l",
+                "statement": "describe the manufacture of margarine by the addition of hydrogen to unsaturated vegetable oils to form a solid product.",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "b565661f-dffe-49dc-99c5-42ca0b9e895c",
+            "name": "Alcohols and Carboxylic Acids",
+            "sort_order": 2,
+            "learning_outcomes": [
+              {
+                "id": "546e734b-01a3-4887-ae55-9f4ab0560ef6",
+                "code": "11.3a",
+                "statement": "describe the alcohols as a homologous series containing the $-\\ce{OH}$ group",
+                "frequency_score": 3
+              },
+              {
+                "id": "23bca43c-5ae6-4009-834c-9c02245cbaad",
+                "code": "11.3b",
+                "statement": "draw the structures of unbranched alcohols, $\\text{C}_1$ to $\\text{C}_3$, and name the unbranched alcohols methanol to propanol",
+                "frequency_score": 3
+              },
+              {
+                "id": "15ab7057-83e3-4145-b9f9-06d4422b8fb0",
+                "code": "11.3c",
+                "statement": "describe the reactions of alcohols in terms of combustion and oxidation to carboxylic acids",
+                "frequency_score": 3
+              },
+              {
+                "id": "2065f095-750b-437a-bfda-fa17a4ff457f",
+                "code": "11.3d",
+                "statement": "describe the formation of ethanol by fermentation of glucose",
+                "frequency_score": 3
+              },
+              {
+                "id": "df15c0af-3e1d-4ab1-91f7-4bcd19562e4a",
+                "code": "11.3e",
+                "statement": "describe the carboxylic acids as a homologous series containing the $-\\ce{CO2H}$ group",
+                "frequency_score": 3
+              },
+              {
+                "id": "01310403-3206-4aeb-9fd7-6c798acafa8c",
+                "code": "11.3f",
+                "statement": "describe the formation of ethanoic acid by the oxidation of ethanol by atmospheric oxygen or acidified potassium manganate(VII).",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "d634fd67-f88c-4483-b322-f15e4445e8d7",
+            "name": "Alcohols, Carboxylic Acids and Esters",
+            "sort_order": 2,
+            "learning_outcomes": [
+              {
+                "id": "25519e05-899d-4db0-b59b-ba62fb189080",
+                "code": "11.3a",
+                "statement": "describe the alcohols as a homologous series containing the $-\\ce{OH}$ group",
+                "frequency_score": 3
+              },
+              {
+                "id": "b8f810cf-72de-4c11-84b5-0db21417de39",
+                "code": "11.3b",
+                "statement": "draw the structures of branched and unbranched alcohols, $\\text{C}_1$ to $\\text{C}_4$, and name the unbranched alcohols methanol to butanol",
+                "frequency_score": 3
+              },
+              {
+                "id": "46d1f771-d07a-46fe-ab26-f2c1126de773",
+                "code": "11.3c",
+                "statement": "describe the reactions of alcohols in terms of combustion and oxidation to carboxylic acids",
+                "frequency_score": 3
+              },
+              {
+                "id": "e471790d-8062-4d25-bd3b-08ea53ff5b88",
+                "code": "11.3d",
+                "statement": "describe the formation of ethanol by the catalysed addition of steam to ethene and by fermentation of glucose",
+                "frequency_score": 3
+              },
+              {
+                "id": "b119a6fe-af14-4922-92e0-277080213eba",
+                "code": "11.3e",
+                "statement": "describe the carboxylic acids as a homologous series containing the $-\\ce{CO2H}$ group",
+                "frequency_score": 3
+              },
+              {
+                "id": "32cc2342-210c-4dde-95b1-47fac10f8b6d",
+                "code": "11.3f",
+                "statement": "draw the structures of carboxylic acids, $\\text{C}_1$ to $\\text{C}_4$, and name the unbranched acids methanoic acid to butanoic acid",
+                "frequency_score": 3
+              },
+              {
+                "id": "39ee4372-78e7-4157-836e-be2b119322d1",
+                "code": "11.3g",
+                "statement": "describe the carboxylic acids as weak acids, reacting with carbonates, bases and some metals",
+                "frequency_score": 3
+              },
+              {
+                "id": "c097146d-4cb2-4c05-b284-cb589944fc57",
+                "code": "11.3h",
+                "statement": "describe the formation of ethanoic acid by the oxidation of ethanol by atmospheric oxygen or acidified potassium manganate(VII)",
+                "frequency_score": 3
+              },
+              {
+                "id": "e0a73f66-8983-4f7e-a849-7659380cd940",
+                "code": "11.3i",
+                "statement": "describe the reaction of a carboxylic acid with an alcohol to form an ester, e.g. ethyl ethanoate",
+                "frequency_score": 3
+              },
+              {
+                "id": "ddf11f4c-2576-45d9-b43c-9342e54d3285",
+                "code": "11.3j",
+                "statement": "deduce the name and formula of an ester from the unbranched carboxylic acid, $\\text{C}_1$ to $\\text{C}_4$, and alcohol, $\\text{C}_1$ to $\\text{C}_4$, and vice versa.",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "6dc6011a-80df-42d3-9306-dbed07ada74a",
+            "name": "Polymers",
+            "sort_order": 3,
+            "learning_outcomes": [
+              {
+                "id": "2a1994f2-cbd7-4a67-9b96-3e890aef6f46",
+                "code": "11.4a",
+                "statement": "describe polymers as large molecules built up from small units (monomers), different polymers having different units and/or different linkages",
+                "frequency_score": 3
+              },
+              {
+                "id": "16b0911b-3878-486c-9902-f859396fb81b",
+                "code": "11.4b",
+                "statement": "describe the formation of poly(ethene) as an example of addition polymerisation of ethene as the monomer (see also 11.2(j))",
+                "frequency_score": 3
+              },
+              {
+                "id": "526286f8-1379-4203-90ef-07309af45c57",
+                "code": "11.4c",
+                "statement": "state some uses of poly(ethene) as a typical plastic, e.g. plastic bags; clingfilm",
+                "frequency_score": 3
+              },
+              {
+                "id": "a5378a35-ce96-44ba-9e51-8e2f77c69e7b",
+                "code": "11.4d",
+                "statement": "deduce the structure of the polymer product from a given monomer and vice versa",
+                "frequency_score": 3
+              },
+              {
+                "id": "3fe766f9-baa2-48c9-a9f5-07daacfea3f7",
+                "code": "11.4e",
+                "statement": "describe nylon, a polyamide, and Terylene, a polyester, as condensation polymers, the partial structure of nylon being represented as and the partial structure of Terylene as (details of manufacture and mechanisms of these polymerisations are not required)",
+                "frequency_score": 3
+              },
+              {
+                "id": "a61b9f8d-7cce-4f63-a3ce-0b33d608128c",
+                "code": "11.4f",
+                "statement": "state some typical uses of man-made fibres such as nylon and Terylene, e.g. clothing; curtain materials; fishing line; parachutes; sleeping bags",
+                "frequency_score": 3
+              },
+              {
+                "id": "c87aa643-b045-45a3-90ee-230c15ba6a91",
+                "code": "11.4g",
+                "statement": "describe the pollution problems caused by the disposal of non-biodegradable plastics",
+                "frequency_score": 3
+              },
+              {
+                "id": "b870a544-91b9-491f-9780-6ea4f6e0db10",
+                "code": "11.4h",
+                "statement": "describe two methods of recycling plastics as (i) physical method (exemplified by melting small pieces of poly(ethene) waste into pellets) (ii) chemical method (exemplified by depolymerisation and cracking of plastic waste into chemical feedstock and fuel respectively)",
+                "frequency_score": 3
+              },
+              {
+                "id": "61a78fd4-ac9c-4fd5-89ad-41109a0b913d",
+                "code": "11.4i",
+                "statement": "describe depolymerisation as a process in which polymers are broken down into their monomers, exemplified by hydrolysis of polyesters using acid as a catalyst (details of mechanisms are not required)",
+                "frequency_score": 3
+              },
+              {
+                "id": "9ed73059-bbba-4ef9-a3de-b32a09085354",
+                "code": "11.4j",
+                "statement": "discuss the social, economic and environmental issues of recycling plastics.",
+                "frequency_score": 3
+              }
+            ]
+          }
+        ],
+        "sort_order": 10
+      },
+      {
+        "id": "9d783d8a-ad62-40d0-a647-2405c7314856",
+        "name": "Maintaining Air Quality",
+        "subtopics": [
+          {
+            "id": "db1f495b-6ac9-44f2-8ee3-a25f69f4fe5a",
+            "name": "Atmospheric Pollution and Air Composition",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "48b9f110-b709-4b8e-86b0-1d96e81eb778",
+                "code": "12a",
+                "statement": "describe the volume composition of gases present in dry air as being approximately 78% nitrogen, 21% oxygen and the remainder being noble gases (with argon as the main constituent) and carbon dioxide",
+                "frequency_score": 3
+              },
+              {
+                "id": "68a67e4e-658c-486e-85ca-33de5cca6270",
+                "code": "12b",
+                "statement": "name some common atmospheric pollutants, e.g. carbon monoxide; methane; nitrogen oxides ($\\ce{NO}$ and $\\ce{NO2}$); ozone; sulfur dioxide; unburned hydrocarbons",
+                "frequency_score": 3
+              },
+              {
+                "id": "0ef74efd-f020-4a3c-bf2c-9adc41036ce3",
+                "code": "12c",
+                "statement": "state the sources of these pollutants as (i) carbon monoxide from incomplete combustion of carbon-containing substances (ii) nitrogen oxides from lightning activity and internal combustion engines (iii) sulfur dioxide from volcanoes and combustion of fossil fuels",
+                "frequency_score": 3
+              },
+              {
+                "id": "41981cc5-5336-44b6-87cd-bfda9a093356",
+                "code": "12d",
+                "statement": "discuss some of the effects of these pollutants on health and on the environment (i) the toxic nature of carbon monoxide (ii) the role of nitrogen dioxide and sulfur dioxide in the formation of 'acid rain' and its effects on respiration and buildings",
+                "frequency_score": 3
+              },
+              {
+                "id": "4d1d3d51-35c5-406e-8a5d-b4a8085dcd9f",
+                "code": "12e",
+                "statement": "describe the carbon cycle in simple terms, to include (i) the processes of combustion, respiration and photosynthesis (ii) how the carbon cycle regulates the amount of carbon dioxide in the atmosphere (see also 11.1(d))",
+                "frequency_score": 3
+              },
+              {
+                "id": "a185ae81-51a3-4a1a-aa5a-e31fdd5af284",
+                "code": "12f",
+                "statement": "state that carbon dioxide and methane are greenhouse gases and may contribute to global warming; give the sources of these gases and describe the potential effects of increased levels of these greenhouse gases, including more extreme weather events and melting of polar ice.",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "3914971b-1ed1-42c5-946b-79eb2e859b45",
+            "name": "Maintaining Air Quality",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "6575c479-6975-417c-b452-ec68056e37e0",
+                "code": "12a",
+                "statement": "describe the volume composition of gases present in dry air as being approximately 78% nitrogen, 21% oxygen and the remainder being noble gases (with argon as the main constituent) and carbon dioxide",
+                "frequency_score": 3
+              },
+              {
+                "id": "4c2452f3-0a73-452a-8fe8-830e13f6f23b",
+                "code": "12b",
+                "statement": "name some common atmospheric pollutants, e.g. carbon monoxide; methane; nitrogen oxides ($\\ce{NO}$ and $\\ce{NO_2}$); ozone; sulfur dioxide; unburned hydrocarbons",
+                "frequency_score": 3
+              },
+              {
+                "id": "14ca6a44-3f6e-44e9-bc06-a50311d5d558",
+                "code": "12c",
+                "statement": "state the sources of these pollutants as (i) carbon monoxide from incomplete combustion of carbon-containing substances (ii) nitrogen oxides from lightning activity and internal combustion engines (iii) sulfur dioxide from volcanoes and combustion of fossil fuels",
+                "frequency_score": 3
+              },
+              {
+                "id": "22fdeefb-aef9-4444-82a8-81fbe08c5c56",
+                "code": "12d",
+                "statement": "describe the reactions used in possible solutions to the problems arising from some of the pollutants named in (b) (i) the redox reactions in catalytic converters to remove combustion pollutants (see also 10(d)) (ii) the use of calcium carbonate to reduce the effect of 'acid rain' and in flue gas desulfurisation",
+                "frequency_score": 3
+              },
+              {
+                "id": "b76a2972-c373-497b-b697-e22c0e3a244e",
+                "code": "12e",
+                "statement": "discuss some of the effects of these pollutants on health and on the environment (i) the toxic nature of carbon monoxide (ii) the role of nitrogen dioxide and sulfur dioxide in the formation of 'acid rain' and its effects on respiration and buildings",
+                "frequency_score": 3
+              },
+              {
+                "id": "25427e33-08bc-4581-8394-447a8dc468d5",
+                "code": "12f",
+                "statement": "discuss the importance of the ozone layer and the problems involved with the depletion of ozone by reaction with chlorine-containing compounds, chlorofluorocarbons (CFCs)",
+                "frequency_score": 3
+              },
+              {
+                "id": "e7933e35-720b-417b-9a08-addc8d030810",
+                "code": "12g",
+                "statement": "describe the carbon cycle in simple terms, to include (i) the processes of combustion, respiration and photosynthesis (ii) how the carbon cycle regulates the amount of carbon dioxide in the atmosphere (see also 11.1(d))",
+                "frequency_score": 3
+              },
+              {
+                "id": "daf0c798-313d-42d2-92cb-649e015bf75d",
+                "code": "12h",
+                "statement": "state that carbon dioxide and methane are greenhouse gases and may contribute to global warming; give the sources of these gases and describe the potential effects of increased levels of these greenhouse gases, including more extreme weather events and melting of polar ice.",
+                "frequency_score": 3
+              }
+            ]
+          },
+          {
+            "id": "ef9e6e62-d887-47fc-ada9-5d0ebeb660de",
+            "name": "Maintaining Air Quality Learning Outcomes",
+            "sort_order": 0,
+            "learning_outcomes": [
+              {
+                "id": "8e825853-4a69-42c0-8ceb-81318e85c45f",
+                "code": "12a",
+                "statement": "describe the volume composition of gases present in dry air as being approximately 78% nitrogen, 21% oxygen and the remainder being noble gases (with argon as the main constituent) and carbon dioxide",
+                "frequency_score": 3
+              },
+              {
+                "id": "f91c20c8-a303-45fa-aae0-37d9529b9c21",
+                "code": "12b",
+                "statement": "name some common atmospheric pollutants, e.g. carbon monoxide; methane; nitrogen oxides ($\\ce{NO}$ and $\\ce{NO2}$); ozone; sulfur dioxide; unburned hydrocarbons",
+                "frequency_score": 3
+              },
+              {
+                "id": "11b73dc7-9f51-4db1-bb63-a80e769d3719",
+                "code": "12c",
+                "statement": "state the sources of these pollutants as (i) carbon monoxide from incomplete combustion of carbon-containing substances (ii) nitrogen oxides from lightning activity and internal combustion engines (iii) sulfur dioxide from volcanoes and combustion of fossil fuels",
+                "frequency_score": 3
+              },
+              {
+                "id": "5f17a91f-5fb4-4ad1-aeac-629b608e771c",
+                "code": "12d",
+                "statement": "describe the reactions used in possible solutions to the problems arising from some of the pollutants named in (b) (i) the redox reactions in catalytic converters to remove combustion pollutants (see also 10(d)) (ii) the use of calcium carbonate to reduce the effect of 'acid rain' and in flue gas desulfurisation",
+                "frequency_score": 3
+              },
+              {
+                "id": "5f398936-bc9a-42ec-925e-e29245bc1f19",
+                "code": "12e",
+                "statement": "discuss some of the effects of these pollutants on health and on the environment (i) the toxic nature of carbon monoxide (ii) the role of nitrogen dioxide and sulfur dioxide in the formation of 'acid rain' and its effects on respiration and buildings",
+                "frequency_score": 3
+              },
+              {
+                "id": "fd811f2b-68d4-4c83-872f-96c8251cd662",
+                "code": "12f",
+                "statement": "discuss the importance of the ozone layer and the problems involved with the depletion of ozone by reaction with chlorine-containing compounds, chlorofluorocarbons (CFCs)",
+                "frequency_score": 3
+              },
+              {
+                "id": "afcfcce3-456b-4c56-a2f1-3fb809d5db84",
+                "code": "12g",
+                "statement": "describe the carbon cycle in simple terms, to include (i) the processes of combustion, respiration and photosynthesis (ii) how the carbon cycle regulates the amount of carbon dioxide in the atmosphere (see also 11.1(d))",
+                "frequency_score": 3
+              },
+              {
+                "id": "d87d7969-6a3d-4142-9c6e-26e05664cb53",
+                "code": "12h",
+                "statement": "state that carbon dioxide and methane are greenhouse gases and may contribute to global warming; give the sources of these gases and describe the potential effects of increased levels of these greenhouse gases, including more extreme weather events and melting of polar ice.",
+                "frequency_score": 3
+              }
+            ]
+          }
+        ],
+        "sort_order": 11
+      }
+    ]
+  }
+]
