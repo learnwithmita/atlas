@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { createClient } from "@/lib/supabase/server";
+import { requireRole } from "@/lib/auth-guard";
 import { createServiceClient, isServiceConfigured } from "@/lib/supabase/admin";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { friendlyGeminiError, generateQuestionDiagram, referencesDiagram } from "@/lib/gemini";
@@ -16,13 +16,9 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Image upload needs SUPABASE_SERVICE_ROLE_KEY." }, { status: 503 });
   }
   const { topicId } = (await req.json()) as { topicId: string };
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
-  if (!user) return NextResponse.json({ error: "Not signed in" }, { status: 401 });
-  const { data: profile } = await supabase.from("profiles").select("role").eq("id", user.id).single();
-  if (profile?.role !== "admin") return NextResponse.json({ error: "Admins only." }, { status: 403 });
+  const auth = await requireRole(["admin"]);
+  if (!auth.ok) return auth.response;
+  const { supabase } = auth;
 
   const { data: topic } = await supabase
     .from("topics")

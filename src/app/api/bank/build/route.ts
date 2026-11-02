@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { createClient } from "@/lib/supabase/server";
+import { requireRole } from "@/lib/auth-guard";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { friendlyGeminiError, generateBankBatch } from "@/lib/gemini";
 import { getTopicGenerationContext, insertBankQuestions } from "@/lib/data";
@@ -15,20 +15,9 @@ export async function POST(req: Request) {
   const { topicId, count } = (await req.json()) as { topicId: string; count?: number };
   const n = Math.min(30, Math.max(1, Number(count) || 20));
 
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
-  if (!user) return NextResponse.json({ error: "Not signed in" }, { status: 401 });
-
-  const { data: profile } = await supabase
-    .from("profiles")
-    .select("role")
-    .eq("id", user.id)
-    .single();
-  if (profile?.role !== "admin" && profile?.role !== "tutor") {
-    return NextResponse.json({ error: "Admins or tutors only." }, { status: 403 });
-  }
+  const auth = await requireRole(["admin", "tutor"]);
+  if (!auth.ok) return auth.response;
+  const { supabase, user } = auth;
   if (!topicId) return NextResponse.json({ error: "No topic." }, { status: 400 });
 
   const context = await getTopicGenerationContext([topicId]);

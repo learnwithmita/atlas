@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { createClient } from "@/lib/supabase/server";
+import { requireRole } from "@/lib/auth-guard";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { friendlyGeminiError, generateFlashcards } from "@/lib/gemini";
 
@@ -11,18 +11,14 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Supabase not connected." }, { status: 503 });
   }
   const { subtopicId } = (await req.json()) as { subtopicId: string };
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
-  if (!user) return NextResponse.json({ error: "Not signed in" }, { status: 401 });
-
   // Content is tutor-vetted: only staff may generate it (students practise what's
   // already in the shared bank/decks, never trigger AI themselves).
-  const { data: __p } = await supabase.from("profiles").select("role").eq("id", user.id).single();
-  if (__p?.role !== "admin" && __p?.role !== "tutor") {
-    return NextResponse.json({ error: "Only tutors can generate content." }, { status: 403 });
-  }
+  const auth = await requireRole(
+    ["admin", "tutor"],
+    "Only tutors can generate content."
+  );
+  if (!auth.ok) return auth.response;
+  const { supabase, user } = auth;
 
   const { data: st } = await supabase
     .from("subtopics")

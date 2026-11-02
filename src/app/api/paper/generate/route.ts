@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { createClient } from "@/lib/supabase/server";
+import { requireRole } from "@/lib/auth-guard";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { friendlyGeminiError, generateBankBatch } from "@/lib/gemini";
 import { getEntitlement } from "@/lib/entitlements";
@@ -25,24 +25,17 @@ export async function POST(req: Request) {
   const ids = topicIds ?? [];
   const n = Math.min(25, Math.max(1, Number(count) || 10));
 
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
-  if (!user) return NextResponse.json({ error: "Not signed in" }, { status: 401 });
+  // Anyone signed in may request a paper; students only ever draw from the vetted
+  // shared bank, while staff (admin/tutor) also top it up when it runs short.
+  const auth = await requireRole();
+  if (!auth.ok) return auth.response;
+  const { supabase, user, role } = auth;
 
   if (ids.length === 0) {
     return NextResponse.json({ error: "Pick at least one topic." }, { status: 400 });
   }
 
-  // Students never trigger AI generation — they only ever draw from the vetted
-  // shared bank. Only staff (admin/tutor) top it up when it runs short.
-  const { data: profile } = await supabase
-    .from("profiles")
-    .select("role")
-    .eq("id", user.id)
-    .single();
-  const isStaff = profile?.role === "admin" || profile?.role === "tutor";
+  const isStaff = role === "admin" || role === "tutor";
 
   // Building a multi-topic custom paper is a Premium feature. Single-topic
   // practice stays free. (No-op while BILLING_ENABLED is off — everyone is

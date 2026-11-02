@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { createClient } from "@/lib/supabase/server";
+import { requireRole } from "@/lib/auth-guard";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { extractQuestions, friendlyGeminiError } from "@/lib/gemini";
 
@@ -19,20 +19,9 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Supabase not connected." }, { status: 503 });
   }
   const { resourceId } = (await req.json()) as { resourceId: string };
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
-  if (!user) return NextResponse.json({ error: "Not signed in" }, { status: 401 });
-
-  const { data: profile } = await supabase
-    .from("profiles")
-    .select("role")
-    .eq("id", user.id)
-    .single();
-  if (profile?.role !== "admin" && profile?.role !== "tutor") {
-    return NextResponse.json({ error: "Admins or tutors only." }, { status: 403 });
-  }
+  const auth = await requireRole(["admin", "tutor"]);
+  if (!auth.ok) return auth.response;
+  const { supabase } = auth;
 
   // RLS ensures the caller can only read their own (or, as admin, any) resource.
   const { data: resource } = await supabase
