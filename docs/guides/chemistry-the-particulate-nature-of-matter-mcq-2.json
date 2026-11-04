@@ -1,0 +1,207 @@
+{
+  "topic": "The Particulate Nature of Matter",
+  "topicId": "c9482c5f-adba-4462-a187-2be23f7a33b3",
+  "subjectId": "794b1077-34a4-4beb-9de6-9e068b95dd28",
+  "questions": [
+    {
+      "lo": "2.1a",
+      "stem": "Which description matches the particles in a solid?",
+      "options": [
+        { "label": "A", "text": "Closely packed in a regular arrangement, vibrating about fixed positions", "correct": true, "rationale": "Solid particles are closely packed, regular, and only vibrate in place." },
+        { "label": "B", "text": "Close together but irregular, sliding past one another", "correct": false, "rationale": "That describes a liquid." },
+        { "label": "C", "text": "Far apart and moving quickly in random directions", "correct": false, "rationale": "That describes a gas." },
+        { "label": "D", "text": "Spread out evenly with no forces between them", "correct": false, "rationale": "Solid particles have strong forces between them." }
+      ]
+    },
+    {
+      "lo": "2.1a",
+      "stem": "Which state of matter has a fixed volume but takes the shape of its container?",
+      "options": [
+        { "label": "A", "text": "Solid", "correct": false, "rationale": "A solid has a fixed shape as well." },
+        { "label": "B", "text": "Liquid", "correct": true, "rationale": "A liquid has a fixed volume but no fixed shape, so it takes the shape of its container." },
+        { "label": "C", "text": "Gas", "correct": false, "rationale": "A gas has no fixed volume." },
+        { "label": "D", "text": "None of them", "correct": false, "rationale": "A liquid fits this description." }
+      ]
+    },
+    {
+      "lo": "2.1a",
+      "stem": "What is the name of the change of state from a gas to a liquid?",
+      "options": [
+        { "label": "A", "text": "Condensation", "correct": true, "rationale": "Gas to liquid is condensation." },
+        { "label": "B", "text": "Freezing", "correct": false, "rationale": "Freezing is liquid to solid." },
+        { "label": "C", "text": "Boiling", "correct": false, "rationale": "Boiling is liquid to gas." },
+        { "label": "D", "text": "Melting", "correct": false, "rationale": "Melting is solid to liquid." }
+      ]
+    },
+    {
+      "lo": "2.1a",
+      "stem": "Which change of state involves particles gaining enough energy to break free into a regular-to-random change from solid to liquid?",
+      "options": [
+        { "label": "A", "text": "Melting", "correct": true, "rationale": "Melting is solid to liquid as particles gain energy and the regular structure breaks down." },
+        { "label": "B", "text": "Condensation", "correct": false, "rationale": "Condensation is gas to liquid." },
+        { "label": "C", "text": "Sublimation", "correct": false, "rationale": "Sublimation is solid straight to gas." },
+        { "label": "D", "text": "Freezing", "correct": false, "rationale": "Freezing is liquid to solid." }
+      ]
+    },
+    {
+      "lo": "2.1a",
+      "stem": "Which change of state releases energy to the surroundings?",
+      "options": [
+        { "label": "A", "text": "Melting", "correct": false, "rationale": "Melting takes in energy." },
+        { "label": "B", "text": "Boiling", "correct": false, "rationale": "Boiling takes in energy." },
+        { "label": "C", "text": "Freezing", "correct": true, "rationale": "Freezing (and condensation) release energy as the particles come closer and form bonds." },
+        { "label": "D", "text": "Sublimation of a solid to a gas", "correct": false, "rationale": "This takes in energy." }
+      ]
+    },
+    {
+      "lo": "2.1a",
+      "stem": "While a liquid is boiling at its boiling point, the energy supplied is mainly used to...",
+      "options": [
+        { "label": "A", "text": "raise the temperature of the liquid", "correct": false, "rationale": "The temperature stays constant during boiling." },
+        { "label": "B", "text": "overcome the forces of attraction between the particles", "correct": true, "rationale": "The energy overcomes the forces holding the particles together so they can escape as a gas." },
+        { "label": "C", "text": "create new particles", "correct": false, "rationale": "Particles are not created." },
+        { "label": "D", "text": "slow the particles down", "correct": false, "rationale": "Heating speeds particles up, not slows them." }
+      ]
+    },
+    {
+      "lo": "2.1b",
+      "stem": "A purple crystal of potassium manganate(VII) is placed at the bottom of a beaker of still water, and the colour slowly spreads through the water. This is evidence that...",
+      "options": [
+        { "label": "A", "text": "the water is being heated", "correct": false, "rationale": "Diffusion happens without heating; the water is still." },
+        { "label": "B", "text": "particles are moving and have spaces between them", "correct": true, "rationale": "The colour spreads by diffusion, showing the particles move and there are gaps between them." },
+        { "label": "C", "text": "the crystal is dissolving only", "correct": false, "rationale": "The spreading of colour shows movement of particles, i.e. diffusion." },
+        { "label": "D", "text": "water particles do not move", "correct": false, "rationale": "The opposite — it shows particles do move." }
+      ]
+    },
+    {
+      "lo": "2.1b",
+      "stem": "Diffusion does not take place in solids because the particles in a solid...",
+      "options": [
+        { "label": "A", "text": "are too heavy", "correct": false, "rationale": "Mass is not the reason; it is their fixed positions." },
+        { "label": "B", "text": "can only vibrate about fixed positions", "correct": true, "rationale": "Solid particles are held in fixed positions and only vibrate, so they cannot move through the solid." },
+        { "label": "C", "text": "have no energy at all", "correct": false, "rationale": "They still vibrate, so they have some energy." },
+        { "label": "D", "text": "are charged", "correct": false, "rationale": "Charge is not the reason diffusion cannot occur in solids." }
+      ]
+    },
+    {
+      "lo": "2.1c",
+      "stem": "You can smell food being cooked in the kitchen from another room. The best explanation is that the food-smell particles...",
+      "options": [
+        { "label": "A", "text": "are pushed along by the air", "correct": false, "rationale": "The particles diffuse by themselves; they are not pushed." },
+        { "label": "B", "text": "diffuse from a high concentration in the kitchen to a low concentration in the other room", "correct": true, "rationale": "The particles move randomly and spread from high to low concentration." },
+        { "label": "C", "text": "are heavier than air so they sink into the room", "correct": false, "rationale": "Diffusion, not sinking, spreads the smell." },
+        { "label": "D", "text": "dissolve in the walls", "correct": false, "rationale": "They diffuse through the air as a gas." }
+      ]
+    },
+    {
+      "lo": "2.1d",
+      "stem": "Two gases are released at the same temperature. The gas with the higher molecular mass will...",
+      "options": [
+        { "label": "A", "text": "diffuse faster", "correct": false, "rationale": "Heavier particles move more slowly." },
+        { "label": "B", "text": "diffuse more slowly", "correct": true, "rationale": "A higher molecular mass means slower-moving particles, so slower diffusion." },
+        { "label": "C", "text": "not diffuse at all", "correct": false, "rationale": "It still diffuses, just more slowly." },
+        { "label": "D", "text": "diffuse at the same rate as the lighter gas", "correct": false, "rationale": "Rate depends on molecular mass, so they differ." }
+      ]
+    },
+    {
+      "lo": "2.1d",
+      "stem": "Why does a higher temperature increase the rate of diffusion of a gas?",
+      "options": [
+        { "label": "A", "text": "The particles become larger", "correct": false, "rationale": "Particle size does not change." },
+        { "label": "B", "text": "The particles gain more kinetic energy and move faster", "correct": true, "rationale": "More kinetic energy means faster-moving particles, so faster diffusion." },
+        { "label": "C", "text": "The particles gain more charge", "correct": false, "rationale": "Charge is not involved." },
+        { "label": "D", "text": "There are more particles", "correct": false, "rationale": "The number of particles does not change with temperature." }
+      ]
+    },
+    {
+      "lo": "2.2a",
+      "stem": "What is the relative charge of an electron?",
+      "options": [
+        { "label": "A", "text": "+1", "correct": false, "rationale": "That is the charge of a proton." },
+        { "label": "B", "text": "0", "correct": false, "rationale": "That is the charge of a neutron." },
+        { "label": "C", "text": "−1", "correct": true, "rationale": "An electron has a relative charge of −1." },
+        { "label": "D", "text": "−1/1840", "correct": false, "rationale": "1/1840 is the relative mass of an electron, not its charge." }
+      ]
+    },
+    {
+      "lo": "2.2a",
+      "stem": "Which two particles each have a relative mass of 1?",
+      "options": [
+        { "label": "A", "text": "Proton and electron", "correct": false, "rationale": "An electron's mass is negligible (1/1840)." },
+        { "label": "B", "text": "Neutron and electron", "correct": false, "rationale": "An electron's mass is negligible." },
+        { "label": "C", "text": "Proton and neutron", "correct": true, "rationale": "Both a proton and a neutron have a relative mass of 1." },
+        { "label": "D", "text": "Electron and nucleus", "correct": false, "rationale": "The electron's mass is negligible." }
+      ]
+    },
+    {
+      "lo": "2.2a",
+      "stem": "Where is almost all of the mass of an atom concentrated?",
+      "options": [
+        { "label": "A", "text": "In the electron shells", "correct": false, "rationale": "Electrons have negligible mass." },
+        { "label": "B", "text": "In the nucleus", "correct": true, "rationale": "The protons and neutrons in the nucleus carry almost all the mass." },
+        { "label": "C", "text": "Spread evenly across the atom", "correct": false, "rationale": "The mass is concentrated in the nucleus." },
+        { "label": "D", "text": "In the empty space", "correct": false, "rationale": "Empty space has no mass." }
+      ]
+    },
+    {
+      "lo": "2.2b",
+      "stem": "What is the maximum number of electrons that the first shell of an atom can hold?",
+      "options": [
+        { "label": "A", "text": "2", "correct": true, "rationale": "The first shell holds a maximum of 2 electrons." },
+        { "label": "B", "text": "8", "correct": false, "rationale": "8 is the maximum for the next shells, not the first." },
+        { "label": "C", "text": "18", "correct": false, "rationale": "This is beyond the G3 treatment and not the first shell." },
+        { "label": "D", "text": "1", "correct": false, "rationale": "The first shell can hold up to 2 electrons." }
+      ]
+    },
+    {
+      "lo": "2.2c",
+      "stem": "The proton (atomic) number of an atom tells you the number of...",
+      "options": [
+        { "label": "A", "text": "protons in the nucleus", "correct": true, "rationale": "The proton number is the number of protons in the nucleus." },
+        { "label": "B", "text": "protons and neutrons", "correct": false, "rationale": "That is the nucleon number." },
+        { "label": "C", "text": "neutrons only", "correct": false, "rationale": "The proton number counts protons, not neutrons." },
+        { "label": "D", "text": "electrons in the outer shell", "correct": false, "rationale": "It counts protons in the nucleus." }
+      ]
+    },
+    {
+      "lo": "2.2d",
+      "stem": "An atom of phosphorus is represented as (nucleon number 31, proton number 15). How many neutrons does it contain?",
+      "options": [
+        { "label": "A", "text": "15", "correct": false, "rationale": "15 is the number of protons." },
+        { "label": "B", "text": "16", "correct": true, "rationale": "Neutrons = 31 − 15 = 16." },
+        { "label": "C", "text": "31", "correct": false, "rationale": "31 is the nucleon number." },
+        { "label": "D", "text": "46", "correct": false, "rationale": "This adds the numbers instead of subtracting." }
+      ]
+    },
+    {
+      "lo": "2.2e",
+      "stem": "Which pair of atoms are isotopes of the same element?",
+      "options": [
+        { "label": "A", "text": "One with 6 protons and 6 neutrons, and one with 6 protons and 8 neutrons", "correct": true, "rationale": "Same proton number (6) but different neutrons, so they are isotopes." },
+        { "label": "B", "text": "One with 6 protons and one with 7 protons", "correct": false, "rationale": "Different proton numbers means different elements." },
+        { "label": "C", "text": "One with 8 protons and one with 6 protons, both with 8 neutrons", "correct": false, "rationale": "Different proton numbers are different elements." },
+        { "label": "D", "text": "Two atoms with the same number of neutrons but different protons", "correct": false, "rationale": "Isotopes have the same protons and different neutrons, not the reverse." }
+      ]
+    },
+    {
+      "lo": "2.2f",
+      "stem": "A chloride ion has a proton number of 17 and a charge of 1−. How many electrons does it have?",
+      "options": [
+        { "label": "A", "text": "16", "correct": false, "rationale": "A negative ion gains electrons, so it has more than 17, not fewer." },
+        { "label": "B", "text": "17", "correct": false, "rationale": "That is the neutral atom; the 1− ion has gained an electron." },
+        { "label": "C", "text": "18", "correct": true, "rationale": "A 1− ion has gained 1 electron: 17 + 1 = 18." },
+        { "label": "D", "text": "35", "correct": false, "rationale": "35 is the nucleon number of common chlorine, not the electron count." }
+      ]
+    },
+    {
+      "lo": "2.2f",
+      "stem": "A nitrogen atom has a proton number of 7 and a nucleon number of 14. How many protons, neutrons and electrons does it have?",
+      "options": [
+        { "label": "A", "text": "7 protons, 7 neutrons, 7 electrons", "correct": true, "rationale": "Protons = 7, electrons = 7 (neutral atom), neutrons = 14 − 7 = 7." },
+        { "label": "B", "text": "7 protons, 14 neutrons, 7 electrons", "correct": false, "rationale": "Neutrons = nucleon − proton = 14 − 7 = 7, not 14." },
+        { "label": "C", "text": "14 protons, 7 neutrons, 14 electrons", "correct": false, "rationale": "The proton number is 7, not 14." },
+        { "label": "D", "text": "7 protons, 7 neutrons, 14 electrons", "correct": false, "rationale": "A neutral atom has equal protons and electrons, so 7 electrons." }
+      ]
+    }
+  ]
+}

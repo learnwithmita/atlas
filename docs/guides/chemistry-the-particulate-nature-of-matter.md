@@ -55,8 +55,8 @@ The **kinetic particle theory** says all matter is made of tiny particles that a
 
 Everyday examples are explained the same way: particles move randomly and spread from where there are many of them to where there are few.
 
-- The **smell of perfume or cooking aromas** spreads across a room because the gas particles **diffuse** through the air.
-- **Tea or coffee** colour spreads through hot water because the dissolved particles diffuse through the liquid.
+- The **smell of perfume or cooking aromas** spreads across a room because the gas particles **move randomly and diffuse** through the air, from the **high concentration** near the source to the **low concentration** in the rest of the room, until they are evenly spread and reach your nose.
+- **Tea or coffee** colour spreads through hot water because the coloured particles **diffuse** from the **high concentration** around the grains to the **low concentration** in the rest of the water, until the colour is even throughout.
 
 **Examiner wants.** Always explain in terms of **particles moving from high to low concentration**, not just "the smell travels". **Common mistakes:** saying the air "pushes" the smell, instead of the particles diffusing by themselves.
 
@@ -164,7 +164,10 @@ For an **ion** (a charged particle), only the **electrons** change:
 - a **negative** ion has **gained** electrons: electrons = protons + charge. For example a 2− ion has 2 more electrons than protons.
 - the number of protons and neutrons stays the **same** as in the atom.
 
-> Worked example: the ion ²⁴₁₂Mg²⁺ has 12 protons, 24 − 12 = 12 neutrons, and 12 − 2 = **10 electrons**.
+> **Worked example** — the ion ²⁴₁₂Mg²⁺. Here the **nucleon number is 24** and the **proton number is 12** (and the charge is 2+).
+> - **protons** = proton number = **12**
+> - **neutrons** = nucleon number − proton number = 24 − 12 = **12**
+> - **electrons** = protons − charge = 12 − 2 = **10** (it is a 2+ ion, so it has **lost 2 electrons**; the protons and neutrons do not change)
 
 **Keywords:** ion, lost electrons, gained electrons, protons unchanged.
 
