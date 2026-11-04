@@ -111,6 +111,8 @@ export async function POST(req: Request) {
           topicId: r.topicId,
           source: null,
           imageUrl: null,
+          options: null,
+          hasHint: false,
         });
       }
       if (inserted.length > 0) source = served.length > inserted.length ? "mixed" : "ai";

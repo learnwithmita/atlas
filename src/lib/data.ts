@@ -2028,6 +2028,12 @@ export async function getBackupExamQuestions(
 
 // ── Shared question bank ─────────────────────────────────────────────────────
 
+export type McqOption = {
+  label: string;
+  text: string;
+  correct: boolean;
+  rationale: string | null;
+};
 export type ServedQuestion = {
   id: string;
   bankId: string | null; // generated_questions id (has a stored scheme) or null
@@ -2039,6 +2045,8 @@ export type ServedQuestion = {
   topicId: string | null;
   source: string | null;
   imageUrl: string | null;
+  options: McqOption[] | null; // MCQ only
+  hasHint: boolean; // open-ended: whether a hint exists (fetched on demand)
 };
 
 /**
@@ -2097,13 +2105,23 @@ export async function serveBankQuestions(
   const out: ServedQuestion[] = [];
 
   // 1) AI-generated bank rows (with schemes), least-served first.
-  const { data: genRows } = await supabase
+  // Tolerate the 0031 columns (options, hint) not existing yet.
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  let genResp: any = await supabase
     .from("generated_questions")
-    .select("id, topic_id, stem, marks, type, command_words")
+    .select("id, topic_id, stem, marks, type, command_words, options, hint")
     .in("topic_id", servingIds)
     .order("times_served", { ascending: true })
     .limit(300);
-  for (const q of genRows ?? []) {
+  if (genResp.error)
+    genResp = await supabase
+      .from("generated_questions")
+      .select("id, topic_id, stem, marks, type, command_words")
+      .in("topic_id", servingIds)
+      .order("times_served", { ascending: true })
+      .limit(300);
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  for (const q of (genResp.data ?? []) as any[]) {
     if (seen.has(q.id)) continue;
     out.push({
       id: q.id,
@@ -2116,6 +2134,8 @@ export async function serveBankQuestions(
       topicId: q.topic_id ?? null,
       source: null,
       imageUrl: null,
+      options: Array.isArray(q.options) ? q.options : null,
+      hasHint: !!q.hint,
     });
   }
 
@@ -2148,6 +2168,8 @@ export async function serveBankQuestions(
       topicId: q.topic_id ?? null,
       source: src,
       imageUrl: q.image_url ?? null,
+      options: null,
+      hasHint: false,
     });
   }
 

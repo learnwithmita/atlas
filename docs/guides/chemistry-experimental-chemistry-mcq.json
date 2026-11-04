@@ -1,0 +1,207 @@
+{
+  "topic": "Experimental Chemistry",
+  "topicId": "26c35d55-6e0e-41ce-af41-f8b1801a57f2",
+  "subjectId": "794b1077-34a4-4beb-9de6-9e068b95dd28",
+  "questions": [
+    {
+      "lo": "1.1a",
+      "stem": "Which piece of apparatus delivers one fixed, accurate volume of liquid, such as 25.0 cm3?",
+      "options": [
+        { "label": "A", "text": "Measuring cylinder", "correct": false, "rationale": "A measuring cylinder is quick but not accurate (± 0.5 cm3)." },
+        { "label": "B", "text": "Pipette", "correct": true, "rationale": "A pipette delivers one fixed, accurate volume (e.g. 25.0 cm3, ± 0.05 cm3)." },
+        { "label": "C", "text": "Burette", "correct": false, "rationale": "A burette is accurate but delivers a variable volume read off a scale, not one fixed volume." },
+        { "label": "D", "text": "Beaker", "correct": false, "rationale": "A beaker is only for holding liquids, not measuring accurately." }
+      ]
+    },
+    {
+      "lo": "1.1a",
+      "stem": "In a titration, which apparatus is used to add a variable, accurately measured volume of solution?",
+      "options": [
+        { "label": "A", "text": "Pipette", "correct": false, "rationale": "A pipette gives only one fixed volume, not a variable one." },
+        { "label": "B", "text": "Burette", "correct": true, "rationale": "A burette delivers any volume accurately (each reading to 0.05 cm3) — ideal for titrations." },
+        { "label": "C", "text": "Measuring cylinder", "correct": false, "rationale": "Not accurate enough for a titration." },
+        { "label": "D", "text": "Gas syringe", "correct": false, "rationale": "A gas syringe measures gas volume, not liquids." }
+      ]
+    },
+    {
+      "lo": "1.1a",
+      "stem": "Which apparatus is most suitable for measuring the volume of a gas produced in a reaction?",
+      "options": [
+        { "label": "A", "text": "Burette", "correct": false, "rationale": "A burette measures liquids." },
+        { "label": "B", "text": "Pipette", "correct": false, "rationale": "A pipette measures a fixed volume of liquid." },
+        { "label": "C", "text": "Gas syringe", "correct": true, "rationale": "A gas syringe collects and measures the volume of a gas directly." },
+        { "label": "D", "text": "Thermometer", "correct": false, "rationale": "A thermometer measures temperature." }
+      ]
+    },
+    {
+      "lo": "1.1b",
+      "stem": "Which drying agent is the only suitable one for drying ammonia gas?",
+      "options": [
+        { "label": "A", "text": "Concentrated sulfuric acid", "correct": false, "rationale": "Ammonia is basic and reacts with the acid, so it cannot dry ammonia." },
+        { "label": "B", "text": "Fused calcium chloride", "correct": false, "rationale": "Calcium chloride reacts with ammonia, so it cannot dry it." },
+        { "label": "C", "text": "Calcium oxide", "correct": true, "rationale": "Calcium oxide is basic and does not react with ammonia, so it can dry it." },
+        { "label": "D", "text": "Anhydrous copper(II) sulfate", "correct": false, "rationale": "This is a test for water, not a drying agent in this syllabus." }
+      ]
+    },
+    {
+      "lo": "1.1b",
+      "stem": "Ammonia is less dense than air and very soluble in water. How should dry ammonia be collected?",
+      "options": [
+        { "label": "A", "text": "Over water", "correct": false, "rationale": "Ammonia is very soluble, so it would dissolve in the water." },
+        { "label": "B", "text": "Downward delivery into an upright gas jar", "correct": false, "rationale": "That method is for gases denser than air." },
+        { "label": "C", "text": "Upward delivery into an inverted gas jar", "correct": true, "rationale": "A gas less dense than air is collected by upward delivery (downward displacement of air) in an inverted jar." },
+        { "label": "D", "text": "In a gas syringe over water", "correct": false, "rationale": "It would still dissolve in the water and is unnecessary for collection." }
+      ]
+    },
+    {
+      "lo": "1.1b",
+      "stem": "Carbon dioxide is denser than air and only slightly soluble in water. Which is the best collection method for dry carbon dioxide?",
+      "options": [
+        { "label": "A", "text": "Upward delivery into an inverted gas jar", "correct": false, "rationale": "That is for gases less dense than air." },
+        { "label": "B", "text": "Downward delivery into an upright gas jar", "correct": true, "rationale": "A gas denser than air is collected by downward delivery (upward displacement of air) in an upright jar." },
+        { "label": "C", "text": "Collection over water", "correct": false, "rationale": "Possible, but it would not be dry, and the question asks for dry carbon dioxide." },
+        { "label": "D", "text": "In a separating funnel", "correct": false, "rationale": "A separating funnel is for immiscible liquids, not gases." }
+      ]
+    },
+    {
+      "lo": "1.1b",
+      "stem": "Which pair of apparatus could be used to follow the rate of a reaction that gives off a gas?",
+      "options": [
+        { "label": "A", "text": "Gas syringe and stopwatch", "correct": true, "rationale": "Measure the volume of gas with the gas syringe against time on the stopwatch." },
+        { "label": "B", "text": "Pipette and thermometer", "correct": false, "rationale": "Neither measures the gas given off over time." },
+        { "label": "C", "text": "Burette and balance", "correct": false, "rationale": "A burette measures liquid volume; this pair does not track the gas over time together." },
+        { "label": "D", "text": "Separating funnel and stopwatch", "correct": false, "rationale": "A separating funnel does not measure gas volume." }
+      ]
+    },
+    {
+      "lo": "1.2a",
+      "stem": "Which method separates an insoluble solid from a liquid?",
+      "options": [
+        { "label": "A", "text": "Filtration", "correct": true, "rationale": "Filtration traps the insoluble solid (residue) and lets the liquid (filtrate) pass through." },
+        { "label": "B", "text": "Distillation", "correct": false, "rationale": "Distillation separates a solvent from a dissolved solid, not an insoluble one." },
+        { "label": "C", "text": "Chromatography", "correct": false, "rationale": "Chromatography separates dissolved, soluble substances." },
+        { "label": "D", "text": "Crystallisation", "correct": false, "rationale": "Crystallisation obtains a solid from its solution, not an insoluble solid from a liquid." }
+      ]
+    },
+    {
+      "lo": "1.2a",
+      "stem": "Which method is used to obtain pure water from a solution of sodium chloride in water?",
+      "options": [
+        { "label": "A", "text": "Filtration", "correct": false, "rationale": "Sodium chloride is dissolved, so filtration would not remove it." },
+        { "label": "B", "text": "Simple distillation", "correct": true, "rationale": "The water boils off and is condensed (the distillate); the dissolved salt is left behind." },
+        { "label": "C", "text": "Crystallisation", "correct": false, "rationale": "Crystallisation gives back the salt, not pure water." },
+        { "label": "D", "text": "Evaporation to dryness", "correct": false, "rationale": "This removes the water as vapour and leaves the salt; it does not collect pure water." }
+      ]
+    },
+    {
+      "lo": "1.2a",
+      "stem": "Ethanol (boiling point 78 C) and water (boiling point 100 C) are miscible. How are they best separated?",
+      "options": [
+        { "label": "A", "text": "Separating funnel", "correct": false, "rationale": "A separating funnel only works for immiscible liquids." },
+        { "label": "B", "text": "Filtration", "correct": false, "rationale": "Filtration does not separate two liquids." },
+        { "label": "C", "text": "Fractional distillation", "correct": true, "rationale": "Miscible liquids with different boiling points are separated by fractional distillation; ethanol distils over first." },
+        { "label": "D", "text": "Paper chromatography", "correct": false, "rationale": "Chromatography is for small amounts of dissolved substances, not bulk liquids." }
+      ]
+    },
+    {
+      "lo": "1.2a",
+      "stem": "Which apparatus separates two immiscible liquids such as oil and water?",
+      "options": [
+        { "label": "A", "text": "Separating funnel", "correct": true, "rationale": "The two layers settle and the lower, denser layer is run off through the tap." },
+        { "label": "B", "text": "Fractionating column", "correct": false, "rationale": "A fractionating column separates miscible liquids by boiling point." },
+        { "label": "C", "text": "Filter funnel", "correct": false, "rationale": "A filter funnel separates an insoluble solid from a liquid." },
+        { "label": "D", "text": "Condenser", "correct": false, "rationale": "A condenser cools vapour; it does not separate immiscible liquids." }
+      ]
+    },
+    {
+      "lo": "1.2a",
+      "stem": "A salt decomposes when heated strongly. Which method should be used to obtain pure crystals of it from its solution?",
+      "options": [
+        { "label": "A", "text": "Evaporation to dryness", "correct": false, "rationale": "Strong heating would decompose the salt." },
+        { "label": "B", "text": "Crystallisation", "correct": true, "rationale": "Heat to a saturated solution, then cool to form crystals, filter and dry — no strong heating of the solid." },
+        { "label": "C", "text": "Distillation", "correct": false, "rationale": "Distillation collects the solvent, not the salt crystals." },
+        { "label": "D", "text": "Sublimation", "correct": false, "rationale": "Sublimation is for solids that turn straight to vapour, not for a salt in solution." }
+      ]
+    },
+    {
+      "lo": "1.2a",
+      "stem": "A mixture of sodium chloride and which substance can be separated by sublimation?",
+      "options": [
+        { "label": "A", "text": "Sugar", "correct": false, "rationale": "Sugar does not sublime; it decomposes on heating." },
+        { "label": "B", "text": "Sand", "correct": false, "rationale": "Sand does not sublime." },
+        { "label": "C", "text": "Ammonium chloride", "correct": true, "rationale": "Ammonium chloride sublimes, so it can be separated from sodium chloride by heating." },
+        { "label": "D", "text": "Calcium carbonate", "correct": false, "rationale": "Calcium carbonate does not sublime." }
+      ]
+    },
+    {
+      "lo": "1.2c",
+      "stem": "Which statement about an Rf value is always true?",
+      "options": [
+        { "label": "A", "text": "It is always greater than 1", "correct": false, "rationale": "A substance never travels further than the solvent front, so Rf is less than 1." },
+        { "label": "B", "text": "It is always less than 1 and has no units", "correct": true, "rationale": "Rf is a ratio of two distances, so it is less than 1 and has no units." },
+        { "label": "C", "text": "It is measured in centimetres", "correct": false, "rationale": "Rf is a ratio, so it has no units." },
+        { "label": "D", "text": "It changes with the amount of sample used", "correct": false, "rationale": "Under the same conditions a substance has a fixed Rf, regardless of the amount." }
+      ]
+    },
+    {
+      "lo": "1.2c",
+      "stem": "How is the Rf value of a spot calculated?",
+      "options": [
+        { "label": "A", "text": "Distance moved by the solvent front / distance moved by the substance", "correct": false, "rationale": "This is upside down; it would give a value greater than 1." },
+        { "label": "B", "text": "Distance moved by the substance / distance moved by the solvent front", "correct": true, "rationale": "Rf = distance moved by the substance divided by the distance moved by the solvent front." },
+        { "label": "C", "text": "Distance moved by the substance x distance moved by the solvent front", "correct": false, "rationale": "Rf is a ratio, not a product." },
+        { "label": "D", "text": "Distance from the top of the paper to the spot", "correct": false, "rationale": "Distances are measured from the baseline, and Rf is a ratio." }
+      ]
+    },
+    {
+      "lo": "1.2c",
+      "stem": "On a paper chromatogram, how can you tell that a substance is pure?",
+      "options": [
+        { "label": "A", "text": "It produces a single spot", "correct": true, "rationale": "A pure substance gives one spot; a mixture gives more than one." },
+        { "label": "B", "text": "It produces several spots", "correct": false, "rationale": "Several spots indicate a mixture." },
+        { "label": "C", "text": "Its spot stays on the baseline", "correct": false, "rationale": "Staying on the baseline only means it is insoluble in that solvent, not that it is pure." },
+        { "label": "D", "text": "Its spot reaches the solvent front", "correct": false, "rationale": "Reaching the solvent front does not indicate purity." }
+      ]
+    },
+    {
+      "lo": "1.2d",
+      "stem": "Why is a locating agent used in the chromatography of colourless substances such as amino acids?",
+      "options": [
+        { "label": "A", "text": "To make the solvent move faster", "correct": false, "rationale": "A locating agent does not change how the solvent moves." },
+        { "label": "B", "text": "To make the colourless spots visible", "correct": true, "rationale": "It reacts with the colourless spots to form coloured ones, so their positions (and Rf values) can be seen." },
+        { "label": "C", "text": "To dissolve the amino acids", "correct": false, "rationale": "The solvent dissolves and carries the substances, not the locating agent." },
+        { "label": "D", "text": "To make the substances pure", "correct": false, "rationale": "A locating agent does not purify anything." }
+      ]
+    },
+    {
+      "lo": "1.2e",
+      "stem": "Which of these is a property of a pure substance?",
+      "options": [
+        { "label": "A", "text": "It melts over a range of temperatures", "correct": false, "rationale": "Melting over a range is a sign of an impure substance." },
+        { "label": "B", "text": "It has a sharp, fixed melting point", "correct": true, "rationale": "A pure substance melts at one sharp, fixed temperature." },
+        { "label": "C", "text": "Its boiling point changes each time", "correct": false, "rationale": "A pure substance has a fixed boiling point." },
+        { "label": "D", "text": "It always contains more than one element", "correct": false, "rationale": "Purity is about having only one substance, not about the number of elements." }
+      ]
+    },
+    {
+      "lo": "1.2e",
+      "stem": "What is the effect of an impurity on the melting point of a solid?",
+      "options": [
+        { "label": "A", "text": "Raises it and makes it sharp", "correct": false, "rationale": "An impurity lowers the melting point, it does not raise it." },
+        { "label": "B", "text": "Lowers it and makes it melt over a range", "correct": true, "rationale": "An impurity lowers the melting point and causes melting over a range of temperatures." },
+        { "label": "C", "text": "Has no effect on the melting point", "correct": false, "rationale": "Impurities do change the melting point." },
+        { "label": "D", "text": "Raises it and makes it melt over a range", "correct": false, "rationale": "The melting point is lowered, not raised." }
+      ]
+    },
+    {
+      "lo": "1.2f",
+      "stem": "Why is it important to test the purity of chemicals used in medicines and foodstuffs?",
+      "options": [
+        { "label": "A", "text": "Impurities make them cheaper", "correct": false, "rationale": "Cost is not the safety reason for testing purity." },
+        { "label": "B", "text": "Impurities may be toxic or harmful to health", "correct": true, "rationale": "Impurities may be toxic, and a known purity is needed so the correct, safe dose can be given." },
+        { "label": "C", "text": "Impurities improve the taste", "correct": false, "rationale": "This is not a reason to ensure purity of medicines." },
+        { "label": "D", "text": "Impurities raise the melting point", "correct": false, "rationale": "This is a physical effect, not the reason purity matters for safety." }
+      ]
+    }
+  ]
+}
