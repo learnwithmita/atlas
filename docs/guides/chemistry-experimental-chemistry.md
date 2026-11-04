@@ -10,17 +10,19 @@
 
 Learn the correct name for each measuring instrument, and when each volume apparatus is used.
 
-| Quantity | Apparatus | Notes |
+| Quantity | Apparatus | Reads to (precision) |
 |---|---|---|
-| Time | **stopwatch** (stop-clock) | measured in seconds |
-| Temperature | **thermometer** | measured in degrees Celsius (°C) |
-| Mass | (electronic) **balance** | measured in grams (g) |
-| Volume of a liquid, approximate | **measuring cylinder** | quick but not very accurate |
-| Fixed accurate volume of a liquid | **pipette** | delivers one fixed volume, e.g. 25.0 cm³ |
-| Variable accurate volume of a liquid | **burette** | used in titrations; read to 0.05 cm³ |
-| Volume of a gas | **gas syringe** | collects and measures a gas directly |
+| Time | **stopwatch** (stop-clock) | nearest 0.1 to 1 s (limited by your reaction time) |
+| Temperature | **thermometer** | nearest 0.5 °C |
+| Mass | (electronic) **balance** | nearest 0.01 g (2 decimal places) |
+| Volume of a liquid, rough | **measuring cylinder** | nearest 0.5 to 1 cm³ (least precise) |
+| Fixed volume of a liquid | **pipette** | delivers a fixed 25.0 cm³, to ± 0.05 cm³ |
+| Any accurate volume of a liquid | **burette** | each reading to the nearest 0.05 cm³ (used in titrations) |
+| Volume of a gas | **gas syringe** | nearest 0.5 to 1 cm³ |
 
-> **Accuracy order (liquids):** a **pipette** and a **burette** are more accurate than a **measuring cylinder**. Use the accurate apparatus whenever a precise volume matters (for example in a titration).
+> **Precision:** the more decimal places an instrument reads to, the more precise it is. A **burette** (0.05 cm³) and a **pipette** (25.0 cm³, ± 0.05 cm³) are far more precise than a **measuring cylinder** (± 0.5 cm³), so use them whenever an exact volume matters (for example in a titration). A **titre** is the difference between two burette readings (start and end).
+
+![Measuring apparatus](../diagrams/experimental-chemistry/measuring-apparatus.png)
 
 **Keywords:** burette, pipette, measuring cylinder, gas syringe, balance, thermometer, stopwatch.
 
@@ -50,6 +52,12 @@ Learn the correct name for each measuring instrument, and when each volume appar
 
 > A gas that is **very soluble in water cannot be collected over water** (it would dissolve). Collect it by displacement of air instead.
 
+![Collecting a gas over water](../diagrams/experimental-chemistry/gas-over-water.png)
+
+![Downward delivery for a gas denser than air](../diagrams/experimental-chemistry/gas-downward.png)
+
+![Upward delivery for a gas less dense than air](../diagrams/experimental-chemistry/gas-upward.png)
+
 **Measuring the rate of a reaction** (where a gas is given off):
 
 - Measure the **volume of gas** produced against time, using a **gas syringe** (or an inverted measuring cylinder over water), with a **stopwatch** for time.
@@ -72,7 +80,7 @@ Know each method, what it separates, and the key term for each step.
 - **Crystallisation** gives a pure solid from its solution: heat the solution to evaporate some water until it is **saturated** (a hot saturated solution), then leave it to **cool** so **crystals** form; filter off and dry the crystals. Use crystallisation for a solid that would **decompose** if heated strongly, or whose solubility changes a lot with temperature (for example hydrated salts).
 - **Evaporation to dryness** boils off all the solvent to leave the solid. Only use it for a solid that is **stable to heat**.
 
-<!-- [DIAGRAM: simple filtration setup: filter funnel with folded filter paper sitting in a conical flask, labelled residue (in paper) and filtrate (in flask)] -->
+![Filtration](../diagrams/experimental-chemistry/filtration.png)
 
 ### (ii) Sublimation
 - **Sublimation** separates a solid that **sublimes** (turns straight from solid to gas on heating, then back to solid on cooling) from one that does not. Examples that sublime: **ammonium chloride**, **iodine**.
@@ -81,10 +89,12 @@ Know each method, what it separates, and the key term for each step.
 - **Distillation** (simple) separates a **pure solvent from a solution**: the solvent boils off, is **condensed** back to a liquid in the condenser, and collected (the **distillate**); the dissolved solid is left behind. Example: obtaining pure water from salt water.
 - **Fractional distillation** separates two or more **miscible liquids with different boiling points**, using a **fractionating column**. The liquid with the **lower boiling point** distils over first. Examples: ethanol from a mixture of ethanol and water; separating liquid air; refining crude oil. *(See also Organic Chemistry 11.1b.)*
 
-<!-- [DIAGRAM: fractional distillation apparatus: round-bottomed flask on heat, fractionating column, thermometer at the top, condenser with water in and out, collecting flask] -->
+![Fractional distillation](../diagrams/experimental-chemistry/fractional-distillation.png)
 
 ### (iv) Separating funnel
 - A **separating funnel** separates two **immiscible liquids** (liquids that do not mix and form two layers) of **different densities**, for example oil and water. Open the tap to run off the **lower (denser) layer** first.
+
+![Separating funnel](../diagrams/experimental-chemistry/separating-funnel.png)
 
 ### (v) Paper chromatography
 - **Paper chromatography** separates a mixture of **dissolved, soluble substances** (such as dyes or pigments). The components move at different rates because they have **different solubilities** in the solvent and are attracted to the paper to different extents. The more soluble a substance, the further it travels.
@@ -121,7 +131,7 @@ Match the method to the type of mixture:
 - Under the **same conditions** (same solvent, same paper), a substance always gives the **same Rf value**. So a spot with the **same Rf value as a known sample** (and at the same height) is likely to be the **same substance**.
 - A **pure substance** gives a **single spot**; a mixture gives **more than one spot**.
 
-<!-- [DIAGRAM: paper chromatogram showing the start (baseline) line, the solvent front, one spot for a known sample and two spots for a mixture, with distances marked for an Rf calculation] -->
+![Paper chromatography](../diagrams/experimental-chemistry/chromatography.png)
 
 **Keywords:** Rf value, solvent front, baseline, known sample, single spot, less than 1, no units.
 

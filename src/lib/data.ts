@@ -1307,14 +1307,18 @@ export async function getTopicQuestions(
   if (!isSupabaseConfigured) return { topicName: "", subject: "", questions: [] };
   const supabase = await createClient();
 
-  const { data: topic } = await supabase
-    .from("topics")
-    .select("name, subject:subjects(name)")
-    .eq("id", topicId)
-    .single();
+  // Independent reads in parallel (topic, its subtopics, and the AI bank).
+  const [{ data: topic }, { data: subs }, { data: genRows }] = await Promise.all([
+    supabase.from("topics").select("name, subject:subjects(name)").eq("id", topicId).single(),
+    supabase.from("subtopics").select("id").eq("topic_id", topicId),
+    supabase
+      .from("generated_questions")
+      .select("id, stem, marks, type, command_words, model_answer, mark_scheme")
+      .eq("topic_id", topicId)
+      .limit(300),
+  ]);
 
   // Curated bank questions (via subtopics under this topic).
-  const { data: subs } = await supabase.from("subtopics").select("id").eq("topic_id", topicId);
   const subIds = (subs ?? []).map((s) => s.id);
   let bankQ: BankQuestion[] = [];
   if (subIds.length) {
@@ -1336,12 +1340,7 @@ export async function getTopicQuestions(
     }));
   }
 
-  // AI question bank for this topic (reusable generated questions + schemes).
-  const { data: genRows } = await supabase
-    .from("generated_questions")
-    .select("id, stem, marks, type, command_words, model_answer, mark_scheme")
-    .eq("topic_id", topicId)
-    .limit(300);
+  // AI question bank for this topic (fetched above, in parallel).
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const genQ: BankQuestion[] = (genRows ?? []).map((q: any) => {
     const scheme = Array.isArray(q.mark_scheme) ? q.mark_scheme : [];
@@ -1570,33 +1569,32 @@ export async function getAdminAnalytics(): Promise<AdminAnalytics> {
   if (!isSupabaseConfigured) return empty;
   const supabase = await createClient();
 
-  const { count: totalStudents } = await supabase
-    .from("profiles")
-    .select("id", { count: "exact", head: true })
-    .eq("role", "student");
-
-  const { count: attemptsMarked } = await supabase
-    .from("attempts")
-    .select("id", { count: "exact", head: true });
-
-  // Active this week (distinct users in daily_activity, last 7 days).
+  // All six reads run in parallel — one round-trip instead of six.
   const weekAgo = new Date();
   weekAgo.setDate(weekAgo.getDate() - 7);
-  const { data: activeRows } = await supabase
-    .from("daily_activity")
-    .select("user_id, day")
-    .gte("day", weekAgo.toISOString().slice(0, 10));
-  const activeThisWeek = new Set((activeRows ?? []).map((r) => r.user_id)).size;
-
-  // Mastery joined to topic for aggregation.
-  const { data: masteryRows } = await supabase
-    .from("mastery")
-    .select(
-      `mastery_score, student_id,
+  const [
+    { count: totalStudents },
+    { count: attemptsMarked },
+    { data: activeRows },
+    { data: masteryRows },
+    { data: aiRows },
+    { data: signupRows },
+  ] = await Promise.all([
+    supabase.from("profiles").select("id", { count: "exact", head: true }).eq("role", "student"),
+    supabase.from("attempts").select("id", { count: "exact", head: true }),
+    supabase.from("daily_activity").select("user_id, day").gte("day", weekAgo.toISOString().slice(0, 10)),
+    supabase
+      .from("mastery")
+      .select(
+        `mastery_score, student_id,
        outcome:learning_outcomes ( statement, frequency_score,
          subtopic:subtopics ( name, topic:topics ( name, subject:subjects ( name ) ) ) )`
-    )
-    .limit(5000);
+      )
+      .limit(5000),
+    supabase.from("ai_events").select("operation, cost_usd, latency_ms").limit(5000),
+    supabase.from("profiles").select("created_at").order("created_at", { ascending: false }).limit(2000),
+  ]);
+  const activeThisWeek = new Set((activeRows ?? []).map((r) => r.user_id)).size;
 
   const topicAgg = new Map<
     string,
@@ -1660,11 +1658,7 @@ export async function getAdminAnalytics(): Promise<AdminAnalytics> {
     .sort((a, b) => a.mastery - b.mastery || b.frequency - a.frequency)
     .slice(0, 6);
 
-  // AI events.
-  const { data: aiRows } = await supabase
-    .from("ai_events")
-    .select("operation, cost_usd, latency_ms")
-    .limit(5000);
+  // AI events (fetched above, in parallel).
   const opAgg = new Map<string, { cost: number; calls: number }>();
   let spend = 0;
   let latSum = 0;
@@ -1681,12 +1675,7 @@ export async function getAdminAnalytics(): Promise<AdminAnalytics> {
     opAgg.set(e.operation, o);
   }
 
-  // Signups (from profiles.created_at) last 14 days.
-  const { data: signupRows } = await supabase
-    .from("profiles")
-    .select("created_at")
-    .order("created_at", { ascending: false })
-    .limit(2000);
+  // Signups (fetched above, in parallel) over the last 14 days.
   const dayAgg = new Map<string, number>();
   for (const p of signupRows ?? []) {
     const day = String(p.created_at).slice(0, 10);
