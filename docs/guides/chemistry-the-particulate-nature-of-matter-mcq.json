@@ -1,0 +1,207 @@
+{
+  "topic": "The Particulate Nature of Matter",
+  "topicId": "c9482c5f-adba-4462-a187-2be23f7a33b3",
+  "subjectId": "794b1077-34a4-4beb-9de6-9e068b95dd28",
+  "questions": [
+    {
+      "lo": "2.1a",
+      "stem": "Which description matches the particles in a gas?",
+      "options": [
+        { "label": "A", "text": "Closely packed in a regular pattern, vibrating in place", "correct": false, "rationale": "That describes a solid." },
+        { "label": "B", "text": "Close together but irregular, sliding past one another", "correct": false, "rationale": "That describes a liquid." },
+        { "label": "C", "text": "Far apart and random, moving quickly in all directions", "correct": true, "rationale": "Gas particles are far apart, random and fast-moving, with very weak forces between them." },
+        { "label": "D", "text": "Fixed in position with no movement at all", "correct": false, "rationale": "Particles always move; even in solids they vibrate." }
+      ]
+    },
+    {
+      "lo": "2.1a",
+      "stem": "Which state of matter has both a fixed shape and a fixed volume?",
+      "options": [
+        { "label": "A", "text": "Solid", "correct": true, "rationale": "A solid has a fixed shape and a fixed volume." },
+        { "label": "B", "text": "Liquid", "correct": false, "rationale": "A liquid has a fixed volume but takes the shape of its container." },
+        { "label": "C", "text": "Gas", "correct": false, "rationale": "A gas has neither a fixed shape nor a fixed volume." },
+        { "label": "D", "text": "Both liquid and gas", "correct": false, "rationale": "Neither a liquid nor a gas has a fixed shape." }
+      ]
+    },
+    {
+      "lo": "2.1a",
+      "stem": "What is the name of the change of state from a liquid to a gas?",
+      "options": [
+        { "label": "A", "text": "Condensation", "correct": false, "rationale": "Condensation is gas to liquid." },
+        { "label": "B", "text": "Boiling (evaporation)", "correct": true, "rationale": "Liquid to gas is boiling or evaporation." },
+        { "label": "C", "text": "Melting", "correct": false, "rationale": "Melting is solid to liquid." },
+        { "label": "D", "text": "Sublimation", "correct": false, "rationale": "Sublimation is solid straight to gas." }
+      ]
+    },
+    {
+      "lo": "2.1a",
+      "stem": "What happens to the temperature of a pure substance while it is melting?",
+      "options": [
+        { "label": "A", "text": "It rises steadily", "correct": false, "rationale": "The temperature does not rise during the change of state." },
+        { "label": "B", "text": "It stays constant", "correct": true, "rationale": "Energy is used to overcome forces between particles, so the temperature stays constant." },
+        { "label": "C", "text": "It falls", "correct": false, "rationale": "Heat is still being supplied, so it does not fall." },
+        { "label": "D", "text": "It rises then falls", "correct": false, "rationale": "It stays constant throughout melting." }
+      ]
+    },
+    {
+      "lo": "2.1a",
+      "stem": "Which change of state is sublimation?",
+      "options": [
+        { "label": "A", "text": "Solid to liquid", "correct": false, "rationale": "That is melting." },
+        { "label": "B", "text": "Liquid to gas", "correct": false, "rationale": "That is boiling/evaporation." },
+        { "label": "C", "text": "Solid directly to gas", "correct": true, "rationale": "Sublimation is a solid turning straight into a gas (e.g. iodine)." },
+        { "label": "D", "text": "Gas to liquid", "correct": false, "rationale": "That is condensation." }
+      ]
+    },
+    {
+      "lo": "2.1b",
+      "stem": "Diffusion is the movement of particles from a region of...",
+      "options": [
+        { "label": "A", "text": "lower concentration to higher concentration", "correct": false, "rationale": "Diffusion goes the other way, from high to low." },
+        { "label": "B", "text": "higher concentration to lower concentration", "correct": true, "rationale": "Particles spread from high to low concentration until evenly spread." },
+        { "label": "C", "text": "higher temperature to lower temperature", "correct": false, "rationale": "Diffusion is about concentration, not temperature flow." },
+        { "label": "D", "text": "solid to liquid", "correct": false, "rationale": "That is a change of state, not diffusion." }
+      ]
+    },
+    {
+      "lo": "2.1b",
+      "stem": "In which states of matter can diffusion take place?",
+      "options": [
+        { "label": "A", "text": "Solids only", "correct": false, "rationale": "Particles in solids cannot move freely enough to diffuse." },
+        { "label": "B", "text": "Liquids and gases", "correct": true, "rationale": "Diffusion happens in liquids and gases because the particles are free to move." },
+        { "label": "C", "text": "Gases only", "correct": false, "rationale": "It also happens in liquids." },
+        { "label": "D", "text": "All three states", "correct": false, "rationale": "It does not occur in solids." }
+      ]
+    },
+    {
+      "lo": "2.1d",
+      "stem": "Four gases are at the same temperature. Which one diffuses fastest?",
+      "options": [
+        { "label": "A", "text": "The gas with the highest molecular mass", "correct": false, "rationale": "Heavier particles move more slowly and diffuse more slowly." },
+        { "label": "B", "text": "The gas with the lowest molecular mass", "correct": true, "rationale": "Lighter particles move faster at the same temperature, so they diffuse fastest." },
+        { "label": "C", "text": "The gas with the darkest colour", "correct": false, "rationale": "Colour does not affect the rate of diffusion." },
+        { "label": "D", "text": "They all diffuse at the same rate", "correct": false, "rationale": "Rate depends on molecular mass." }
+      ]
+    },
+    {
+      "lo": "2.1d",
+      "stem": "How does increasing the temperature affect the rate of diffusion?",
+      "options": [
+        { "label": "A", "text": "It slows diffusion down", "correct": false, "rationale": "Higher temperature speeds diffusion up." },
+        { "label": "B", "text": "It has no effect", "correct": false, "rationale": "Temperature changes how fast particles move." },
+        { "label": "C", "text": "It speeds diffusion up", "correct": true, "rationale": "Particles gain kinetic energy and move faster, so diffusion is faster." },
+        { "label": "D", "text": "It stops diffusion", "correct": false, "rationale": "Diffusion does not stop with more heat." }
+      ]
+    },
+    {
+      "lo": "2.2a",
+      "stem": "What is the relative mass of an electron?",
+      "options": [
+        { "label": "A", "text": "1", "correct": false, "rationale": "That is the relative mass of a proton or neutron." },
+        { "label": "B", "text": "1/1840 (negligible)", "correct": true, "rationale": "An electron's mass is about 1/1840, taken as negligible." },
+        { "label": "C", "text": "0", "correct": false, "rationale": "An electron has a very small but non-zero mass; 0 is its relative charge only for a neutron." },
+        { "label": "D", "text": "+1", "correct": false, "rationale": "That is a charge, not a mass, and the wrong value." }
+      ]
+    },
+    {
+      "lo": "2.2a",
+      "stem": "Which subatomic particle has no charge?",
+      "options": [
+        { "label": "A", "text": "Proton", "correct": false, "rationale": "A proton has a charge of +1." },
+        { "label": "B", "text": "Electron", "correct": false, "rationale": "An electron has a charge of −1." },
+        { "label": "C", "text": "Neutron", "correct": true, "rationale": "A neutron has a relative charge of 0." },
+        { "label": "D", "text": "Nucleus", "correct": false, "rationale": "The nucleus is positively charged overall (protons)." }
+      ]
+    },
+    {
+      "lo": "2.2b",
+      "stem": "Where are the electrons found in an atom?",
+      "options": [
+        { "label": "A", "text": "In the nucleus with the protons", "correct": false, "rationale": "The nucleus contains protons and neutrons, not electrons." },
+        { "label": "B", "text": "In shells (energy levels) around the nucleus", "correct": true, "rationale": "Electrons occupy shells around the nucleus." },
+        { "label": "C", "text": "Spread evenly throughout the atom", "correct": false, "rationale": "They are arranged in shells, not spread evenly." },
+        { "label": "D", "text": "Outside the atom", "correct": false, "rationale": "Electrons are part of the atom." }
+      ]
+    },
+    {
+      "lo": "2.2b",
+      "stem": "What does the nucleus of an atom contain?",
+      "options": [
+        { "label": "A", "text": "Protons and electrons", "correct": false, "rationale": "Electrons are not in the nucleus." },
+        { "label": "B", "text": "Neutrons and electrons", "correct": false, "rationale": "Electrons are not in the nucleus." },
+        { "label": "C", "text": "Protons and neutrons", "correct": true, "rationale": "The nucleus contains protons and neutrons (nucleons)." },
+        { "label": "D", "text": "Only electrons", "correct": false, "rationale": "Electrons are in shells around the nucleus." }
+      ]
+    },
+    {
+      "lo": "2.2c",
+      "stem": "The nucleon (mass) number of an atom is equal to the number of...",
+      "options": [
+        { "label": "A", "text": "protons only", "correct": false, "rationale": "That is the proton number." },
+        { "label": "B", "text": "protons plus electrons", "correct": false, "rationale": "Electrons are not counted in the nucleon number." },
+        { "label": "C", "text": "protons plus neutrons", "correct": true, "rationale": "The nucleon number is the total of protons and neutrons." },
+        { "label": "D", "text": "neutrons only", "correct": false, "rationale": "It also includes the protons." }
+      ]
+    },
+    {
+      "lo": "2.2f",
+      "stem": "How do you calculate the number of neutrons in an atom?",
+      "options": [
+        { "label": "A", "text": "Proton number + nucleon number", "correct": false, "rationale": "You subtract, not add." },
+        { "label": "B", "text": "Nucleon number − proton number", "correct": true, "rationale": "Neutrons = nucleon number − proton number." },
+        { "label": "C", "text": "Nucleon number + proton number", "correct": false, "rationale": "This would be larger than the nucleon number." },
+        { "label": "D", "text": "Proton number − nucleon number", "correct": false, "rationale": "This is the wrong way round and gives a negative value." }
+      ]
+    },
+    {
+      "lo": "2.2e",
+      "stem": "Isotopes of the same element have different numbers of...",
+      "options": [
+        { "label": "A", "text": "protons", "correct": false, "rationale": "Isotopes have the same number of protons (same element)." },
+        { "label": "B", "text": "electrons", "correct": false, "rationale": "Neutral atoms of isotopes have the same number of electrons." },
+        { "label": "C", "text": "neutrons", "correct": true, "rationale": "Isotopes differ in their number of neutrons, so they have different nucleon numbers." },
+        { "label": "D", "text": "shells", "correct": false, "rationale": "They have the same electron arrangement." }
+      ]
+    },
+    {
+      "lo": "2.2e",
+      "stem": "Why do two isotopes of an element have the same chemical properties?",
+      "options": [
+        { "label": "A", "text": "They have the same number of neutrons", "correct": false, "rationale": "Isotopes have different numbers of neutrons." },
+        { "label": "B", "text": "They have the same number of electrons", "correct": true, "rationale": "Chemical properties depend on the electrons, which are the same for both isotopes." },
+        { "label": "C", "text": "They have the same mass", "correct": false, "rationale": "Isotopes have different masses." },
+        { "label": "D", "text": "They have different proton numbers", "correct": false, "rationale": "Isotopes have the same proton number, and chemistry is set by electrons." }
+      ]
+    },
+    {
+      "lo": "2.2f",
+      "stem": "A positive ion with a charge of 2+ has how many electrons compared with its atom?",
+      "options": [
+        { "label": "A", "text": "2 more electrons", "correct": false, "rationale": "A positive ion has lost electrons, not gained them." },
+        { "label": "B", "text": "2 fewer electrons", "correct": true, "rationale": "A 2+ ion has lost 2 electrons, so it has 2 fewer than the neutral atom." },
+        { "label": "C", "text": "The same number of electrons", "correct": false, "rationale": "Forming an ion changes the number of electrons." },
+        { "label": "D", "text": "2 fewer protons", "correct": false, "rationale": "The number of protons does not change when an ion forms; the electrons do." }
+      ]
+    },
+    {
+      "lo": "2.2f",
+      "stem": "A sodium atom is represented as (nucleon number 23, proton number 11). How many neutrons does it have?",
+      "options": [
+        { "label": "A", "text": "11", "correct": false, "rationale": "11 is the number of protons (and electrons), not neutrons." },
+        { "label": "B", "text": "12", "correct": true, "rationale": "Neutrons = 23 − 11 = 12." },
+        { "label": "C", "text": "23", "correct": false, "rationale": "23 is the nucleon number (protons + neutrons)." },
+        { "label": "D", "text": "34", "correct": false, "rationale": "This adds the two numbers instead of subtracting." }
+      ]
+    },
+    {
+      "lo": "2.2f",
+      "stem": "How many electrons are in the ion (proton number 8, charge 2−)?",
+      "options": [
+        { "label": "A", "text": "6", "correct": false, "rationale": "This subtracts the charge; a negative ion gains electrons." },
+        { "label": "B", "text": "8", "correct": false, "rationale": "That is the neutral atom; the 2− ion has gained electrons." },
+        { "label": "C", "text": "10", "correct": true, "rationale": "A 2− ion has gained 2 electrons: 8 + 2 = 10." },
+        { "label": "D", "text": "16", "correct": false, "rationale": "This looks like a nucleon number, not an electron count." }
+      ]
+    }
+  ]
+}

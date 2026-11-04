@@ -61,6 +61,7 @@ const toInsert = questions
     command_words: q.commandWords ?? [],
     mark_scheme: q.markScheme,
     model_answer: q.modelAnswer ?? null,
+    hint: q.hint ?? null,
     source: "ai",
     created_by: null,
   }));

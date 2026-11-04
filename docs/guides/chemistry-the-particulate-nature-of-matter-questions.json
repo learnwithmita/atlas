@@ -1,0 +1,195 @@
+{
+  "topic": "The Particulate Nature of Matter",
+  "topicId": "c9482c5f-adba-4462-a187-2be23f7a33b3",
+  "subjectId": "794b1077-34a4-4beb-9de6-9e068b95dd28",
+  "questions": [
+    {
+      "lo": "2.1a",
+      "type": "structured",
+      "marks": 3,
+      "commandWords": ["Describe"],
+      "stem": "Describe the arrangement and movement of the particles in a solid, in a liquid and in a gas.",
+      "markScheme": [
+        { "point": "Solid: particles closely packed in a regular arrangement, vibrating about fixed positions.", "keywords": ["closely packed", "regular", "vibrate"] },
+        { "point": "Liquid: particles close together but irregular, able to slide/move past one another.", "keywords": ["close together", "irregular", "slide"] },
+        { "point": "Gas: particles far apart and random, moving quickly in all directions.", "keywords": ["far apart", "random", "quickly"] }
+      ],
+      "modelAnswer": "In a solid the particles are closely packed in a regular arrangement and only vibrate about fixed positions. In a liquid the particles are close together but irregularly arranged and can slide past one another. In a gas the particles are far apart, random, and move quickly in all directions.",
+      "hint": "For each state give two things: how the particles are arranged (packing/order) and how they move."
+    },
+    {
+      "lo": "2.1a",
+      "type": "structured",
+      "marks": 3,
+      "commandWords": ["Explain"],
+      "stem": "Using the kinetic particle theory, explain what happens to the particles of a liquid when it is heated until it boils.",
+      "markScheme": [
+        { "point": "The particles gain kinetic energy and move faster.", "keywords": ["kinetic energy", "move faster"] },
+        { "point": "The forces of attraction between the particles are overcome/broken.", "keywords": ["forces of attraction", "overcome"] },
+        { "point": "The particles move far apart and escape as a gas.", "keywords": ["far apart", "gas"] }
+      ],
+      "modelAnswer": "The particles gain kinetic energy and move faster. This overcomes the forces of attraction holding them together, so the particles move far apart and escape from the liquid as a gas.",
+      "hint": "Heating adds energy: say what happens to the particles' speed, then to the forces between them."
+    },
+    {
+      "lo": "2.1a",
+      "type": "structured",
+      "marks": 2,
+      "commandWords": ["Explain"],
+      "stem": "When a pure solid is heated, its temperature stays constant while it is melting. Explain why.",
+      "markScheme": [
+        { "point": "Energy is still being taken in / absorbed during melting.", "keywords": ["energy", "absorbed", "taken in"] },
+        { "point": "The energy is used to overcome the forces of attraction between particles, not to raise the temperature.", "keywords": ["overcome the forces of attraction", "not to raise the temperature"] }
+      ],
+      "modelAnswer": "While the solid melts, the energy taken in is used to overcome the forces of attraction between the particles rather than to raise their kinetic energy, so the temperature stays constant.",
+      "hint": "The energy does not disappear. What is it being used for instead of raising the temperature?"
+    },
+    {
+      "lo": "2.1b",
+      "type": "structured",
+      "marks": 2,
+      "commandWords": ["Define", "State"],
+      "stem": "Define diffusion, and state what diffusion is evidence for.",
+      "markScheme": [
+        { "point": "Diffusion is the movement of particles from a region of higher concentration to a region of lower concentration until evenly spread.", "keywords": ["higher concentration", "lower concentration", "evenly spread"] },
+        { "point": "It is evidence that particles are moving / there are spaces between particles.", "keywords": ["particles are moving", "spaces between"] }
+      ],
+      "modelAnswer": "Diffusion is the movement of particles from a region of higher concentration to a region of lower concentration until they are evenly spread. It is evidence that particles are moving and that there are spaces between them.",
+      "hint": "Include the direction of movement (high to low concentration) and what it tells us about particles."
+    },
+    {
+      "lo": "2.1c",
+      "type": "structured",
+      "marks": 2,
+      "commandWords": ["Explain"],
+      "stem": "A student opens a bottle of perfume at the front of a classroom. Explain, in terms of particles, why someone at the back of the room can soon smell it.",
+      "markScheme": [
+        { "point": "The perfume gas particles move randomly / diffuse through the air.", "keywords": ["particles", "diffuse", "random"] },
+        { "point": "They spread from where there is a high concentration to a low concentration until they reach the back.", "keywords": ["high concentration", "low concentration", "spread"] }
+      ],
+      "modelAnswer": "The perfume particles are gases that move randomly and diffuse through the air, spreading from the high concentration near the bottle to the low concentration at the back of the room until they reach the student.",
+      "hint": "Name the process (diffusion) and describe the particles spreading from high to low concentration."
+    },
+    {
+      "lo": "2.1d",
+      "type": "structured",
+      "marks": 2,
+      "commandWords": ["Predict", "Explain"],
+      "stem": "Ammonia gas (molecular mass 17) and hydrogen chloride gas (molecular mass 36.5) are released at the same time from opposite ends of a long glass tube. A white ring of ammonium chloride forms inside the tube. Predict whether the ring forms nearer the ammonia end or the hydrogen chloride end, and explain your answer.",
+      "markScheme": [
+        { "point": "The ring forms nearer the hydrogen chloride end.", "keywords": ["hydrogen chloride end"] },
+        { "point": "Ammonia has a lower molecular mass, so its particles diffuse faster and travel further.", "keywords": ["lower molecular mass", "diffuse faster", "further"] }
+      ],
+      "modelAnswer": "The ring forms nearer the hydrogen chloride end. Ammonia has a lower molecular mass than hydrogen chloride, so its particles diffuse faster and travel further along the tube before the two gases meet.",
+      "hint": "The lighter gas diffuses faster, so it travels further. Which gas is lighter?"
+    },
+    {
+      "lo": "2.1d",
+      "type": "structured",
+      "marks": 2,
+      "commandWords": ["State", "Explain"],
+      "stem": "State the effect of increasing the temperature on the rate of diffusion of a gas, and explain your answer in terms of particles.",
+      "markScheme": [
+        { "point": "Increasing the temperature increases the rate of diffusion.", "keywords": ["increases", "rate of diffusion"] },
+        { "point": "The particles gain more kinetic energy and move faster.", "keywords": ["kinetic energy", "move faster"] }
+      ],
+      "modelAnswer": "Increasing the temperature increases the rate of diffusion, because the particles gain more kinetic energy and move faster, so they spread out more quickly.",
+      "hint": "Higher temperature changes the particles' energy. Link that to how fast they move."
+    },
+    {
+      "lo": "2.2a",
+      "type": "structured",
+      "marks": 3,
+      "commandWords": ["State"],
+      "stem": "State the relative charge and the relative mass of a proton, a neutron and an electron.",
+      "markScheme": [
+        { "point": "Proton: relative charge +1, relative mass 1.", "keywords": ["proton", "+1", "1"] },
+        { "point": "Neutron: relative charge 0, relative mass 1.", "keywords": ["neutron", "0", "1"] },
+        { "point": "Electron: relative charge −1, relative mass 1/1840 (negligible).", "keywords": ["electron", "-1", "1/1840"] }
+      ],
+      "modelAnswer": "A proton has a relative charge of +1 and a relative mass of 1. A neutron has a relative charge of 0 and a relative mass of 1. An electron has a relative charge of −1 and a relative mass of 1/1840 (negligible).",
+      "hint": "Give both a charge and a mass for each of the three particles."
+    },
+    {
+      "lo": "2.2b",
+      "type": "structured",
+      "marks": 3,
+      "commandWords": ["Describe"],
+      "stem": "Describe the structure of an atom.",
+      "markScheme": [
+        { "point": "There is a central nucleus containing protons and neutrons.", "keywords": ["nucleus", "protons", "neutrons"] },
+        { "point": "Electrons move around the nucleus in shells (energy levels).", "keywords": ["electrons", "shells", "energy levels"] },
+        { "point": "The atom is neutral because the number of protons equals the number of electrons.", "keywords": ["neutral", "protons equals", "electrons"] }
+      ],
+      "modelAnswer": "An atom has a central nucleus containing protons and neutrons. Electrons move around the nucleus in shells (energy levels). The atom is neutral overall because the number of protons equals the number of electrons.",
+      "hint": "Cover three things: what the nucleus contains, where the electrons are, and why the atom is neutral."
+    },
+    {
+      "lo": "2.2c",
+      "type": "structured",
+      "marks": 2,
+      "commandWords": ["Define"],
+      "stem": "Define (a) the proton (atomic) number and (b) the nucleon (mass) number of an atom.",
+      "markScheme": [
+        { "point": "Proton number is the number of protons in the nucleus of an atom.", "keywords": ["number of protons"] },
+        { "point": "Nucleon number is the total number of protons and neutrons in the nucleus.", "keywords": ["protons and neutrons", "total"] }
+      ],
+      "modelAnswer": "(a) The proton (atomic) number is the number of protons in the nucleus of an atom. (b) The nucleon (mass) number is the total number of protons and neutrons in the nucleus.",
+      "hint": "One counts only protons; the other counts protons plus neutrons."
+    },
+    {
+      "lo": "2.2f",
+      "type": "structured",
+      "marks": 3,
+      "commandWords": ["State"],
+      "stem": "An atom of phosphorus is represented as (nucleon number 31, proton number 15). State the number of protons, neutrons and electrons in this atom.",
+      "markScheme": [
+        { "point": "Protons = 15.", "keywords": ["15 proton", "protons = 15"] },
+        { "point": "Electrons = 15 (the atom is neutral).", "keywords": ["15 electron", "electrons = 15", "neutral"] },
+        { "point": "Neutrons = 31 − 15 = 16.", "keywords": ["16", "31 - 15"] }
+      ],
+      "modelAnswer": "Protons = 15; electrons = 15 (the atom is neutral); neutrons = 31 − 15 = 16.",
+      "hint": "Protons = proton number; electrons = protons for a neutral atom; neutrons = nucleon − proton number."
+    },
+    {
+      "lo": "2.2f",
+      "type": "structured",
+      "marks": 3,
+      "commandWords": ["Deduce"],
+      "stem": "An oxide ion is represented as (nucleon number 16, proton number 8, charge 2−). Deduce the number of protons, neutrons and electrons in this ion.",
+      "markScheme": [
+        { "point": "Protons = 8.", "keywords": ["8 proton", "protons = 8"] },
+        { "point": "Neutrons = 16 − 8 = 8.", "keywords": ["8 neutron", "16 - 8"] },
+        { "point": "Electrons = 8 + 2 = 10 (gained 2 electrons for the 2− charge).", "keywords": ["10 electron", "gained", "8 + 2"] }
+      ],
+      "modelAnswer": "Protons = 8; neutrons = 16 − 8 = 8; electrons = 8 + 2 = 10, because a 2− ion has gained 2 electrons. The protons and neutrons are unchanged.",
+      "hint": "For an ion, only the electrons change. A 2− charge means electrons were gained."
+    },
+    {
+      "lo": "2.2e",
+      "type": "structured",
+      "marks": 2,
+      "commandWords": ["Define", "Explain"],
+      "stem": "Chlorine-35 and chlorine-37 are isotopes of chlorine. Define the term isotopes, and explain why these two isotopes have the same chemical properties.",
+      "markScheme": [
+        { "point": "Isotopes are atoms of the same element (same proton number) with different numbers of neutrons (different nucleon numbers).", "keywords": ["same proton number", "different number of neutrons"] },
+        { "point": "They have the same chemical properties because they have the same number of electrons / same electron arrangement.", "keywords": ["same number of electrons", "electron arrangement"] }
+      ],
+      "modelAnswer": "Isotopes are atoms of the same element, with the same proton number but different numbers of neutrons (different nucleon numbers). Chlorine-35 and chlorine-37 have the same chemical properties because they have the same number of electrons, which is what determines chemical behaviour.",
+      "hint": "Define isotopes using proton number and neutrons, then link chemical properties to electrons."
+    },
+    {
+      "lo": "2.2f",
+      "type": "structured",
+      "marks": 2,
+      "commandWords": ["Deduce"],
+      "stem": "An atom has a proton number of 19 and a nucleon number of 39. Deduce the number of neutrons in the atom, and state what element it is using the Periodic Table.",
+      "markScheme": [
+        { "point": "Neutrons = 39 − 19 = 20.", "keywords": ["20", "39 - 19"] },
+        { "point": "The element is potassium (proton number 19).", "keywords": ["potassium", "K"] }
+      ],
+      "modelAnswer": "Neutrons = 39 − 19 = 20. The proton number 19 identifies the element as potassium (K).",
+      "hint": "Neutrons = nucleon − proton number. The proton number tells you the element from the Periodic Table."
+    }
+  ]
+}

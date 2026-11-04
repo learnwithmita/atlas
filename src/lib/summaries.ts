@@ -29,6 +29,8 @@ const TOPIC_SUMMARY_FILES: Record<string, string> = {
   // Experimental Chemistry (Pure Chemistry + Combined Science share the sheet)
   "26c35d55-6e0e-41ce-af41-f8b1801a57f2": "experimental-chemistry.png",
   "8415b89f-def2-4bec-b2a1-fcdc943d1612": "experimental-chemistry.png",
+  // The Particulate Nature of Matter (Pure Chemistry)
+  "c9482c5f-adba-4462-a187-2be23f7a33b3": "the-particulate-nature-of-matter.png",
 };
 
 /**
@@ -54,6 +56,11 @@ const TOPIC_SUMMARY_PDF_PAGES: Record<string, string[]> = {
   "8415b89f-def2-4bec-b2a1-fcdc943d1612": [
     "experimental-chemistry-p1.png",
     "experimental-chemistry-p2.png",
+  ],
+  // The Particulate Nature of Matter — two A4 pages.
+  "c9482c5f-adba-4462-a187-2be23f7a33b3": [
+    "the-particulate-nature-of-matter-p1.png",
+    "the-particulate-nature-of-matter-p2.png",
   ],
 };
 
