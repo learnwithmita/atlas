@@ -1,0 +1,231 @@
+{
+  "topicId": "d6733975-5b2f-4690-b3ac-97f7a1911a9e",
+  "subjectId": "794b1077-34a4-4beb-9de6-9e068b95dd28",
+  "questions": [
+    {
+      "stem": "What is an ionic bond?",
+      "options": [
+        { "label": "A", "text": "The strong electrostatic attraction between oppositely charged ions", "correct": true, "rationale": "An ionic bond is the electrostatic attraction between the positive and negative ions." },
+        { "label": "B", "text": "A shared pair of electrons between two atoms", "correct": false, "rationale": "That describes a covalent bond, not an ionic bond." },
+        { "label": "C", "text": "The attraction between positive ions and delocalised electrons", "correct": false, "rationale": "That describes metallic bonding." },
+        { "label": "D", "text": "A weak force between neutral molecules", "correct": false, "rationale": "That describes the weak intermolecular forces in simple molecular substances." }
+      ]
+    },
+    {
+      "stem": "How does a metal atom form an ion?",
+      "options": [
+        { "label": "A", "text": "It loses its outer electrons to form a positive ion", "correct": true, "rationale": "Metals lose their outer electrons to form positive ions (cations)." },
+        { "label": "B", "text": "It gains electrons to form a positive ion", "correct": false, "rationale": "Gaining electrons would make a negative ion, and non-metals gain electrons." },
+        { "label": "C", "text": "It loses electrons to form a negative ion", "correct": false, "rationale": "Losing electrons makes a positive ion, not a negative one." },
+        { "label": "D", "text": "It shares electrons with another atom", "correct": false, "rationale": "Sharing electrons is covalent bonding, not ion formation." }
+      ]
+    },
+    {
+      "stem": "A chlorine atom (2,8,7) forms an ion. What is the ion and its charge?",
+      "options": [
+        { "label": "A", "text": "Cl⁻, formed by gaining one electron", "correct": true, "rationale": "Chlorine gains 1 electron to reach 2,8,8, forming Cl⁻." },
+        { "label": "B", "text": "Cl⁺, formed by losing one electron", "correct": false, "rationale": "Non-metals gain electrons; chlorine does not lose one here." },
+        { "label": "C", "text": "Cl²⁻, formed by gaining two electrons", "correct": false, "rationale": "Chlorine needs only 1 electron for a full shell, so the charge is 1−." },
+        { "label": "D", "text": "Cl⁺, formed by gaining one electron", "correct": false, "rationale": "Gaining an electron gives a negative charge, not positive." }
+      ]
+    },
+    {
+      "stem": "Magnesium chloride has the formula MgCl2. Why are two chloride ions needed for each magnesium ion?",
+      "options": [
+        { "label": "A", "text": "Magnesium loses 2 electrons but each chlorine gains only 1", "correct": true, "rationale": "Mg²⁺ releases 2 electrons; each Cl accepts 1, so 2 chlorines are needed." },
+        { "label": "B", "text": "Chlorine loses 2 electrons and magnesium gains 1", "correct": false, "rationale": "Chlorine gains electrons, and magnesium loses them, not the reverse." },
+        { "label": "C", "text": "Magnesium and chlorine both gain electrons", "correct": false, "rationale": "Magnesium is a metal and loses electrons; it does not gain them." },
+        { "label": "D", "text": "Two magnesium ions bond to one chloride ion", "correct": false, "rationale": "The ratio is one Mg²⁺ to two Cl⁻, not the other way round." }
+      ]
+    },
+    {
+      "stem": "Why do ionic compounds have high melting points?",
+      "options": [
+        { "label": "A", "text": "There are strong electrostatic forces between the oppositely charged ions", "correct": true, "rationale": "Much energy is needed to overcome the strong forces throughout the lattice." },
+        { "label": "B", "text": "There are weak forces between the molecules", "correct": false, "rationale": "Ionic compounds have no molecules; the forces between ions are strong." },
+        { "label": "C", "text": "The covalent bonds between ions are strong", "correct": false, "rationale": "Ionic compounds are held by electrostatic attraction, not covalent bonds." },
+        { "label": "D", "text": "The delocalised electrons hold the ions together", "correct": false, "rationale": "Delocalised electrons are found in metals, not ionic compounds." }
+      ]
+    },
+    {
+      "stem": "Why does solid sodium chloride not conduct electricity?",
+      "options": [
+        { "label": "A", "text": "The ions are held in fixed positions and cannot move", "correct": true, "rationale": "In the solid the ions are fixed, so no charged particles are free to move." },
+        { "label": "B", "text": "It has no ions", "correct": false, "rationale": "Sodium chloride is made of ions; they are just not free to move when solid." },
+        { "label": "C", "text": "Its electrons are delocalised", "correct": false, "rationale": "Ionic solids do not have delocalised electrons." },
+        { "label": "D", "text": "The molecules are neutral", "correct": false, "rationale": "Sodium chloride is ionic, not molecular." }
+      ]
+    },
+    {
+      "stem": "Which statement best describes a giant ionic lattice?",
+      "options": [
+        { "label": "A", "text": "A regular, repeating arrangement of alternating positive and negative ions", "correct": true, "rationale": "Oppositely charged ions alternate in a 3D lattice held by electrostatic forces." },
+        { "label": "B", "text": "Separate molecules held by weak forces", "correct": false, "rationale": "That is a simple molecular structure, not an ionic lattice." },
+        { "label": "C", "text": "Positive ions in a sea of delocalised electrons", "correct": false, "rationale": "That describes a metal." },
+        { "label": "D", "text": "A network of atoms sharing pairs of electrons", "correct": false, "rationale": "That describes a giant covalent structure." }
+      ]
+    },
+    {
+      "stem": "What is a covalent bond?",
+      "options": [
+        { "label": "A", "text": "A shared pair of electrons between two atoms", "correct": true, "rationale": "A covalent bond is a pair of electrons shared between two atoms." },
+        { "label": "B", "text": "The transfer of electrons from one atom to another", "correct": false, "rationale": "Electron transfer forms ions (ionic bonding)." },
+        { "label": "C", "text": "The attraction between ions and delocalised electrons", "correct": false, "rationale": "That describes metallic bonding." },
+        { "label": "D", "text": "The attraction between oppositely charged ions", "correct": false, "rationale": "That describes ionic bonding." }
+      ]
+    },
+    {
+      "stem": "Covalent bonds are usually formed between atoms of which type of element?",
+      "options": [
+        { "label": "A", "text": "Non-metals", "correct": true, "rationale": "Covalent bonds form when non-metal atoms share electrons." },
+        { "label": "B", "text": "A metal and a non-metal", "correct": false, "rationale": "A metal and a non-metal usually form an ionic bond." },
+        { "label": "C", "text": "Metals only", "correct": false, "rationale": "Metals are held by metallic bonding, not covalent bonds." },
+        { "label": "D", "text": "Noble gases", "correct": false, "rationale": "Noble gases already have full shells and do not usually bond." }
+      ]
+    },
+    {
+      "stem": "How many covalent bonds does a carbon atom form in methane, CH4?",
+      "options": [
+        { "label": "A", "text": "4", "correct": true, "rationale": "Carbon has 4 outer electrons and needs 4 more, so it forms 4 bonds." },
+        { "label": "B", "text": "2", "correct": false, "rationale": "Carbon needs 4 more electrons, so it forms 4 bonds, not 2." },
+        { "label": "C", "text": "1", "correct": false, "rationale": "Hydrogen forms 1 bond; carbon forms 4." },
+        { "label": "D", "text": "6", "correct": false, "rationale": "Carbon forms 4 bonds, matching the 4 electrons it needs." }
+      ]
+    },
+    {
+      "stem": "Which molecule contains a double bond?",
+      "options": [
+        { "label": "A", "text": "O₂", "correct": true, "rationale": "Oxygen atoms share two pairs of electrons, forming a double bond." },
+        { "label": "B", "text": "H₂", "correct": false, "rationale": "Hydrogen atoms share one pair, a single bond." },
+        { "label": "C", "text": "HCl", "correct": false, "rationale": "Hydrogen and chlorine share one pair, a single bond." },
+        { "label": "D", "text": "CH₄", "correct": false, "rationale": "Methane has four single bonds, no double bond." }
+      ]
+    },
+    {
+      "stem": "How many lone pairs of electrons are on the oxygen atom in a water molecule, H2O?",
+      "options": [
+        { "label": "A", "text": "2", "correct": true, "rationale": "Oxygen uses 2 pairs in bonds to hydrogen and keeps 2 lone pairs." },
+        { "label": "B", "text": "0", "correct": false, "rationale": "Oxygen has 2 lone pairs as well as its 2 bonding pairs." },
+        { "label": "C", "text": "1", "correct": false, "rationale": "Oxygen keeps 2 lone pairs, not 1." },
+        { "label": "D", "text": "4", "correct": false, "rationale": "Oxygen has 2 bonding pairs and 2 lone pairs, so only 2 are lone pairs." }
+      ]
+    },
+    {
+      "stem": "Why do simple molecular substances have low melting points?",
+      "options": [
+        { "label": "A", "text": "The forces between the molecules are weak", "correct": true, "rationale": "Only a little energy is needed to overcome the weak intermolecular forces." },
+        { "label": "B", "text": "The covalent bonds inside the molecules are weak", "correct": false, "rationale": "The covalent bonds within a molecule are strong; the forces between molecules are weak." },
+        { "label": "C", "text": "There are strong forces between the molecules", "correct": false, "rationale": "If the forces between molecules were strong, the melting point would be high." },
+        { "label": "D", "text": "The molecules are held in a giant lattice", "correct": false, "rationale": "Simple molecular substances are separate molecules, not a giant lattice." }
+      ]
+    },
+    {
+      "stem": "Why do simple molecular covalent substances not conduct electricity?",
+      "options": [
+        { "label": "A", "text": "The molecules are neutral, with no free electrons or ions", "correct": true, "rationale": "There are no charged particles free to move and carry charge." },
+        { "label": "B", "text": "The ions are held in fixed positions", "correct": false, "rationale": "Molecular substances have no ions; this describes a solid ionic compound." },
+        { "label": "C", "text": "The delocalised electrons are not free to move", "correct": false, "rationale": "Molecular substances have no delocalised electrons at all." },
+        { "label": "D", "text": "The covalent bonds are too strong", "correct": false, "rationale": "Bond strength is not what decides conduction; free charges are needed." }
+      ]
+    },
+    {
+      "stem": "Which description best fits the structure of a metal?",
+      "options": [
+        { "label": "A", "text": "A lattice of positive ions in a sea of delocalised electrons", "correct": true, "rationale": "Metals are positive ions surrounded by a sea of free-moving electrons." },
+        { "label": "B", "text": "Alternating positive and negative ions in a giant lattice", "correct": false, "rationale": "That describes an ionic compound." },
+        { "label": "C", "text": "Small molecules held by weak forces", "correct": false, "rationale": "That describes a simple molecular substance." },
+        { "label": "D", "text": "Atoms sharing pairs of electrons in a giant network", "correct": false, "rationale": "That describes a giant covalent substance." }
+      ]
+    },
+    {
+      "stem": "Why do metals conduct electricity?",
+      "options": [
+        { "label": "A", "text": "They have delocalised electrons that are free to move", "correct": true, "rationale": "The free-moving delocalised electrons carry the charge through the metal." },
+        { "label": "B", "text": "Their ions are free to move", "correct": false, "rationale": "In a solid metal the ions are fixed; it is the electrons that move." },
+        { "label": "C", "text": "They contain charged molecules", "correct": false, "rationale": "Metals are not made of molecules." },
+        { "label": "D", "text": "Their covalent bonds carry the charge", "correct": false, "rationale": "Metals are held by metallic bonding, not covalent bonds." }
+      ]
+    },
+    {
+      "stem": "Why are metals malleable (can be hammered into shape)?",
+      "options": [
+        { "label": "A", "text": "The layers of positive ions can slide over one another", "correct": true, "rationale": "Layers of ions slide while the electron sea keeps them bonded, so the metal reshapes without breaking." },
+        { "label": "B", "text": "The ions are held in fixed positions", "correct": false, "rationale": "Fixed ions would make the metal brittle, not malleable." },
+        { "label": "C", "text": "The delocalised electrons are fixed in place", "correct": false, "rationale": "The delocalised electrons are free to move, not fixed." },
+        { "label": "D", "text": "The metal is made of separate molecules", "correct": false, "rationale": "Metals are giant structures, not separate molecules." }
+      ]
+    },
+    {
+      "stem": "What carries the electric charge when a metal conducts electricity?",
+      "options": [
+        { "label": "A", "text": "Delocalised electrons", "correct": true, "rationale": "The free-moving delocalised electrons carry the charge." },
+        { "label": "B", "text": "Positive ions", "correct": false, "rationale": "The positive ions stay in place; the electrons move." },
+        { "label": "C", "text": "Neutral molecules", "correct": false, "rationale": "Metals have no molecules." },
+        { "label": "D", "text": "Negative ions", "correct": false, "rationale": "Metals do not contain negative ions." }
+      ]
+    },
+    {
+      "stem": "Which statement correctly describes an element?",
+      "options": [
+        { "label": "A", "text": "It contains only one type of atom", "correct": true, "rationale": "An element is made of only one type of atom." },
+        { "label": "B", "text": "It contains two or more elements chemically combined", "correct": false, "rationale": "That describes a compound." },
+        { "label": "C", "text": "It contains substances not chemically combined", "correct": false, "rationale": "That describes a mixture." },
+        { "label": "D", "text": "It can be separated into simpler substances by physical means", "correct": false, "rationale": "That describes a mixture; an element cannot be broken down into simpler substances." }
+      ]
+    },
+    {
+      "stem": "What is an alloy?",
+      "options": [
+        { "label": "A", "text": "A mixture of a metal with one or more other elements", "correct": true, "rationale": "An alloy is a metal mixed with other elements, such as brass or steel." },
+        { "label": "B", "text": "A compound of two metals chemically combined", "correct": false, "rationale": "An alloy is a mixture, not a chemically combined compound." },
+        { "label": "C", "text": "A pure metal element", "correct": false, "rationale": "An alloy is a mixture, not a pure element." },
+        { "label": "D", "text": "A non-metal dissolved in water", "correct": false, "rationale": "An alloy involves a metal mixed with other elements, not a solution." }
+      ]
+    },
+    {
+      "stem": "Why is an alloy usually harder than the pure metal?",
+      "options": [
+        { "label": "A", "text": "Different-sized atoms distort the layers so they cannot slide easily", "correct": true, "rationale": "The distorted layers can no longer slide over each other, making the alloy harder." },
+        { "label": "B", "text": "The atoms are all the same size and slide easily", "correct": false, "rationale": "Identical atoms sliding easily is what makes a pure metal softer." },
+        { "label": "C", "text": "The alloy has stronger covalent bonds", "correct": false, "rationale": "Metals and alloys are held by metallic bonding, not covalent bonds." },
+        { "label": "D", "text": "The alloy contains delocalised electrons and the metal does not", "correct": false, "rationale": "Both the alloy and the pure metal have delocalised electrons." }
+      ]
+    },
+    {
+      "stem": "Which substance has a giant covalent structure?",
+      "options": [
+        { "label": "A", "text": "Diamond", "correct": true, "rationale": "Diamond is a giant covalent structure of carbon atoms." },
+        { "label": "B", "text": "Sodium chloride", "correct": false, "rationale": "Sodium chloride has a giant ionic structure." },
+        { "label": "C", "text": "Iodine", "correct": false, "rationale": "Iodine is a simple molecular substance." },
+        { "label": "D", "text": "Copper", "correct": false, "rationale": "Copper is a metal with metallic bonding." }
+      ]
+    },
+    {
+      "stem": "Why is diamond very hard?",
+      "options": [
+        { "label": "A", "text": "Each carbon atom is bonded to four others by strong covalent bonds in a rigid network", "correct": true, "rationale": "The rigid 3D network of strong covalent bonds makes diamond very hard." },
+        { "label": "B", "text": "Its layers can slide over one another", "correct": false, "rationale": "Sliding layers describe graphite, which is soft." },
+        { "label": "C", "text": "It has delocalised electrons", "correct": false, "rationale": "Diamond has no free electrons; graphite is the one with delocalised electrons." },
+        { "label": "D", "text": "It is held together by weak intermolecular forces", "correct": false, "rationale": "Diamond is a giant covalent structure, not a molecular one." }
+      ]
+    },
+    {
+      "stem": "Why does graphite conduct electricity?",
+      "options": [
+        { "label": "A", "text": "Each carbon atom has a delocalised electron that is free to move", "correct": true, "rationale": "The delocalised electrons move along the layers and carry charge." },
+        { "label": "B", "text": "Its ions are free to move", "correct": false, "rationale": "Graphite is covalent and has no ions." },
+        { "label": "C", "text": "Each carbon atom is bonded to four others", "correct": false, "rationale": "In graphite each carbon bonds to three others, not four; that leaves a delocalised electron." },
+        { "label": "D", "text": "The layers are held by strong covalent bonds", "correct": false, "rationale": "The layers are held by weak forces; conduction comes from the delocalised electrons." }
+      ]
+    },
+    {
+      "stem": "A solid has a high melting point, does not conduct when solid, but conducts when molten. What is its structure?",
+      "options": [
+        { "label": "A", "text": "Giant ionic", "correct": true, "rationale": "Conducting only when molten (free ions) with a high melting point points to a giant ionic structure." },
+        { "label": "B", "text": "Simple molecular", "correct": false, "rationale": "Simple molecular substances have low melting points and never conduct." },
+        { "label": "C", "text": "Metallic", "correct": false, "rationale": "A metal conducts when solid as well, not only when molten." },
+        { "label": "D", "text": "Giant covalent", "correct": false, "rationale": "Giant covalent substances (except graphite) do not conduct even when molten." }
+      ]
+    }
+  ]
+}

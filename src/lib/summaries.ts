@@ -31,6 +31,9 @@ const TOPIC_SUMMARY_FILES: Record<string, string> = {
   "8415b89f-def2-4bec-b2a1-fcdc943d1612": "experimental-chemistry.png",
   // The Particulate Nature of Matter (Pure Chemistry)
   "c9482c5f-adba-4462-a187-2be23f7a33b3": "the-particulate-nature-of-matter.png",
+  // Chemical Bonding and Structure (Pure Chemistry + Combined Science share the sheet)
+  "d6733975-5b2f-4690-b3ac-97f7a1911a9e": "chemical-bonding-and-structure.png",
+  "d59fe886-d93d-496a-a3d9-846dbe8464d3": "chemical-bonding-and-structure.png",
 };
 
 /**
@@ -61,6 +64,15 @@ const TOPIC_SUMMARY_PDF_PAGES: Record<string, string[]> = {
   "c9482c5f-adba-4462-a187-2be23f7a33b3": [
     "the-particulate-nature-of-matter-p1.png",
     "the-particulate-nature-of-matter-p2.png",
+  ],
+  // Chemical Bonding and Structure — two A4 pages (shared by both syllabuses).
+  "d6733975-5b2f-4690-b3ac-97f7a1911a9e": [
+    "chemical-bonding-and-structure-p1.png",
+    "chemical-bonding-and-structure-p2.png",
+  ],
+  "d59fe886-d93d-496a-a3d9-846dbe8464d3": [
+    "chemical-bonding-and-structure-p1.png",
+    "chemical-bonding-and-structure-p2.png",
   ],
 };
 

@@ -1,0 +1,301 @@
+{
+  "topicId": "d6733975-5b2f-4690-b3ac-97f7a1911a9e",
+  "subjectId": "794b1077-34a4-4beb-9de6-9e068b95dd28",
+  "questions": [
+    {
+      "stem": "Define the term ionic bond, and state how an ionic bond is formed between a metal and a non-metal.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["Define", "State"],
+      "markScheme": [
+        { "point": "An ionic bond is the strong electrostatic attraction between oppositely charged ions.", "keywords": ["electrostatic attraction", "oppositely charged ions"] },
+        { "point": "It forms when a metal transfers electrons to a non-metal, forming positive and negative ions.", "keywords": ["transfer of electrons", "metal to non-metal", "ions"] }
+      ],
+      "modelAnswer": "An ionic bond is the strong electrostatic attraction between oppositely charged ions. It is formed when a metal atom transfers electrons to a non-metal atom, producing a positive metal ion and a negative non-metal ion.",
+      "hint": "The definition is about a force between charges. For how it forms, say what the metal does with its electrons."
+    },
+    {
+      "stem": "A sodium atom has the electronic configuration 2,8,1 and a chlorine atom has 2,8,7. Describe how these atoms form sodium chloride, and give the electronic configuration of each ion produced.",
+      "marks": 3,
+      "type": "structured",
+      "commandWords": ["Describe"],
+      "markScheme": [
+        { "point": "The sodium atom transfers its one outer electron to the chlorine atom.", "keywords": ["transfers", "one outer electron", "to chlorine"] },
+        { "point": "Sodium becomes Na+ with configuration 2,8.", "keywords": ["Na+", "2,8"] },
+        { "point": "Chlorine becomes Cl- with configuration 2,8,8 (each ion now has a full outer shell).", "keywords": ["Cl-", "2,8,8", "full outer shell"] }
+      ],
+      "modelAnswer": "The sodium atom transfers its single outer electron to the chlorine atom. Sodium becomes a sodium ion, Na+, with configuration 2,8, and chlorine becomes a chloride ion, Cl-, with configuration 2,8,8. Both ions now have a full outer shell (a noble gas configuration), and they are held together by electrostatic attraction.",
+      "hint": "One electron moves from sodium to chlorine. Write each ion's charge and its new shell arrangement."
+    },
+    {
+      "stem": "Magnesium chloride has the formula MgCl2. Using the electronic configurations of magnesium (2,8,2) and chlorine (2,8,7), explain why two chlorine atoms are needed for each magnesium atom.",
+      "marks": 3,
+      "type": "structured",
+      "commandWords": ["Explain"],
+      "markScheme": [
+        { "point": "A magnesium atom has 2 outer electrons and loses both to form Mg2+.", "keywords": ["loses 2 electrons", "Mg2+"] },
+        { "point": "Each chlorine atom can gain only 1 electron to form Cl-.", "keywords": ["chlorine gains 1 electron", "Cl-"] },
+        { "point": "So two chlorine atoms are needed to accept the two electrons, giving one Mg2+ and two Cl- (ratio 1:2).", "keywords": ["two chlorine atoms", "ratio 1:2", "two Cl-"] }
+      ],
+      "modelAnswer": "A magnesium atom has 2 outer electrons, which it loses to form Mg2+. Each chlorine atom needs only 1 more electron, so it can accept only 1, forming Cl-. Two chlorine atoms are therefore needed to accept magnesium's two electrons, giving one Mg2+ ion and two Cl- ions, a ratio of 1:2.",
+      "hint": "Count how many electrons magnesium must give away and how many each chlorine can take."
+    },
+    {
+      "stem": "Sodium chloride exists as a giant ionic lattice. Describe what is meant by a giant ionic lattice.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["Describe"],
+      "markScheme": [
+        { "point": "A regular, repeating three-dimensional arrangement of alternating positive and negative ions.", "keywords": ["regular repeating arrangement", "alternating positive and negative ions"] },
+        { "point": "The ions are held together by strong electrostatic forces acting in all directions.", "keywords": ["strong electrostatic forces", "in all directions"] }
+      ],
+      "modelAnswer": "A giant ionic lattice is a regular, repeating three-dimensional arrangement of alternating positive and negative ions, held together by strong electrostatic forces of attraction acting in all directions.",
+      "hint": "Describe how the oppositely charged ions are arranged and what holds them together."
+    },
+    {
+      "stem": "Explain why ionic compounds such as sodium chloride have high melting points.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["Explain"],
+      "markScheme": [
+        { "point": "There are strong electrostatic forces of attraction between the oppositely charged ions throughout the giant lattice.", "keywords": ["strong electrostatic forces", "oppositely charged ions", "giant lattice"] },
+        { "point": "A large amount of energy is needed to overcome these forces.", "keywords": ["large amount of energy", "overcome the forces"] }
+      ],
+      "modelAnswer": "In a giant ionic lattice there are strong electrostatic forces of attraction between the many oppositely charged ions. A large amount of energy is needed to overcome these strong forces, so the melting point is high.",
+      "hint": "Name the force between the ions and say what must be done to it to melt the solid."
+    },
+    {
+      "stem": "Solid sodium chloride does not conduct electricity, but molten sodium chloride does. Explain this difference.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["Explain"],
+      "markScheme": [
+        { "point": "In the solid, the ions are held in fixed positions in the lattice, so they are not free to move and cannot carry charge.", "keywords": ["fixed positions", "not free to move", "solid"] },
+        { "point": "When molten, the ions are free to move and carry the charge, so it conducts.", "keywords": ["molten", "ions free to move", "carry charge"] }
+      ],
+      "modelAnswer": "In solid sodium chloride the ions are held in fixed positions in the lattice, so they cannot move to carry charge and it does not conduct. When molten, the ions become free to move and carry the charge through the liquid, so it conducts electricity.",
+      "hint": "Conduction needs charged particles that can move. Compare how free the ions are in each state."
+    },
+    {
+      "stem": "An oxygen atom has the electronic configuration 2,6. State the ion it forms, give the charge, and explain why it forms this ion.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["State", "Explain"],
+      "markScheme": [
+        { "point": "It forms the oxide ion O2- (charge 2-).", "keywords": ["O2-", "2-", "oxide ion"] },
+        { "point": "It gains 2 electrons to achieve a full outer shell (2,8), the configuration of a noble gas.", "keywords": ["gains 2 electrons", "full outer shell", "2,8"] }
+      ],
+      "modelAnswer": "It forms the oxide ion, O2-, with a charge of 2-. Oxygen has 6 outer electrons, so it gains 2 electrons to reach a full outer shell of 2,8 (the configuration of neon), making it stable.",
+      "hint": "Oxygen is in Group VI. How many electrons must it gain, and what charge does that give?"
+    },
+    {
+      "stem": "Define the term covalent bond, and state the type of elements between which covalent bonds form.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["Define", "State"],
+      "markScheme": [
+        { "point": "A covalent bond is a shared pair of electrons between two atoms.", "keywords": ["shared pair of electrons"] },
+        { "point": "It forms between non-metal atoms.", "keywords": ["non-metals", "non-metal atoms"] }
+      ],
+      "modelAnswer": "A covalent bond is a bond formed by a shared pair of electrons between two atoms. Covalent bonds form between non-metal atoms.",
+      "hint": "The definition is about sharing electrons, not transferring them. Which type of elements share?"
+    },
+    {
+      "stem": "In a molecule of water, H2O, oxygen is bonded to two hydrogen atoms. State the number of bonding pairs and the number of lone pairs of electrons on the oxygen atom, and explain why oxygen forms two bonds.",
+      "marks": 3,
+      "type": "structured",
+      "commandWords": ["State", "Explain"],
+      "markScheme": [
+        { "point": "2 bonding pairs.", "keywords": ["2 bonding pairs", "two bonds"] },
+        { "point": "2 lone pairs.", "keywords": ["2 lone pairs"] },
+        { "point": "Oxygen has 6 outer electrons and needs 2 more for a full outer shell, so it forms 2 covalent bonds.", "keywords": ["6 outer electrons", "needs 2", "full outer shell"] }
+      ],
+      "modelAnswer": "Oxygen has 2 bonding pairs (one to each hydrogen) and 2 lone pairs. It forms two bonds because it has 6 outer electrons and needs 2 more to reach a full outer shell of 8, so it shares one electron with each of two hydrogen atoms.",
+      "hint": "Oxygen has 6 outer electrons. Work out how many it must share, and the rest stay as lone pairs."
+    },
+    {
+      "stem": "Carbon dioxide, CO2, contains double bonds. Describe the bonding in a molecule of carbon dioxide, including the number of shared pairs of electrons.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["Describe"],
+      "markScheme": [
+        { "point": "Carbon forms a double bond to each oxygen atom (two shared pairs per bond).", "keywords": ["double bond to each oxygen", "two shared pairs"] },
+        { "point": "This gives carbon and each oxygen a full outer shell of 8 electrons.", "keywords": ["full outer shell", "8 electrons"] }
+      ],
+      "modelAnswer": "In carbon dioxide the carbon atom forms a double bond (two shared pairs of electrons) to each of the two oxygen atoms. This gives the carbon atom and each oxygen atom a full outer shell of 8 electrons.",
+      "hint": "Carbon has 4 outer electrons and each oxygen needs 2; describe how many pairs are shared in each C–O bond."
+    },
+    {
+      "stem": "Methane, CH4, is a covalent compound. Explain why a carbon atom forms four covalent bonds with hydrogen atoms in methane.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["Explain"],
+      "markScheme": [
+        { "point": "Carbon has 4 outer electrons and needs 4 more for a full outer shell of 8.", "keywords": ["4 outer electrons", "needs 4 more", "full outer shell"] },
+        { "point": "It shares one electron with each of four hydrogen atoms, forming four single covalent bonds.", "keywords": ["shares with four hydrogens", "four single bonds"] }
+      ],
+      "modelAnswer": "Carbon has 4 outer electrons and needs 4 more to reach a full outer shell of 8. It shares one electron with each of four hydrogen atoms, forming four single covalent bonds, so both carbon and each hydrogen gain a full outer shell.",
+      "hint": "How many electrons does carbon still need, and how many does each hydrogen provide?"
+    },
+    {
+      "stem": "Ammonia has the formula NH3. Deduce the number of covalent bonds and the number of lone pairs on the nitrogen atom, given that nitrogen has 5 outer electrons.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["Deduce"],
+      "markScheme": [
+        { "point": "Nitrogen forms 3 covalent bonds (it needs 3 more electrons for a full shell).", "keywords": ["3 covalent bonds", "needs 3"] },
+        { "point": "Nitrogen has 1 lone pair.", "keywords": ["1 lone pair"] }
+      ],
+      "modelAnswer": "Nitrogen has 5 outer electrons and needs 3 more for a full outer shell, so it forms 3 covalent bonds (one to each hydrogen). The remaining 2 outer electrons stay as 1 lone pair.",
+      "hint": "Nitrogen needs 3 more electrons; the outer electrons not used in bonds form lone pairs."
+    },
+    {
+      "stem": "Simple molecular substances such as iodine have low melting points. Explain why, referring to the forces involved.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["Explain"],
+      "markScheme": [
+        { "point": "There are only weak forces of attraction between the molecules (weak intermolecular forces).", "keywords": ["weak forces between molecules", "intermolecular forces"] },
+        { "point": "Only a small amount of energy is needed to overcome these weak forces (the strong covalent bonds inside the molecules are not broken).", "keywords": ["small amount of energy", "covalent bonds not broken"] }
+      ],
+      "modelAnswer": "Simple molecular substances have only weak forces of attraction between their molecules. Only a small amount of energy is needed to overcome these weak intermolecular forces, so the melting point is low. The strong covalent bonds within each molecule are not broken on melting.",
+      "hint": "Melting separates the molecules. Are the forces between molecules strong or weak, and which bonds are not broken?"
+    },
+    {
+      "stem": "Explain why simple molecular covalent substances do not conduct electricity.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["Explain"],
+      "markScheme": [
+        { "point": "The molecules are neutral (uncharged).", "keywords": ["molecules are neutral", "uncharged"] },
+        { "point": "There are no free electrons or ions to carry the charge.", "keywords": ["no free electrons or ions", "carry charge"] }
+      ],
+      "modelAnswer": "Simple molecular substances are made of neutral molecules. There are no free electrons or ions that are able to move and carry the charge, so they do not conduct electricity in any state.",
+      "hint": "Conduction needs free-moving charged particles. Do neutral molecules provide any?"
+    },
+    {
+      "stem": "Describe the structure and bonding in a metal such as copper.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["Describe"],
+      "markScheme": [
+        { "point": "A giant lattice of positive metal ions arranged regularly.", "keywords": ["giant lattice", "positive metal ions"] },
+        { "point": "Surrounded by a sea of delocalised (free-moving) electrons; the metallic bond is the attraction between them.", "keywords": ["sea of delocalised electrons", "electrostatic attraction"] }
+      ],
+      "modelAnswer": "A metal is a giant lattice of positive metal ions arranged in a regular pattern, surrounded by a sea of delocalised (free-moving) electrons. The metallic bond is the strong electrostatic attraction between the positive ions and the sea of delocalised electrons.",
+      "hint": "Name the two things present: the positive particles and the mobile ones around them."
+    },
+    {
+      "stem": "Explain why metals are good conductors of electricity.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["Explain"],
+      "markScheme": [
+        { "point": "Metals contain delocalised electrons that are free to move.", "keywords": ["delocalised electrons", "free to move"] },
+        { "point": "These electrons move through the metal and carry the charge.", "keywords": ["carry the charge", "move through the metal"] }
+      ],
+      "modelAnswer": "Metals contain delocalised electrons that are free to move. When a voltage is applied, these electrons move through the metal and carry the charge, so metals conduct electricity well.",
+      "hint": "Identify the moving charged particles in a metal and say what they do."
+    },
+    {
+      "stem": "Explain, in terms of structure, why metals are malleable (can be hammered into shape).",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["Explain"],
+      "markScheme": [
+        { "point": "The layers of positive metal ions can slide over one another.", "keywords": ["layers of ions slide", "slide over one another"] },
+        { "point": "The sea of delocalised electrons still holds the lattice together, so the metal does not break.", "keywords": ["delocalised electrons hold lattice", "bonding maintained"] }
+      ],
+      "modelAnswer": "When a force is applied, the layers of positive metal ions can slide over one another into new positions. The sea of delocalised electrons continues to hold the ions together, so the metallic bonding is maintained and the metal changes shape without breaking.",
+      "hint": "Think about layers of ions moving, and what keeps them bonded while they move."
+    },
+    {
+      "stem": "Describe the differences between an element, a compound and a mixture.",
+      "marks": 3,
+      "type": "structured",
+      "commandWords": ["Describe"],
+      "markScheme": [
+        { "point": "An element contains only one type of atom.", "keywords": ["element", "one type of atom"] },
+        { "point": "A compound contains two or more different elements chemically combined in a fixed ratio.", "keywords": ["compound", "chemically combined", "fixed ratio"] },
+        { "point": "A mixture contains two or more substances not chemically combined, in any ratio.", "keywords": ["mixture", "not chemically combined", "any ratio"] }
+      ],
+      "modelAnswer": "An element contains only one type of atom. A compound contains two or more different elements chemically combined (bonded) together in a fixed ratio. A mixture contains two or more substances that are not chemically combined and can be present in any ratio, and the substances keep their own properties.",
+      "hint": "Three separate ideas: one type of atom; different elements bonded in a fixed ratio; substances just mixed together."
+    },
+    {
+      "stem": "Define the term alloy, and give one example of an alloy and the elements it contains.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["Define"],
+      "markScheme": [
+        { "point": "An alloy is a mixture of a metal with one or more other elements.", "keywords": ["mixture of a metal", "with other elements"] },
+        { "point": "Example: brass (copper and zinc) or stainless steel (iron with carbon and chromium).", "keywords": ["brass", "copper and zinc", "stainless steel"] }
+      ],
+      "modelAnswer": "An alloy is a mixture of a metal with one or more other elements. For example, brass is a mixture of copper and zinc (stainless steel, a mixture of iron with carbon and chromium, is also acceptable).",
+      "hint": "The definition says it is a mixture, not a compound. Name a common one and its metals."
+    },
+    {
+      "stem": "Explain why an alloy such as brass is harder than the pure metals it is made from.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["Explain"],
+      "markScheme": [
+        { "point": "The alloy contains atoms of different sizes, which distort the regular layers.", "keywords": ["different-sized atoms", "distort the layers"] },
+        { "point": "The layers can no longer slide over one another easily, so the alloy is harder.", "keywords": ["layers cannot slide", "harder"] }
+      ],
+      "modelAnswer": "An alloy contains atoms of different sizes. These different-sized atoms distort the regular layers of metal ions, so the layers can no longer slide over one another easily. This makes the alloy harder and stronger than the pure metal.",
+      "hint": "In a pure metal the layers slide easily. What do the extra, different-sized atoms do to those layers?"
+    },
+    {
+      "stem": "A student is shown two diagrams of metal structures. Diagram A shows neat, regular rows of circles all the same size. Diagram B shows the same rows but with some larger circles of a different element mixed in, distorting the rows. State which diagram represents a pure metal and which represents an alloy, and give a reason.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["State"],
+      "markScheme": [
+        { "point": "Diagram A is the pure metal (identical atoms in regular layers).", "keywords": ["A pure metal", "identical atoms", "regular layers"] },
+        { "point": "Diagram B is the alloy (different-sized atoms distort the layers).", "keywords": ["B alloy", "different-sized atoms", "distorted"] }
+      ],
+      "modelAnswer": "Diagram A represents the pure metal, because it shows identical atoms arranged in regular layers. Diagram B represents the alloy, because it contains atoms of a different size mixed in, which distort the regular layers.",
+      "hint": "A pure metal has identical atoms in neat layers; an alloy has different-sized atoms breaking up the pattern."
+    },
+    {
+      "stem": "Diamond is a giant covalent form of carbon. Explain, in terms of its structure and bonding, why diamond is very hard and does not conduct electricity.",
+      "marks": 3,
+      "type": "structured",
+      "commandWords": ["Explain"],
+      "markScheme": [
+        { "point": "Each carbon atom is bonded to four others by strong covalent bonds.", "keywords": ["four strong covalent bonds", "bonded to four"] },
+        { "point": "This forms a rigid three-dimensional network, making diamond very hard.", "keywords": ["rigid 3D network", "very hard"] },
+        { "point": "There are no free (delocalised) electrons, so it does not conduct electricity.", "keywords": ["no free electrons", "does not conduct"] }
+      ],
+      "modelAnswer": "In diamond each carbon atom is bonded to four other carbon atoms by strong covalent bonds, forming a rigid three-dimensional network. This rigid network of strong bonds makes diamond very hard. Diamond has no free (delocalised) electrons, so there are no charged particles free to move, and it does not conduct electricity.",
+      "hint": "Use the number of bonds per carbon to explain the hardness, and whether any electrons are free to explain conduction."
+    },
+    {
+      "stem": "Graphite is another giant covalent form of carbon. Explain, in terms of its structure and bonding, why graphite is soft and slippery and why it conducts electricity.",
+      "marks": 3,
+      "type": "structured",
+      "commandWords": ["Explain"],
+      "markScheme": [
+        { "point": "Each carbon is bonded to three others, forming layers held together by weak forces.", "keywords": ["three bonds", "layers", "weak forces between layers"] },
+        { "point": "The layers can slide over one another, so graphite is soft and slippery (a lubricant).", "keywords": ["layers slide", "soft", "lubricant"] },
+        { "point": "Each carbon has a delocalised electron that is free to move, so graphite conducts electricity.", "keywords": ["delocalised electrons", "free to move", "conducts"] }
+      ],
+      "modelAnswer": "In graphite each carbon atom is bonded to only three others, forming flat layers of hexagons. The layers are held together by weak forces, so they can slide over one another, making graphite soft and slippery (useful as a lubricant). Each carbon atom also has one delocalised electron that is free to move between the layers, so graphite conducts electricity.",
+      "hint": "Graphite's layers and the weak forces between them explain one property; its spare delocalised electrons explain the other."
+    },
+    {
+      "stem": "A solid substance X has a high melting point, does not conduct electricity when solid, but conducts when melted or dissolved in water. Deduce the type of structure and bonding in X, and justify your answer.",
+      "marks": 3,
+      "type": "structured",
+      "commandWords": ["Deduce", "Justify"],
+      "markScheme": [
+        { "point": "X is an ionic compound (giant ionic lattice).", "keywords": ["ionic", "giant ionic lattice"] },
+        { "point": "The high melting point shows strong electrostatic forces between ions.", "keywords": ["high melting point", "strong electrostatic forces"] },
+        { "point": "It conducts only when molten or dissolved because the ions are then free to move.", "keywords": ["conducts when molten or dissolved", "ions free to move"] }
+      ],
+      "modelAnswer": "X is an ionic compound with a giant ionic lattice. The high melting point shows there are strong electrostatic forces of attraction between the oppositely charged ions. It does not conduct when solid because the ions are fixed, but conducts when molten or dissolved because the ions are then free to move and carry the charge.",
+      "hint": "Use each clue: high melting point, and conducting only when molten or dissolved, points to one particular structure."
+    }
+  ]
+}

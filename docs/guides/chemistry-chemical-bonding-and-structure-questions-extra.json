@@ -1,0 +1,18 @@
+{
+  "topicId": "d6733975-5b2f-4690-b3ac-97f7a1911a9e",
+  "subjectId": "794b1077-34a4-4beb-9de6-9e068b95dd28",
+  "questions": [
+    {
+      "stem": "Metals such as iron have high melting and boiling points. Explain why, in terms of their structure and bonding.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["Explain"],
+      "markScheme": [
+        { "point": "There is a strong electrostatic attraction between the positive metal ions and the sea of delocalised electrons.", "keywords": ["strong electrostatic attraction", "positive ions", "delocalised electrons"] },
+        { "point": "A large amount of energy is needed to overcome this attraction.", "keywords": ["large amount of energy", "overcome the attraction"] }
+      ],
+      "modelAnswer": "In a metal there is a strong electrostatic attraction between the positive metal ions and the sea of delocalised electrons. A large amount of energy is needed to overcome this strong attraction, so metals have high melting and boiling points.",
+      "hint": "Name the attraction in a metal (between which two things) and say what must happen to it to melt the metal."
+    }
+  ]
+}
