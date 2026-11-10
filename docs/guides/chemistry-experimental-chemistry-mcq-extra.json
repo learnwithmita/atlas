@@ -1,0 +1,51 @@
+{
+  "topicId": "26c35d55-6e0e-41ce-af41-f8b1801a57f2",
+  "subjectId": "794b1077-34a4-4beb-9de6-9e068b95dd28",
+  "questions": [
+    {
+      "stem": "Which piece of apparatus is used to measure the temperature of a reaction mixture?",
+      "options": [
+        { "label": "A", "text": "Thermometer", "correct": true, "rationale": "A thermometer measures temperature, read in degrees Celsius." },
+        { "label": "B", "text": "Stopwatch", "correct": false, "rationale": "A stopwatch measures time, not temperature." },
+        { "label": "C", "text": "Burette", "correct": false, "rationale": "A burette measures a variable volume of liquid." },
+        { "label": "D", "text": "Gas syringe", "correct": false, "rationale": "A gas syringe measures the volume of a gas." }
+      ]
+    },
+    {
+      "stem": "What is the purpose of the fractionating column in fractional distillation?",
+      "options": [
+        { "label": "A", "text": "To give repeated evaporation and condensation so the liquids separate more completely", "correct": true, "rationale": "The large surface area lets vapour condense and re-evaporate many times, improving the separation." },
+        { "label": "B", "text": "To heat the mixture to its boiling point", "correct": false, "rationale": "Heating is done by the flask and heat source, not the column." },
+        { "label": "C", "text": "To condense all the vapour back into the flask", "correct": false, "rationale": "That would prevent any liquid from being collected." },
+        { "label": "D", "text": "To measure the temperature of the liquid", "correct": false, "rationale": "Measuring temperature is the job of the thermometer." }
+      ]
+    },
+    {
+      "stem": "How should the volume of liquid in a measuring cylinder be read?",
+      "options": [
+        { "label": "A", "text": "At eye level, from the bottom of the meniscus", "correct": true, "rationale": "Reading at eye level from the bottom of the meniscus avoids a parallax error." },
+        { "label": "B", "text": "From above, at the top of the meniscus", "correct": false, "rationale": "Reading from above gives a parallax error and the wrong value." },
+        { "label": "C", "text": "At the highest point of the curved surface", "correct": false, "rationale": "The reading is taken from the bottom of the meniscus, not the top." },
+        { "label": "D", "text": "From below the cylinder", "correct": false, "rationale": "The scale cannot be read correctly from below." }
+      ]
+    },
+    {
+      "stem": "Why are hydrated crystals obtained by crystallisation rather than by evaporating the solution to dryness?",
+      "options": [
+        { "label": "A", "text": "Evaporating to dryness would drive off the water of crystallisation", "correct": true, "rationale": "Boiling the solution dry removes the water of crystallisation, giving a powder instead of proper crystals." },
+        { "label": "B", "text": "Evaporating to dryness is too slow", "correct": false, "rationale": "Speed is not the reason; it is about keeping the water of crystallisation." },
+        { "label": "C", "text": "Crystallisation removes all soluble impurities", "correct": false, "rationale": "This is not why evaporation to dryness is avoided; the issue is the water of crystallisation." },
+        { "label": "D", "text": "The dry salt would not dissolve again", "correct": false, "rationale": "This is not the reason for avoiding evaporation to dryness." }
+      ]
+    },
+    {
+      "stem": "Which apparatus is used to measure the time taken in a rate-of-reaction experiment?",
+      "options": [
+        { "label": "A", "text": "Stopwatch", "correct": true, "rationale": "A stopwatch (or stopclock) measures the time interval in seconds." },
+        { "label": "B", "text": "Thermometer", "correct": false, "rationale": "A thermometer measures temperature, not time." },
+        { "label": "C", "text": "Measuring cylinder", "correct": false, "rationale": "A measuring cylinder measures the volume of a liquid." },
+        { "label": "D", "text": "Balance", "correct": false, "rationale": "A balance measures mass." }
+      ]
+    }
+  ]
+}

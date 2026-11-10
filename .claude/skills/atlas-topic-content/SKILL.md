@@ -139,19 +139,27 @@ A single, dense one-page revision sheet per topic.
 
 ## 5. Images / diagrams
 
-When a diagram is needed and no licensed source exists, either hand-build a
-labelled SVG (like the bio summaries) or generate one. When generating, give the
-user a ready-to-paste prompt in a code block, e.g.:
+**Preferred approach (Mita generates the art, I overlay the labels).** Vector
+apparatus drawn in code looks stiff. Instead, give ready-to-paste image prompts
+and let Mita generate the illustrations, then embed the raw image and overlay the
+labels in SVG with the `imglabel` leader-line + white-halo helper (exactly how the
+Biology gut/villus sheets work). This guarantees correct, legible labels and
+avoids garbled AI text.
 
-```
-Clean textbook line diagram of <subject>, white background, no shadows.
-Single indigo accent (#5b5bd6) for emphasis; everything else black line art.
-Show: <structures>. Label clearly in a plain sans-serif: <exact label list>.
-Landscape, generous margins, nothing cut off.
-```
+- **House look (chosen):** flat modern science-textbook illustration, soft subtle
+  shading, smooth rounded glassware (not harsh CAD lines), pure white background,
+  single indigo accent `#5b5bd6`, everything else neutral.
+- **Every prompt must say:** "no text, no labels, no numbers anywhere in the
+  image" — labels are added later in SVG.
+- Give one prompt per diagram slot, each with a shared STYLE preamble, and list
+  the exact labels to overlay (correctly spelled, matching the notes' terms).
+- Mita drops the files in `assets/diagrams/<name>-raw.png`; then crop with `sips`
+  and place with `<image>` + `imglabel(...)` in the generator, and re-render.
+- Keep graphs/charts (e.g. a melting-point purity graph) as vector — image models
+  render numbers and axes unreliably.
 
-List the exact labels so they can be checked back. Keep labels spelled correctly
-and matching the notes' terminology.
+Fallback: if no art is provided, hand-build clean vector apparatus in the
+generator (as the first pass of the Experimental Chemistry sheet did).
 
 ## 6. Importing (the user runs these — they have the key)
 

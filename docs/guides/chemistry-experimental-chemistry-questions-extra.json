@@ -1,0 +1,68 @@
+{
+  "topicId": "26c35d55-6e0e-41ce-af41-f8b1801a57f2",
+  "subjectId": "794b1077-34a4-4beb-9de6-9e068b95dd28",
+  "questions": [
+    {
+      "stem": "A student follows a reaction that gives out heat and records how the temperature changes over time. State the apparatus used to measure (a) the temperature of the mixture, and (b) the time, and give the unit each quantity is measured in.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["State"],
+      "markScheme": [
+        { "point": "(a) Thermometer, measuring temperature in degrees Celsius (°C).", "keywords": ["thermometer", "degrees Celsius", "°C"] },
+        { "point": "(b) Stopwatch or stopclock, measuring time in seconds (s).", "keywords": ["stopwatch", "stopclock", "seconds"] }
+      ],
+      "modelAnswer": "(a) A thermometer, reading the temperature in degrees Celsius (°C). (b) A stopwatch (or stopclock), reading the time in seconds (s).",
+      "hint": "One instrument reads how hot the mixture is; the other reads how long it takes. Give the correct unit for each."
+    },
+    {
+      "stem": "Ethanol (boiling point 78 °C) and water (boiling point 100 °C) are separated by fractional distillation using a fractionating column packed with glass beads. (a) Explain how the fractionating column improves the separation. (b) State which liquid is collected first and why.",
+      "marks": 3,
+      "type": "structured",
+      "commandWords": ["Explain", "State"],
+      "markScheme": [
+        { "point": "The glass beads give a large surface area and the column is cooler towards the top, so rising vapour repeatedly condenses and re-evaporates.", "keywords": ["large surface area", "condenses and re-evaporates", "repeated"] },
+        { "point": "Each cycle separates the two vapours further, so only the vapour of the lower boiling liquid reaches the top.", "keywords": ["better separation", "pure vapour", "lower boiling point reaches top"] },
+        { "point": "Ethanol is collected first because it has the lower boiling point (78 °C).", "keywords": ["ethanol first", "lower boiling point", "78"] }
+      ],
+      "modelAnswer": "(a) The glass beads give a large surface area and the column is cooler towards the top, so the rising vapour repeatedly condenses and re-evaporates. Each cycle separates the two vapours further, so only the vapour of the lower boiling liquid reaches the top. (b) Ethanol is collected first because it has the lower boiling point (78 °C), so its vapour passes over before the water.",
+      "hint": "Think about what happens to the vapour each time it meets a cooler glass bead, and which liquid boils off at the lower temperature."
+    },
+    {
+      "stem": "A student pours a liquid into a measuring cylinder to measure its volume. (a) State how the student should position their eye and which part of the liquid surface they should read. (b) State one reason a measuring cylinder is less accurate than a pipette for measuring a fixed volume.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["State"],
+      "markScheme": [
+        { "point": "(a) Read at eye level, taking the reading from the bottom of the meniscus (the curved liquid surface).", "keywords": ["eye level", "bottom of the meniscus", "curved surface"] },
+        { "point": "(b) A measuring cylinder has coarser/less precise graduations (read to about the nearest cm³), whereas a pipette delivers one fixed volume accurately.", "keywords": ["less precise graduations", "nearest cm3", "pipette more accurate"] }
+      ],
+      "modelAnswer": "(a) The eye should be level with the liquid surface, and the reading taken from the bottom of the meniscus. (b) A measuring cylinder has coarser graduations and is read to about the nearest cm³, so it is less precise than a pipette, which delivers a single fixed volume accurately.",
+      "hint": "Part (a) is about avoiding a parallax error and which line of the curved surface to use; part (b) compares how finely each piece of apparatus is marked."
+    },
+    {
+      "stem": "A student wants pure, dry crystals of hydrated copper(II) sulfate from its aqueous solution. (a) Explain why the solution should not be evaporated to dryness. (b) Describe the steps used to obtain good crystals by crystallisation.",
+      "marks": 3,
+      "type": "structured",
+      "commandWords": ["Explain", "Describe"],
+      "markScheme": [
+        { "point": "(a) Evaporating to dryness would drive off the water of crystallisation (and may decompose the salt), giving a powder instead of proper hydrated crystals.", "keywords": ["water of crystallisation", "driven off", "powder not crystals"] },
+        { "point": "Heat the solution to evaporate some water until it is saturated (a drop on a cold rod forms crystals).", "keywords": ["evaporate until saturated", "point of crystallisation", "hot saturated"] },
+        { "point": "Leave to cool slowly so crystals form, then filter off the crystals and dry them (between filter paper).", "keywords": ["cool slowly", "filter", "dry"] }
+      ],
+      "modelAnswer": "(a) Evaporating to dryness would drive off the water of crystallisation, so instead of blue hydrated crystals you would get a powder (and the salt may decompose). (b) Heat the solution to evaporate some of the water until it is saturated (a drop on a cold rod forms crystals), then leave it to cool slowly so crystals form, and finally filter off the crystals and dry them between filter paper.",
+      "hint": "Hydrated crystals contain water of crystallisation. Think about what happens to that water if you boil the solution dry, then recall the steps to grow crystals from a saturated solution."
+    },
+    {
+      "stem": "Gases are often passed through a drying agent to remove water vapour. (a) Name a suitable drying agent for drying hydrogen chloride gas. (b) Name one gas that cannot be dried using concentrated sulfuric acid, and explain why.",
+      "marks": 2,
+      "type": "structured",
+      "commandWords": ["Name", "Explain"],
+      "markScheme": [
+        { "point": "(a) Concentrated sulfuric acid (or anhydrous/fused calcium chloride).", "keywords": ["concentrated sulfuric acid", "calcium chloride", "anhydrous"] },
+        { "point": "(b) Ammonia cannot be dried with concentrated sulfuric acid because it is alkaline/basic and reacts with the acid (acid–base reaction).", "keywords": ["ammonia", "reacts with acid", "basic", "alkaline"] }
+      ],
+      "modelAnswer": "(a) Concentrated sulfuric acid (fused/anhydrous calcium chloride is also suitable). (b) Ammonia, because it is an alkaline gas and would react with the acidic concentrated sulfuric acid, so the acid cannot dry it.",
+      "hint": "A drying agent must not react with the gas. Part (b): which common gas is basic and would be neutralised by an acidic drying agent?"
+    }
+  ]
+}
