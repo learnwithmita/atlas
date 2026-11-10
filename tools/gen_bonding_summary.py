@@ -90,6 +90,17 @@ def electrons_on(cx, cy, r, angles, kind):
     return s
 
 
+def epair_ring(cx, cy, r, ang, k1, k2, spread=6.5):
+    """A clear electron pair on a shell: two marks straddling the point at angle
+    ang, offset along the tangent so they read as one lone/bonding pair."""
+    a = math.radians(ang)
+    bx, by = cx + r * math.cos(a), cy - r * math.sin(a)
+    tx, ty = -math.sin(a), -math.cos(a)        # tangent direction (screen coords)
+    s = mark(bx + tx * spread, by + ty * spread, k1)
+    s += mark(bx - tx * spread, by - ty * spread, k2)
+    return s
+
+
 def epair(mx, my, ax, ay, bx, by, off=4.8):
     """A bonding pair (dot + cross) centred at (mx,my), set across the a->b bond."""
     ang = math.atan2(by - ay, bx - ax)
@@ -106,7 +117,7 @@ def bondpair(ax, ay, bx, by, t=0.5):
 # ---------- ionic ----------
 
 def ion_bracket(cx, cy, r, label, charge, inner=""):
-    """A bracketed ion: [symbol] with charge, optional inner electron marks."""
+    """A bracketed ion: [symbol] with a consistent charge, plus inner marks."""
     bl, br = cx - r - 14, cx + r + 14
     top, bot = cy - r - 10, cy + r + 10
     s = ring(cx, cy, r, label)
@@ -114,7 +125,8 @@ def ion_bracket(cx, cy, r, label, charge, inner=""):
     for bx, d in ((bl, 10), (br, -10)):
         s += (f'<path d="M {bx+d} {top} L {bx} {top} L {bx} {bot} L {bx+d} {bot}" '
               f'fill="none" stroke="{INK}" stroke-width="2.2"/>')
-    s += txt(br + 20, top + 16, charge, 19, "800", IND, "start")
+    # charge: same size and weight for every ion ("+", "2+", chr(8722), "2"+chr(8722))
+    s += f'<text x="{br+16}" y="{top+22}" font-size="21" font-weight="800" fill="{IND}" text-anchor="start">{charge}</text>'
     s += inner
     return s
 
@@ -131,6 +143,7 @@ def page_frame(body):
     return f'''<svg viewBox="0 0 {PAGE_W} {PAGE_H}" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
 <defs>
  <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#1d2430" flood-opacity="0.08"/></filter>
+ <marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="{IND}"/></marker>
  <style>
   .card{{fill:#ffffff;stroke:#e7e7ee;stroke-width:1.2;filter:url(#soft)}}
   .sect{{font-size:22px;font-weight:800;fill:#1d2430}}
@@ -144,22 +157,31 @@ def page_frame(body):
 
 # ============================ PAGE 1 : BONDING ============================
 
-# --- Ionic NaCl: Na+ (empty outer, 2,8) and Cl- (8 outer electrons) ---
+MINUS = chr(8722)   # proper minus sign, heavier than a hyphen
+
+
+def chloride_inner(dx, dy, r=30):
+    """Cl- outer shell: 8 electrons shown as 4 neat pairs. Three pairs are the
+    chlorine's own crosses; the fourth pair (left) is one cross + the dot that
+    was transferred from the metal, so the gained electron is clear."""
+    s = epair_ring(dx, dy, r, 90, "x", "x")
+    s += epair_ring(dx, dy, r, 0, "x", "x")
+    s += epair_ring(dx, dy, r, 270, "x", "x")
+    s += epair_ring(dx, dy, r, 180, "x", "d")
+    return s
+
+
+# --- Ionic NaCl: Na+ (empty outer) and Cl- (8 outer electrons as 4 pairs) ---
 def nacl():
     s = ''
-    # Na+ ion
     cx, cy = 150, 150
     s += ion_bracket(cx, cy, 30, "Na", "+")
-    s += txt(cx, cy + 64, "2,8", 13, "700", GREY, "middle")
-    # arrow of transfer
+    s += txt(cx, cy + 62, "2,8", 13, "700", GREY, "middle")
     s += f'<path d="M 232 150 L 300 150" stroke="{IND}" stroke-width="2.4" marker-end="url(#ar)"/>'
-    s += txt(266, 138, "1 e", 12, "700", IND, "middle")
-    # Cl- ion with 8 outer electrons (7 crosses + 1 transferred dot)
-    dx, dy = 390, 150
-    inner = electrons_on(dx, dy, 30, [90, 135, 180, 225, 270, 315, 0], "x")
-    inner += electrons_on(dx, dy, 30, [45], "d")   # the electron from sodium
-    s += ion_bracket(dx, dy, 30, "Cl", "-", inner)
-    s += txt(dx, dy + 64, "2,8,8", 13, "700", GREY, "middle")
+    s += txt(266, 136, "1 e" + MINUS, 12, "700", IND, "middle")
+    dx, dy = 392, 150
+    s += ion_bracket(dx, dy, 30, "Cl", MINUS, chloride_inner(dx, dy))
+    s += txt(dx, dy + 62, "2,8,8", 13, "700", GREY, "middle")
     return s
 
 
@@ -168,13 +190,11 @@ def mgcl2():
     s = ''
     cx, cy = 150, 150
     s += ion_bracket(cx, cy, 30, "Mg", "2+")
-    s += txt(cx, cy + 64, "2,8", 13, "700", GREY, "middle")
-    for i, (dx, dy) in enumerate([(360, 70), (360, 230)]):
-        inner = electrons_on(dx, dy, 30, [90, 135, 180, 225, 270, 315, 0], "x")
-        inner += electrons_on(dx, dy, 30, [45], "d")
-        s += ion_bracket(dx, dy, 30, "Cl", "-", inner)
-    s += f'<path d="M 232 140 L 300 95" stroke="{IND}" stroke-width="2.2" marker-end="url(#ar)"/>'
-    s += f'<path d="M 232 160 L 300 205" stroke="{IND}" stroke-width="2.2" marker-end="url(#ar)"/>'
+    s += txt(cx, cy + 62, "2,8", 13, "700", GREY, "middle")
+    for (dx, dy) in [(362, 68), (362, 232)]:
+        s += ion_bracket(dx, dy, 30, "Cl", MINUS, chloride_inner(dx, dy))
+    s += f'<path d="M 232 138 L 300 90" stroke="{IND}" stroke-width="2.2" marker-end="url(#ar)"/>'
+    s += f'<path d="M 232 162 L 300 210" stroke="{IND}" stroke-width="2.2" marker-end="url(#ar)"/>'
     return s
 
 
@@ -189,28 +209,34 @@ def h2(ox, oy):
 
 # --- Covalent H2O ---
 def h2o(ox, oy):
-    s = ring(ox, oy, 30, "O")
-    hl = (ox - 46, oy - 22); hr = (ox + 46, oy - 22)
+    rO = 34
+    s = ring(ox, oy, rO, "O")
+    hl = (ox - 50, oy - 26); hr = (ox + 50, oy - 26)
     s += ring(*hl, 22, "H")
     s += ring(*hr, 22, "H")
-    # bonding pairs sit between O and each H (closer to O so they land in the overlap)
-    s += bondpair(ox, oy, hl[0], hl[1], t=0.46)
-    s += bondpair(ox, oy, hr[0], hr[1], t=0.46)
-    # two lone pairs on O (bottom)
-    s += dot(ox - 9, oy + 25) + dot(ox + 9, oy + 25)
-    s += dot(ox - 9, oy + 12) + dot(ox + 9, oy + 12)
-    s += txt(ox, oy + 60, "H2O", 13, "800", INK, "middle")
+    # bonding pair sits on O's edge in each overlap lens (clear of the O label)
+    for (hx, hy) in (hl, hr):
+        d = math.hypot(hx - ox, hy - oy)
+        px, py = ox + (hx - ox) / d * rO, oy + (hy - oy) / d * rO
+        s += epair(px, py, ox, oy, hx, hy)
+    # two lone pairs on O, lower-left and lower-right (clearly separate pairs)
+    s += epair_ring(ox, oy, 21, 250, "d", "d")
+    s += epair_ring(ox, oy, 21, 290, "d", "d")
+    s += txt(ox, oy + 62, "H2O", 13, "800", INK, "middle")
     return s
 
 
 # --- Covalent CH4 ---
 def ch4(ox, oy):
-    s = ring(ox, oy, 30, "C")
-    pos = [(ox, oy - 50), (ox, oy + 50), (ox - 50, oy), (ox + 50, oy)]
+    rC = 30
+    s = ring(ox, oy, rC, "C")
+    pos = [(ox, oy - 52), (ox, oy + 52), (ox - 52, oy), (ox + 52, oy)]
     for (hx, hy) in pos:
         s += ring(hx, hy, 20, "H")
-        s += bondpair(ox, oy, hx, hy, t=0.5)
-    s += txt(ox, oy + 76, "CH4", 13, "800", INK, "middle")
+        d = math.hypot(hx - ox, hy - oy)
+        px, py = ox + (hx - ox) / d * (rC + 4), oy + (hy - oy) / d * (rC + 4)
+        s += epair(px, py, ox, oy, hx, hy)
+    s += txt(ox, oy + 78, "CH4", 13, "800", INK, "middle")
     return s
 
 
@@ -232,25 +258,27 @@ def co2(ox, oy):
     return s
 
 
-# --- Metallic sea of electrons ---
+# --- Metallic sea of electrons (neat grid of + ions, electrons at the gaps) ---
 def metal(ox, oy):
     s = ''
-    for i in range(3):
-        for j in range(4):
-            s += metal_ion(ox + 36 + j * 56, oy + 30 + i * 56)
-    # free electrons scattered
-    import random
-    random.seed(5)
-    for _ in range(16):
-        ex = ox + 20 + random.random() * 210
-        ey = oy + 14 + random.random() * 150
-        s += f'<circle cx="{ex:.0f}" cy="{ey:.0f}" r="4.2" fill="{CRSC}"/>'
-    s += txt(ox + 125, oy + 196, "positive ions in a sea of delocalised electrons", 11.5, "700", GREY, "middle")
+    cols, rows = 4, 3
+    dx, dy = 60, 54
+    x0, y0 = ox + 34, oy + 28
+    # delocalised electrons sit regularly in the gaps between the ions
+    for i in range(rows - 1):
+        for j in range(cols - 1):
+            ex, ey = x0 + dx / 2 + j * dx, y0 + dy / 2 + i * dy
+            s += f'<circle cx="{ex:.0f}" cy="{ey:.0f}" r="5.5" fill="{CRSC}"/>'
+            s += f'<text x="{ex:.0f}" y="{ey+3.2:.0f}" font-size="8" font-weight="800" fill="#ffffff" text-anchor="middle">{chr(8722)}</text>'
+    # positive metal ions in a regular lattice (drawn on top)
+    for i in range(rows):
+        for j in range(cols):
+            s += metal_ion(x0 + j * dx, y0 + i * dy)
+    s += txt(ox + 130, oy + 190, "positive ions in a sea of delocalised electrons (" + chr(8722) + ")", 11, "700", GREY, "middle")
     return s
 
 
 p1 = f'''
-<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="{IND}"/></marker></defs>
 <text x="40" y="66" font-size="34" font-weight="800" fill="{INK}">Chemical Bonding and Structure</text>
 <rect x="40" y="82" width="246" height="30" rx="15" fill="{TINT}"/>
 <text x="56" y="103" font-size="13.5" font-weight="700" fill="{IND}" letter-spacing="1.4">CHEMISTRY · AT A GLANCE</text>
@@ -295,33 +323,41 @@ p1 = f'''
 
 def alloy_diagram(ox, oy):
     s = ''
-    # pure metal: neat rows of same-size circles
+    gap, R, top = 34, 14, oy + 40
+    # ---- pure metal: identical atoms, a layer slides freely ----
     for i in range(3):
         for j in range(4):
-            s += f'<circle cx="{ox+22+j*34}" cy="{oy+22+i*34}" r="15" fill="{TINT}" stroke="{IND}" stroke-width="1.6"/>'
-    s += txt(ox + 80, oy + 134, "pure metal", 12.5, "800", INK, "middle")
-    s += txt(ox + 80, oy + 152, "layers slide: soft", 11.5, "500", GREY, "middle")
-    # alloy: same rows with some larger different atoms distorting
-    bx = ox + 230
+            s += f'<circle cx="{ox+20+j*gap}" cy="{top+i*gap}" r="{R}" fill="{TINT}" stroke="{IND}" stroke-width="1.6"/>'
+    s += f'<path d="M {ox+6} {oy+22} L {ox+150} {oy+22}" stroke="{IND}" stroke-width="2.6" marker-end="url(#ar)"/>'
+    s += txt(ox + 78, oy + 12, "top layer slides", 10.5, "700", IND, "middle")
+    s += txt(ox + 76, oy + 158, "pure metal", 12.5, "800", INK, "middle")
+    s += txt(ox + 76, oy + 176, "layers slide easily: soft", 11.5, "500", GREY, "middle")
+    # ---- alloy: different-sized atoms block the slide ----
+    bx = ox + 250
     big = {(0, 1), (1, 3), (2, 0)}
     for i in range(3):
         for j in range(4):
+            cx, cy = bx + 20 + j * gap, top + i * gap
             if (i, j) in big:
-                s += f'<circle cx="{bx+22+j*34}" cy="{oy+22+i*34}" r="20" fill="#f6dede" stroke="{CRSC}" stroke-width="1.8"/>'
+                s += f'<circle cx="{cx}" cy="{cy}" r="{R+6}" fill="#f6dede" stroke="{CRSC}" stroke-width="1.9"/>'
             else:
-                s += f'<circle cx="{bx+22+j*34}" cy="{oy+22+i*34}" r="15" fill="{TINT}" stroke="{IND}" stroke-width="1.6"/>'
-    s += txt(bx + 80, oy + 134, "alloy", 12.5, "800", INK, "middle")
-    s += txt(bx + 80, oy + 152, "distorted layers: harder", 11.5, "500", GREY, "middle")
+                s += f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="{TINT}" stroke="{IND}" stroke-width="1.6"/>'
+    stop = bx + 20 + 1 * gap - (R + 6) - 4
+    s += f'<path d="M {bx+6} {oy+22} L {stop} {oy+22}" stroke="{CRSC}" stroke-width="2.6" marker-end="url(#ar)"/>'
+    s += f'<line x1="{stop+3}" y1="{oy+14}" x2="{stop+3}" y2="{oy+30}" stroke="{CRSC}" stroke-width="3"/>'
+    s += txt(bx + 90, oy + 12, "slide is blocked", 10.5, "700", CRSC, "middle")
+    s += txt(bx + 88, oy + 158, "alloy", 12.5, "800", INK, "middle")
+    s += txt(bx + 88, oy + 176, "different sizes block sliding: harder", 11.5, "500", GREY, "middle")
     return s
 
 
 def diamond_graphite(ox, oy):
     s = ''
     # diamond: tetrahedral node, 4 bonds
-    cx, cy = ox + 70, oy + 70
+    cx, cy = ox + 70, oy + 84
     for a in (90, 210, 330, 270):
-        ex = cx + 46 * math.cos(math.radians(a))
-        ey = cy - 46 * math.sin(math.radians(a))
+        ex = cx + 38 * math.cos(math.radians(a))
+        ey = cy - 38 * math.sin(math.radians(a))
         s += f'<line x1="{cx}" y1="{cy}" x2="{ex:.0f}" y2="{ey:.0f}" stroke="{IND}" stroke-width="2.4"/>'
         s += f'<circle cx="{ex:.0f}" cy="{ey:.0f}" r="11" fill="{TINT}" stroke="{IND}" stroke-width="1.8"/>'
     s += f'<circle cx="{cx}" cy="{cy}" r="12" fill="{IND}"/>'
@@ -371,15 +407,17 @@ p2 = f'''
 {trow(70,804,["Metallic","high","yes (solid too)","copper, iron"],[250,170,230,200],bold=True)}
 {infobox(70,828,860,"Macromolecule = a very large molecule of many repeating units joined by covalent bonds (long chains).",34,TINT,"#3b3b86",12)}
 
-{card(40,900,920,320,"Diamond and graphite","BOTH GIANT COVALENT CARBON")}
-<g transform="translate(90,952)">{diamond_graphite(0,0)}</g>
-{infobox(70,1168,860,"Same element, different structure: the number of bonds per carbon and the layers explain every property.",34,YEL,YINK,12.5)}
+{card(40,900,920,290,"Diamond and graphite","BOTH GIANT COVALENT CARBON")}
+<g transform="translate(90,958)">{diamond_graphite(0,0)}</g>
+{infobox(70,1156,860,"Same element, different structure: the number of bonds per carbon and the layers explain every property.",30,YEL,YINK,12.5)}
 
-{card(40,1240,920,130,"Deduce the structure from the properties","")}
-{txt(84,1300,"high mp + conducts only molten/aqueous + brittle",12.5,"700",INK)}{txt(640,1300,"giant ionic",12.5,"800",IND)}
-{txt(84,1322,"low mp + does not conduct",12.5,"700",INK)}{txt(640,1322,"simple molecular",12.5,"800",IND)}
-{txt(84,1344,"very high mp + hard + no conduction (graphite: soft, conducts)",12.5,"700",INK)}{txt(640,1344,"giant covalent",12.5,"800",IND)}
-{txt(84,1366,"conducts as a solid + malleable + high mp",12.5,"700",INK)}{txt(640,1366,"metallic",12.5,"800",IND)}
+{card(40,1206,920,164,"Deduce the structure from the properties","")}
+{txt(84,1272,"Melting point",12,"800",GREY)}{txt(300,1272,"Electrical conductivity",12,"800",GREY)}{txt(648,1272,"Structure",12,"800",GREY)}
+<line x1="70" y1="1281" x2="930" y2="1281" stroke="#e4e8f1" stroke-width="1.4"/>
+{txt(84,1304,"high",12.5,"800",INK)}{txt(300,1304,"only when molten or dissolved",12.5,"500",GREY)}{txt(648,1304,"giant ionic",12.5,"800",IND)}
+{txt(84,1325,"low",12.5,"800",INK)}{txt(300,1325,"does not conduct",12.5,"500",GREY)}{txt(648,1325,"simple molecular",12.5,"800",IND)}
+{txt(84,1346,"very high",12.5,"800",INK)}{txt(300,1346,"no (graphite does conduct)",12.5,"500",GREY)}{txt(648,1346,"giant covalent",12.5,"800",IND)}
+{txt(84,1367,"high",12.5,"800",INK)}{txt(300,1367,"conducts, even when solid",12.5,"500",GREY)}{txt(648,1367,"metallic",12.5,"800",IND)}
 '''
 
 os.makedirs(os.path.join(ROOT, "docs/guides"), exist_ok=True)
