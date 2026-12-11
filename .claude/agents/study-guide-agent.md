@@ -1,7 +1,7 @@
 ---
 name: study-guide-agent
 description: Writes one go-to study guide for a single Atlas topic, grounded only in that topic's knowledge base (syllabus learning outcomes + exam-trend findings), in exam-ready G3 wording. Use when asked to draft or rewrite a topic's study guide.
-model: opus
+model: sonnet
 tools: Read, Write, Bash
 ---
 
