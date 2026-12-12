@@ -99,11 +99,14 @@ def atom(ox, oy):
         ex = cx + 128 * math.cos(math.radians(ang))
         ey = cy - 128 * math.sin(math.radians(ang))
         s += f'<circle cx="{ex:.0f}" cy="{ey:.0f}" r="8" fill="#ffffff" stroke="{IND}" stroke-width="3"/>'
-    # nucleus cluster
-    nuc = [(-10, -8, "+"), (10, -8, "0"), (-10, 10, "0"), (10, 10, "+"), (0, 1, "+")]
-    for (dx, dy, lab) in nuc:
+    # nucleus cluster: carbon-12, so 6 protons and 6 neutrons to match the 6 electrons
+    spots = [(-22, -30), (0, -30), (22, -30),
+             (-33, -10), (-11, -10), (11, -10), (33, -10),
+             (-22, 10), (0, 10), (22, 10), (-11, 30), (11, 30)]
+    for i, (dx, dy) in enumerate(spots):
+        lab = "+" if i in (0, 2, 4, 6, 8, 10) else "0"
         col = IND if lab == "+" else "#9aa0b4"
-        s += f'<circle cx="{cx+dx}" cy="{cy+dy}" r="13" fill="{col}"/>'
+        s += f'<circle cx="{cx+dx}" cy="{cy+dy}" r="11" fill="{col}"/>'
         s += txt(cx + dx, cy + dy + 5, lab, 13, "800", "#ffffff", "middle")
     return s
 
@@ -139,14 +142,14 @@ p1 = f'''
 {trow(70,468,["Solid","closely packed, regular","vibrate in place","fixed / fixed"],[150,250,240,230],bold=True)}
 {trow(70,498,["Liquid","close, irregular","slide past","none / fixed"],[150,250,240,230],bold=True)}
 {trow(70,528,["Gas","far apart, random","fast, all directions","none / none"],[150,250,240,230],bold=True)}
-{infobox(70,556,860,"Heating gives particles kinetic energy to overcome the forces of attraction; during melting/boiling the temperature stays constant.",38,TINT,"#244c39",12.5)}
+{infobox(70,556,860,"Heating gives particles kinetic energy to overcome the forces of attraction; during melting/boiling the temperature stays constant.",38,TINT,"#244c39",11.6)}
 
 {card(40,632,920,250,"Changing state","ON HEATING AND COOLING")}
-{txt(84,712,"Melting", 15, "800", INK)}{txt(84,732,"solid to liquid", 12.5, "500", GREY)}
-{txt(300,712,"Boiling / evaporation", 15, "800", INK)}{txt(300,732,"liquid to gas", 12.5, "500", GREY)}
-{txt(600,712,"Sublimation", 15, "800", INK)}{txt(600,732,"solid straight to gas", 12.5, "500", GREY)}
-{txt(84,782,"Freezing", 15, "800", INK)}{txt(84,802,"liquid to solid", 12.5, "500", GREY)}
-{txt(300,782,"Condensation", 15, "800", INK)}{txt(300,802,"gas to liquid", 12.5, "500", GREY)}
+{txt(84,722,"Melting", 15, "800", INK)}{txt(84,742,"solid to liquid", 12.5, "500", GREY)}
+{txt(300,722,"Boiling / evaporation", 15, "800", INK)}{txt(300,742,"liquid to gas", 12.5, "500", GREY)}
+{txt(600,722,"Sublimation", 15, "800", INK)}{txt(600,742,"solid straight to gas", 12.5, "500", GREY)}
+{txt(84,786,"Freezing", 15, "800", INK)}{txt(84,806,"liquid to solid", 12.5, "500", GREY)}
+{txt(300,786,"Condensation", 15, "800", INK)}{txt(300,806,"gas to liquid", 12.5, "500", GREY)}
 {infobox(70,836,860,"Lighter particles (lower molecular mass) diffuse faster; higher temperature = faster diffusion.",30,YEL,YINK,13)}
 
 {card(40,904,920,466,"Diffusion","PARTICLES SPREAD FROM HIGH TO LOW CONCENTRATION")}
@@ -166,8 +169,8 @@ p2 = f'''
 <text x="40" y="52" font-size="20" font-weight="800" fill="{INK}">The Particulate Nature of Matter</text>
 <text x="960" y="52" text-anchor="end" font-size="15" font-weight="600" fill="{GREY}">G3 Chemistry · summary · 2 of 2</text>
 
-{card(40,70,920,420,"Inside the atom","NUCLEUS + SHELLS")}
-{atom(70,120)}
+{card(40,70,920,440,"Inside the atom","NUCLEUS + SHELLS")}
+<g transform="translate(200 256) scale(0.78) translate(-220 -270)">{atom(70,120)}</g>
 <text x="420" y="175" font-size="14" font-weight="800" fill="{INK}">Nucleus</text>
 <text x="420" y="196" font-size="12.5" fill="{GREY}">protons (+) and neutrons (0); almost all the mass</text>
 <text x="420" y="236" font-size="14" font-weight="800" fill="{INK}">Shells (energy levels)</text>
@@ -180,31 +183,31 @@ p2 = f'''
 {trow(70,458,["Neutron","0","1","nucleus"],[220,220,220,180],bold=True)}
 {trow(70,486,["Electron","-1","1/1840 (~0)","shells"],[220,220,220,180],bold=True)}
 
-{card(40,512,920,250,"Proton and nucleon number","AND NUCLIDE NOTATION")}
-{txt(84,588,"Proton (atomic) number", 15, "800", INK)}
-{txt(84,610,"number of protons in the nucleus (identifies the element)", 13, "500", GREY)}
-{txt(84,650,"Nucleon (mass) number", 15, "800", INK)}
-{txt(84,672,"total number of protons + neutrons", 13, "500", GREY)}
-<text x="720" y="626" font-size="46" font-weight="800" fill="{INK}">C</text>
-<text x="710" y="601" font-size="22" font-weight="700" fill="{INK}" text-anchor="end">12</text>
-<text x="710" y="631" font-size="22" font-weight="700" fill="{INK}" text-anchor="end">6</text>
-<text x="690" y="665" font-size="12" fill="{GREY}">nucleon number (top), proton number (bottom)</text>
-{infobox(70,712,860,"Number of neutrons = nucleon number - proton number.",34,YEL,YINK,13)}
+{card(40,526,920,266,"Proton and nucleon number","AND NUCLIDE NOTATION")}
+{txt(84,628,"Proton (atomic) number", 15, "800", INK)}
+{txt(84,650,"number of protons in the nucleus (identifies the element)", 13, "500", GREY)}
+{txt(84,688,"Nucleon (mass) number", 15, "800", INK)}
+{txt(84,710,"total number of protons + neutrons", 13, "500", GREY)}
+<text x="760" y="662" font-size="46" font-weight="800" fill="{INK}">C</text>
+<text x="750" y="637" font-size="22" font-weight="700" fill="{INK}" text-anchor="end">12</text>
+<text x="750" y="667" font-size="22" font-weight="700" fill="{INK}" text-anchor="end">6</text>
+<text x="930" y="702" text-anchor="end" font-size="12" fill="{GREY}">nucleon number (top), proton number (bottom)</text>
+{infobox(70,738,860,"Number of neutrons = nucleon number - proton number.",34,YEL,YINK,13)}
 
-{card(40,784,920,180,"Isotopes","SAME ELEMENT, DIFFERENT NEUTRONS")}
-{txt(84,862,"Atoms of the same element (same proton number) with different numbers of", 13.5, "500", GREY)}
-{txt(84,882,"neutrons (different nucleon numbers).", 13.5, "500", GREY)}
-{infobox(70,906,860,"Same number of electrons = same chemical properties. e.g. chlorine-35 and chlorine-37.",34,TINT,"#244c39",12.5)}
+{card(40,808,920,178,"Isotopes","SAME ELEMENT, DIFFERENT NEUTRONS")}
+{txt(84,904,"Atoms of the same element (same proton number) with different numbers of", 13.5, "500", GREY)}
+{txt(84,924,"neutrons (different nucleon numbers).", 13.5, "500", GREY)}
+{infobox(70,940,860,"Same number of electrons = same chemical properties. e.g. chlorine-35 and chlorine-37.",34,TINT,"#244c39",12.5)}
 
-{card(40,986,920,384,"Counting protons, neutrons, electrons","FROM PROTON AND NUCLEON NUMBERS")}
-{txt(84,1062,"For a neutral atom", 15, "800", INK)}
-{txt(84,1086,"protons = proton number   ·   electrons = protons   ·   neutrons = nucleon - proton", 13, "500", GREY)}
-{txt(84,1136,"For an ion (only electrons change)", 15, "800", INK)}
-{txt(84,1160,"positive ion: electrons = protons - charge (lost electrons)", 13, "500", GREY)}
-{txt(84,1180,"negative ion: electrons = protons + charge (gained electrons)", 13, "500", GREY)}
-{txt(84,1200,"protons and neutrons stay the same as in the atom", 13, "500", GREY)}
-{infobox(70,1240,860,"Worked example: Mg(2+), nucleon 24, proton 12: 12 protons, 12 neutrons, 10 electrons (12 minus 2).",34,TINT,"#244c39",12.5)}
-{infobox(70,1296,860,"Exam catch: for an ion, change only the electrons by the charge - never the protons or neutrons.",40,YEL,YINK,13)}
+{card(40,1002,920,396,"Counting protons, neutrons, electrons","FROM PROTON AND NUCLEON NUMBERS")}
+{txt(84,1106,"For a neutral atom", 15, "800", INK)}
+{txt(84,1130,"protons = proton number   ·   electrons = protons   ·   neutrons = nucleon - proton", 13, "500", GREY)}
+{txt(84,1176,"For an ion (only electrons change)", 15, "800", INK)}
+{txt(84,1200,"positive ion: electrons = protons - charge (lost electrons)", 13, "500", GREY)}
+{txt(84,1220,"negative ion: electrons = protons + charge (gained electrons)", 13, "500", GREY)}
+{txt(84,1240,"protons and neutrons stay the same as in the atom", 13, "500", GREY)}
+{infobox(70,1274,860,"Worked example: Mg(2+), nucleon 24, proton 12: 12 protons, 12 neutrons, 10 electrons (12 minus 2).",34,TINT,"#244c39",12.5)}
+{infobox(70,1326,860,"Exam catch: for an ion, change only the electrons by the charge - never the protons or neutrons.",40,YEL,YINK,13)}
 '''
 
 os.makedirs(os.path.join(ROOT, "docs/guides"), exist_ok=True)

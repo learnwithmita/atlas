@@ -368,3 +368,17 @@ h3 {
   80% { transform: translateX(2px); }
 }
 @keyframes dialog-in { from { opacity: 0; transform: translateY(14px) scale(0.96); } }
+
+/* Landing page: the headline rises line by line, the mock fills in, and the
+   hero glow drifts slowly. */
+@media (prefers-reduced-motion: no-preference) {
+  .line-rise { animation: line-rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+  .glow-drift { animation: glow-drift 14s ease-in-out infinite alternate; }
+  .lift-card { transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s; }
+  .lift-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+}
+@keyframes line-rise { from { transform: translateY(110%); } }
+@keyframes glow-drift {
+  from { transform: translateX(-6%) scale(1); }
+  to { transform: translateX(6%) scale(1.15); }
+}

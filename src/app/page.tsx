@@ -11,6 +11,8 @@ import { SiteHeader } from "@/components/site/SiteHeader";
 import { LinkButton } from "@/components/ui/Button";
 import { Logo } from "@/components/Logo";
 import { getProfile } from "@/lib/data";
+import { MarkingDemo } from "@/components/landing/MarkingDemo";
+import { TreeShowcase } from "@/components/landing/TreeShowcase";
 
 const features = [
   {
@@ -52,7 +54,7 @@ export default async function Landing() {
       {/* Hero */}
       <section className="relative overflow-hidden">
         <div
-          className="absolute inset-0 -z-10"
+          className="glow-drift absolute inset-0 -z-10"
           style={{
             background:
               "radial-gradient(60% 50% at 50% 0%, var(--color-accent-soft) 0%, transparent 70%)",
@@ -64,9 +66,12 @@ export default async function Landing() {
             Biology & Chemistry · Built for Singapore
           </span>
           <h1 className="text-5xl sm:text-6xl font-semibold text-ink tracking-tight leading-[1.05]">
-            The tutor that knows
-            <br />
-            your syllabus by heart.
+            <span className="block overflow-hidden pb-1">
+              <span className="line-rise block">The tutor that knows</span>
+            </span>
+            <span className="block overflow-hidden pb-2">
+              <span className="line-rise block [animation-delay:0.14s]">your syllabus by heart.</span>
+            </span>
           </h1>
           <p className="mx-auto max-w-xl text-lg sm:text-xl text-ink-2 mt-6 leading-relaxed">
             Atlas marks your answers against the G3 mark scheme, remembers
@@ -106,7 +111,7 @@ export default async function Landing() {
         <div className="mx-auto max-w-4xl px-5 sm:px-8 pb-20">
           <div className="rounded-[28px] border border-hairline bg-surface shadow-lg p-3">
             <div className="rounded-[18px] bg-canvas p-6 sm:p-10">
-              <div className="grid sm:grid-cols-3 gap-4">
+              <div className="stagger grid sm:grid-cols-3 gap-4">
                 <MockStat big value="92%" label="Mastery" />
                 <MockStat value="A1" label="Predicted grade" accent />
                 <MockStat value="🔥 7" label="Day streak" />
@@ -115,6 +120,7 @@ export default async function Landing() {
                 <p className="text-xs font-semibold uppercase tracking-wide text-flame mb-2">
                   Fix this first
                 </p>
+                <div className="stagger">
                 {["Osmosis — 32%", "Enzyme graphs — 41%", "Salt prep — 47%"].map(
                   (t) => (
                     <div
@@ -126,10 +132,19 @@ export default async function Landing() {
                     </div>
                   )
                 )}
+                </div>
               </div>
             </div>
           </div>
         </div>
+      </section>
+
+      <section className="reveal mx-auto max-w-3xl px-5 sm:px-8 py-16 text-center">
+        <h2 className="text-4xl font-semibold text-ink">See exactly where the marks go.</h2>
+        <p className="text-lg text-ink-2 mt-4 mb-10">
+          Write in your own words. Atlas checks each marking point and tells you what is missing.
+        </p>
+        <MarkingDemo />
       </section>
 
       {/* Features */}
@@ -149,7 +164,7 @@ export default async function Landing() {
             return (
               <div
                 key={f.title}
-                className="rounded-[22px] border border-hairline bg-surface p-7 shadow-sm"
+                className="lift-card rounded-[22px] border border-hairline bg-surface p-7 shadow-sm"
               >
                 <span className="h-11 w-11 grid place-items-center rounded-[14px] bg-accent-soft mb-5">
                   <Icon size={22} className="text-accent" />
@@ -200,6 +215,10 @@ export default async function Landing() {
             </div>
           ))}
         </div>
+      </section>
+
+      <section className="reveal mx-auto max-w-6xl px-5 sm:px-8 py-20">
+        <TreeShowcase />
       </section>
 
       {/* CTA */}

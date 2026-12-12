@@ -7,13 +7,13 @@
   .sub{font-size:12.5px;font-weight:700;fill:#5e6673;letter-spacing:1px}
  </style>
 </defs>
-<rect width="1000" height="1414" fill="#f7f7fb"/>
+<rect width="1000" height="1414" fill="#f7f9f7"/>
 
 <text x="40" y="52" font-size="20" font-weight="800" fill="#1d2430">The Particulate Nature of Matter</text>
 <text x="960" y="52" text-anchor="end" font-size="15" font-weight="600" fill="#5e6673">G3 Chemistry · summary · 2 of 2</text>
 
-<rect x="40" y="70" width="920" height="420" rx="20" class="card"/><rect x="40" y="70" width="6" height="420" rx="3" fill="#5b5bd6"/><text x="70" y="110" class="sect">Inside the atom</text><text x="70" y="132" class="sub">NUCLEUS + SHELLS</text>
-<circle cx="220" cy="270" r="78" fill="none" stroke="#5e6673" stroke-width="1.6"/><circle cx="220" cy="270" r="128" fill="none" stroke="#5e6673" stroke-width="1.6"/><circle cx="220" cy="192" r="8" fill="#ffffff" stroke="#5b5bd6" stroke-width="3"/><circle cx="220" cy="348" r="8" fill="#ffffff" stroke="#5b5bd6" stroke-width="3"/><circle cx="331" cy="206" r="8" fill="#ffffff" stroke="#5b5bd6" stroke-width="3"/><circle cx="109" cy="206" r="8" fill="#ffffff" stroke="#5b5bd6" stroke-width="3"/><circle cx="109" cy="334" r="8" fill="#ffffff" stroke="#5b5bd6" stroke-width="3"/><circle cx="331" cy="334" r="8" fill="#ffffff" stroke="#5b5bd6" stroke-width="3"/><circle cx="210" cy="262" r="13" fill="#5b5bd6"/><text x="210" y="267" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">+</text><circle cx="230" cy="262" r="13" fill="#9aa0b4"/><text x="230" y="267" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">0</text><circle cx="210" cy="280" r="13" fill="#9aa0b4"/><text x="210" y="285" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">0</text><circle cx="230" cy="280" r="13" fill="#5b5bd6"/><text x="230" y="285" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">+</text><circle cx="220" cy="271" r="13" fill="#5b5bd6"/><text x="220" y="276" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">+</text>
+<rect x="40" y="70" width="920" height="440" rx="20" class="card"/><rect x="40" y="70" width="6" height="440" rx="3" fill="#2f6249"/><text x="70" y="110" class="sect">Inside the atom</text><text x="70" y="132" class="sub">NUCLEUS + SHELLS</text>
+<g transform="translate(200 256) scale(0.78) translate(-220 -270)"><circle cx="220" cy="270" r="78" fill="none" stroke="#5e6673" stroke-width="1.6"/><circle cx="220" cy="270" r="128" fill="none" stroke="#5e6673" stroke-width="1.6"/><circle cx="220" cy="192" r="8" fill="#ffffff" stroke="#2f6249" stroke-width="3"/><circle cx="220" cy="348" r="8" fill="#ffffff" stroke="#2f6249" stroke-width="3"/><circle cx="331" cy="206" r="8" fill="#ffffff" stroke="#2f6249" stroke-width="3"/><circle cx="109" cy="206" r="8" fill="#ffffff" stroke="#2f6249" stroke-width="3"/><circle cx="109" cy="334" r="8" fill="#ffffff" stroke="#2f6249" stroke-width="3"/><circle cx="331" cy="334" r="8" fill="#ffffff" stroke="#2f6249" stroke-width="3"/><circle cx="198" cy="240" r="11" fill="#2f6249"/><text x="198" y="245" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">+</text><circle cx="220" cy="240" r="11" fill="#9aa0b4"/><text x="220" y="245" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">0</text><circle cx="242" cy="240" r="11" fill="#2f6249"/><text x="242" y="245" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">+</text><circle cx="187" cy="260" r="11" fill="#9aa0b4"/><text x="187" y="265" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">0</text><circle cx="209" cy="260" r="11" fill="#2f6249"/><text x="209" y="265" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">+</text><circle cx="231" cy="260" r="11" fill="#9aa0b4"/><text x="231" y="265" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">0</text><circle cx="253" cy="260" r="11" fill="#2f6249"/><text x="253" y="265" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">+</text><circle cx="198" cy="280" r="11" fill="#9aa0b4"/><text x="198" y="285" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">0</text><circle cx="220" cy="280" r="11" fill="#2f6249"/><text x="220" y="285" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">+</text><circle cx="242" cy="280" r="11" fill="#9aa0b4"/><text x="242" y="285" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">0</text><circle cx="209" cy="300" r="11" fill="#2f6249"/><text x="209" y="305" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">+</text><circle cx="231" cy="300" r="11" fill="#9aa0b4"/><text x="231" y="305" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">0</text></g>
 <text x="420" y="175" font-size="14" font-weight="800" fill="#1d2430">Nucleus</text>
 <text x="420" y="196" font-size="12.5" fill="#5e6673">protons (+) and neutrons (0); almost all the mass</text>
 <text x="420" y="236" font-size="14" font-weight="800" fill="#1d2430">Shells (energy levels)</text>
@@ -26,30 +26,30 @@
 <text x="70" y="458" font-size="13" font-weight="800" fill="#1d2430">Neutron</text><text x="290" y="458" font-size="13" font-weight="800" fill="#1d2430">0</text><text x="510" y="458" font-size="13" font-weight="800" fill="#1d2430">1</text><text x="730" y="458" font-size="13" font-weight="800" fill="#1d2430">nucleus</text>
 <text x="70" y="486" font-size="13" font-weight="800" fill="#1d2430">Electron</text><text x="290" y="486" font-size="13" font-weight="800" fill="#1d2430">-1</text><text x="510" y="486" font-size="13" font-weight="800" fill="#1d2430">1/1840 (~0)</text><text x="730" y="486" font-size="13" font-weight="800" fill="#1d2430">shells</text>
 
-<rect x="40" y="512" width="920" height="250" rx="20" class="card"/><rect x="40" y="512" width="6" height="250" rx="3" fill="#5b5bd6"/><text x="70" y="552" class="sect">Proton and nucleon number</text><text x="70" y="574" class="sub">AND NUCLIDE NOTATION</text>
-<text x="84" y="588" font-size="15" font-weight="800" fill="#1d2430" text-anchor="start">Proton (atomic) number</text>
-<text x="84" y="610" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">number of protons in the nucleus (identifies the element)</text>
-<text x="84" y="650" font-size="15" font-weight="800" fill="#1d2430" text-anchor="start">Nucleon (mass) number</text>
-<text x="84" y="672" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">total number of protons + neutrons</text>
-<text x="720" y="626" font-size="46" font-weight="800" fill="#1d2430">C</text>
-<text x="710" y="601" font-size="22" font-weight="700" fill="#1d2430" text-anchor="end">12</text>
-<text x="710" y="631" font-size="22" font-weight="700" fill="#1d2430" text-anchor="end">6</text>
-<text x="690" y="665" font-size="12" fill="#5e6673">nucleon number (top), proton number (bottom)</text>
-<rect x="70" y="712" width="860" height="34" rx="8" fill="#fff3bf"/><text x="84" y="733.5" font-size="13" font-weight="700" fill="#6b5300">Number of neutrons = nucleon number - proton number.</text>
+<rect x="40" y="526" width="920" height="266" rx="20" class="card"/><rect x="40" y="526" width="6" height="266" rx="3" fill="#2f6249"/><text x="70" y="566" class="sect">Proton and nucleon number</text><text x="70" y="588" class="sub">AND NUCLIDE NOTATION</text>
+<text x="84" y="628" font-size="15" font-weight="800" fill="#1d2430" text-anchor="start">Proton (atomic) number</text>
+<text x="84" y="650" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">number of protons in the nucleus (identifies the element)</text>
+<text x="84" y="688" font-size="15" font-weight="800" fill="#1d2430" text-anchor="start">Nucleon (mass) number</text>
+<text x="84" y="710" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">total number of protons + neutrons</text>
+<text x="760" y="662" font-size="46" font-weight="800" fill="#1d2430">C</text>
+<text x="750" y="637" font-size="22" font-weight="700" fill="#1d2430" text-anchor="end">12</text>
+<text x="750" y="667" font-size="22" font-weight="700" fill="#1d2430" text-anchor="end">6</text>
+<text x="930" y="702" text-anchor="end" font-size="12" fill="#5e6673">nucleon number (top), proton number (bottom)</text>
+<rect x="70" y="738" width="860" height="34" rx="8" fill="#fff3bf"/><text x="84" y="759.5" font-size="13" font-weight="700" fill="#6b5300">Number of neutrons = nucleon number - proton number.</text>
 
-<rect x="40" y="784" width="920" height="180" rx="20" class="card"/><rect x="40" y="784" width="6" height="180" rx="3" fill="#5b5bd6"/><text x="70" y="824" class="sect">Isotopes</text><text x="70" y="846" class="sub">SAME ELEMENT, DIFFERENT NEUTRONS</text>
-<text x="84" y="862" font-size="13.5" font-weight="500" fill="#5e6673" text-anchor="start">Atoms of the same element (same proton number) with different numbers of</text>
-<text x="84" y="882" font-size="13.5" font-weight="500" fill="#5e6673" text-anchor="start">neutrons (different nucleon numbers).</text>
-<rect x="70" y="906" width="860" height="34" rx="8" fill="#eeeefb"/><text x="84" y="927.5" font-size="12.5" font-weight="700" fill="#3b3b86">Same number of electrons = same chemical properties. e.g. chlorine-35 and chlorine-37.</text>
+<rect x="40" y="808" width="920" height="178" rx="20" class="card"/><rect x="40" y="808" width="6" height="178" rx="3" fill="#2f6249"/><text x="70" y="848" class="sect">Isotopes</text><text x="70" y="870" class="sub">SAME ELEMENT, DIFFERENT NEUTRONS</text>
+<text x="84" y="904" font-size="13.5" font-weight="500" fill="#5e6673" text-anchor="start">Atoms of the same element (same proton number) with different numbers of</text>
+<text x="84" y="924" font-size="13.5" font-weight="500" fill="#5e6673" text-anchor="start">neutrons (different nucleon numbers).</text>
+<rect x="70" y="940" width="860" height="34" rx="8" fill="#e8efe9"/><text x="84" y="961.5" font-size="12.5" font-weight="700" fill="#244c39">Same number of electrons = same chemical properties. e.g. chlorine-35 and chlorine-37.</text>
 
-<rect x="40" y="986" width="920" height="384" rx="20" class="card"/><rect x="40" y="986" width="6" height="384" rx="3" fill="#5b5bd6"/><text x="70" y="1026" class="sect">Counting protons, neutrons, electrons</text><text x="70" y="1048" class="sub">FROM PROTON AND NUCLEON NUMBERS</text>
-<text x="84" y="1062" font-size="15" font-weight="800" fill="#1d2430" text-anchor="start">For a neutral atom</text>
-<text x="84" y="1086" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">protons = proton number   ·   electrons = protons   ·   neutrons = nucleon - proton</text>
-<text x="84" y="1136" font-size="15" font-weight="800" fill="#1d2430" text-anchor="start">For an ion (only electrons change)</text>
-<text x="84" y="1160" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">positive ion: electrons = protons - charge (lost electrons)</text>
-<text x="84" y="1180" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">negative ion: electrons = protons + charge (gained electrons)</text>
-<text x="84" y="1200" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">protons and neutrons stay the same as in the atom</text>
-<rect x="70" y="1240" width="860" height="34" rx="8" fill="#eeeefb"/><text x="84" y="1261.5" font-size="12.5" font-weight="700" fill="#3b3b86">Worked example: Mg(2+), nucleon 24, proton 12: 12 protons, 12 neutrons, 10 electrons (12 minus 2).</text>
-<rect x="70" y="1296" width="860" height="40" rx="8" fill="#fff3bf"/><text x="84" y="1320.5" font-size="13" font-weight="700" fill="#6b5300">Exam catch: for an ion, change only the electrons by the charge - never the protons or neutrons.</text>
+<rect x="40" y="1002" width="920" height="396" rx="20" class="card"/><rect x="40" y="1002" width="6" height="396" rx="3" fill="#2f6249"/><text x="70" y="1042" class="sect">Counting protons, neutrons, electrons</text><text x="70" y="1064" class="sub">FROM PROTON AND NUCLEON NUMBERS</text>
+<text x="84" y="1106" font-size="15" font-weight="800" fill="#1d2430" text-anchor="start">For a neutral atom</text>
+<text x="84" y="1130" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">protons = proton number   ·   electrons = protons   ·   neutrons = nucleon - proton</text>
+<text x="84" y="1176" font-size="15" font-weight="800" fill="#1d2430" text-anchor="start">For an ion (only electrons change)</text>
+<text x="84" y="1200" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">positive ion: electrons = protons - charge (lost electrons)</text>
+<text x="84" y="1220" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">negative ion: electrons = protons + charge (gained electrons)</text>
+<text x="84" y="1240" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">protons and neutrons stay the same as in the atom</text>
+<rect x="70" y="1274" width="860" height="34" rx="8" fill="#e8efe9"/><text x="84" y="1295.5" font-size="12.5" font-weight="700" fill="#244c39">Worked example: Mg(2+), nucleon 24, proton 12: 12 protons, 12 neutrons, 10 electrons (12 minus 2).</text>
+<rect x="70" y="1326" width="860" height="40" rx="8" fill="#fff3bf"/><text x="84" y="1350.5" font-size="13" font-weight="700" fill="#6b5300">Exam catch: for an ion, change only the electrons by the charge - never the protons or neutrons.</text>
 
 </svg>
