@@ -313,6 +313,7 @@ export async function getGamification(): Promise<GamiStats> {
     maxMastery: 0,
     submissions: 0,
     cardReviews: 0,
+    seed: "atlas",
   };
   if (!isSupabaseConfigured) return empty;
   const supabase = await createClient();
@@ -321,15 +322,20 @@ export async function getGamification(): Promise<GamiStats> {
   } = await supabase.auth.getUser();
   if (!user) return empty;
 
-  const [profile, attemptRows, mastery, subs, reviews] = await Promise.all([
+  const [profile, attemptRows, mastery, subs, reviews, practice] = await Promise.all([
     supabase.from("profiles").select("xp, current_streak, longest_streak").eq("id", user.id).single(),
     supabase.from("attempts").select("awarded_marks, max_marks").eq("student_id", user.id).limit(2000),
     supabase.from("mastery").select("mastery_score").eq("student_id", user.id).order("mastery_score", { ascending: false }).limit(1),
     supabase.from("assignment_submissions").select("assignment_id", { count: "exact", head: true }).eq("student_id", user.id).eq("status", "submitted"),
     supabase.from("flashcard_reviews").select("flashcard_id", { count: "exact", head: true }).eq("student_id", user.id),
+    // Question-bank practice is logged here, not in `attempts`.
+    supabase.from("practice_log").select("awarded, marks").eq("student_id", user.id).limit(2000),
   ]);
 
-  const attempts = attemptRows.data ?? [];
+  const attempts = [
+    ...(attemptRows.data ?? []),
+    ...(practice.data ?? []).map((p) => ({ awarded_marks: p.awarded, max_marks: p.marks })),
+  ];
   const fullMarks = attempts.filter(
     (a) => a.max_marks != null && Number(a.awarded_marks) >= Number(a.max_marks)
   ).length;
@@ -343,6 +349,7 @@ export async function getGamification(): Promise<GamiStats> {
     maxMastery: Math.round(Number(mastery.data?.[0]?.mastery_score ?? 0)),
     submissions: subs.count ?? 0,
     cardReviews: reviews.count ?? 0,
+    seed: user.id,
   };
 }
 

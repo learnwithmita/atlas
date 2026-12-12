@@ -2,11 +2,13 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { Check, Layers, RotateCw, Zap } from "lucide-react";
+import { Check, Layers, RotateCw } from "lucide-react";
 import type { StudyCard } from "@/lib/data";
 import { Button } from "@/components/ui/Button";
 import { MathText } from "@/components/ui/MathText";
 import { recordActivity, reviewFlashcard } from "@/app/(app)/actions";
+import { SessionReward } from "@/components/rewards/SessionReward";
+import type { Reward } from "@/lib/gamification";
 import { cn } from "@/lib/utils";
 
 const GRADES = [
@@ -27,7 +29,7 @@ export function FlashcardStudy({
   const [flipped, setFlipped] = useState(false);
   const [busy, setBusy] = useState(false);
   const [xp, setXp] = useState(0); // running XP earned this session
-  const [earnedXp, setEarnedXp] = useState<number | null>(null);
+  const [reward, setReward] = useState<Reward | null>(null);
   const card = cards[idx];
 
   async function grade(g: "again" | "hard" | "good" | "easy") {
@@ -41,7 +43,7 @@ export function FlashcardStudy({
     const last = idx + 1 >= cards.length;
     if (last) {
       const r = await recordActivity(total, 3);
-      if (!r?.skipped) setEarnedXp(total);
+      setReward(r?.reward ?? null);
     }
     setBusy(false);
     setFlipped(false);
@@ -79,11 +81,7 @@ export function FlashcardStudy({
           <Check className="text-mint" size={26} />
         </div>
         <h2 className="text-2xl font-semibold text-ink mb-1">Deck complete</h2>
-        {earnedXp != null && earnedXp > 0 && (
-          <p className="inline-flex items-center gap-1.5 text-flame font-semibold mb-2">
-            <Zap size={16} className="fill-flame" /> +{earnedXp} XP
-          </p>
-        )}
+        {reward && <SessionReward reward={reward} />}
         <p className="text-ink-2 mb-6">
           Nicely done. Cards will resurface just before you&apos;d forget them.
         </p>

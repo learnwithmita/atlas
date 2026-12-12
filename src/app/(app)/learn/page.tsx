@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, ClipboardList, Target } from "lucide-react";
 import {
+  getGamification,
   getStudentAssignments,
   getStudentDashboard,
   getStudentSubjectScope,
@@ -15,16 +16,18 @@ import { StudyPlan } from "@/components/dashboard/StudyPlan";
 import { ActivityStrip } from "@/components/dashboard/ActivityStrip";
 import { EmptyState } from "@/components/dashboard/EmptyState";
 import { JoinClass } from "@/components/dashboard/JoinClass";
-import { levelFromXp, rankName } from "@/lib/gamification";
+import { earnedBadges, levelFromXp, rankName } from "@/lib/gamification";
+import { TreeCard } from "@/components/rewards/TreeCard";
 
 export const metadata = { title: "Home · Atlas" };
 export const dynamic = "force-dynamic";
 
 export default async function LearnHome() {
-  const [d, assignments, scope] = await Promise.all([
+  const [d, assignments, scope, game] = await Promise.all([
     getStudentDashboard(),
     getStudentAssignments(),
     getStudentSubjectScope(),
+    getGamification(),
   ]);
 
   // First thing a new student sees: pick your subjects, so the rest of the app
@@ -123,6 +126,8 @@ export default async function LearnHome() {
           </ul>
         </Card>
       )}
+
+      <TreeCard xp={game.xp} seed={game.seed} blossoms={earnedBadges(game)} />
 
       {!d.hasData ? (
         <EmptyState />

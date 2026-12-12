@@ -169,6 +169,65 @@ h3 {
 }
 
 /* ============================================================
+   Growth tree — one orchestrated moment: branches draw, leaves
+   unfurl, blossoms open, then a very slow breeze.
+   ============================================================ */
+:root {
+  --bark: #6f5a48;
+  --soil: #e9e4d8;
+  --leaf-1: #6f8f5e;
+  --leaf-2: #8faa74;
+  --leaf-3: #55754c;
+  --petal-1: #eea45b;
+  --petal-2: #e07a6b;
+  --petal-3: #f0c56a;
+  --petal-heart: #7a4a22;
+}
+.dark {
+  --bark: #a08a75;
+  --soil: #262520;
+}
+.tree-branch {
+  stroke-dasharray: 1;
+  animation: tree-draw 0.55s ease-out both;
+}
+.tree-leaf {
+  animation: tree-unfurl 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.tree-blossom {
+  animation: tree-unfurl 0.6s cubic-bezier(0.34, 1.7, 0.64, 1) both;
+}
+.tree-pop {
+  animation: fade-up 0.6s ease-out both;
+}
+.tree-picked {
+  transform: scale(1.45);
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.tree-sway {
+  transform-origin: 200px 318px;
+  animation: tree-sway 9s ease-in-out 2.4s infinite;
+}
+@keyframes tree-draw {
+  from { stroke-dashoffset: 1; opacity: 0; }
+  1% { opacity: 1; }
+  to { stroke-dashoffset: 0; }
+}
+@keyframes tree-unfurl {
+  from { opacity: 0; transform: scale(0); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes tree-sway {
+  0%, 100% { transform: rotate(0deg); }
+  30% { transform: rotate(0.7deg); }
+  70% { transform: rotate(-0.6deg); }
+}
+/* Drawn fully and held still for anyone who prefers less motion. */
+@media (prefers-reduced-motion: reduce) {
+  .tree * { animation: none !important; }
+}
+
+/* ============================================================
    Markdown notes — rendered from the curated note body.
    ============================================================ */
 .notes-prose {

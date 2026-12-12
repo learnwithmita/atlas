@@ -1,12 +1,14 @@
 import { getGamification } from "@/lib/data";
 import {
   ACHIEVEMENTS,
+  earnedBadges,
   earnedCount,
   levelFromXp,
   rankName,
 } from "@/lib/gamification";
 import { Card } from "@/components/ui/Card";
-import { ProgressRing } from "@/components/ui/ProgressRing";
+import { GrowthTree } from "@/components/rewards/GrowthTree";
+import { treeStage } from "@/lib/tree";
 import { MasteryBar } from "@/components/ui/MasteryBar";
 import { clamp, cn } from "@/lib/utils";
 
@@ -17,6 +19,7 @@ export default async function RewardsPage() {
   const stats = await getGamification();
   const lvl = levelFromXp(stats.xp);
   const earned = earnedCount(stats);
+  const stage = treeStage(stats.xp);
 
   return (
     <div className="mx-auto max-w-4xl px-5 sm:px-8 py-8 pb-24 md:pb-8">
@@ -27,14 +30,20 @@ export default async function RewardsPage() {
         </p>
       </header>
 
-      {/* Level card */}
-      <Card className="p-6 mb-6 flex flex-col sm:flex-row items-center gap-6">
-        <ProgressRing
-          value={lvl.pct}
-          label={`Lv ${lvl.level}`}
-          sublabel={rankName(lvl.level)}
-        />
-        <div className="flex-1 w-full">
+      {/* The tree */}
+      <Card className="p-6 mb-6 grid sm:grid-cols-[1.2fr_1fr] items-center gap-6">
+        <GrowthTree xp={stats.xp} seed={stats.seed} blossoms={earnedBadges(stats)} interactive />
+        <div className="w-full">
+          <h2 className="text-2xl font-semibold text-ink">{stage.name}</h2>
+          <p className="text-sm text-ink-2 mt-1 mb-3">
+            {stage.next
+              ? `${stage.toNext} XP until it becomes a ${stage.next.name.toLowerCase()}.`
+              : "Fully grown. Keep your streak to tend it."}
+          </p>
+          <MasteryBar value={stage.pct} />
+          <p className="text-sm text-ink-3 mt-5 mb-2">
+            Level {lvl.level}, {rankName(lvl.level)}
+          </p>
           <div className="flex items-center justify-between mb-2">
             <span className="text-sm font-medium text-ink">
               {stats.xp.toLocaleString()} XP

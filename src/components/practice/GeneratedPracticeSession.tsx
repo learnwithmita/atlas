@@ -8,6 +8,8 @@ import { Button } from "@/components/ui/Button";
 import { Badge } from "@/components/ui/Badge";
 import { MathText } from "@/components/ui/MathText";
 import { recordActivity } from "@/app/(app)/actions";
+import { SessionReward } from "@/components/rewards/SessionReward";
+import type { Reward } from "@/lib/gamification";
 import { UpgradeDialog } from "@/components/pricing/UpgradeDialog";
 import { cn } from "@/lib/utils";
 
@@ -61,6 +63,7 @@ export function GeneratedPracticeSession({
   const router = useRouter();
   const [states, setStates] = useState<Record<string, QState>>(() => buildStates(questions));
   const [done, setDone] = useState(false);
+  const [reward, setReward] = useState<Reward | null>(null);
   const [upgrade, setUpgrade] = useState<string | null>(null);
 
   // Reset when a new set of questions arrives (render-phase reset pattern) so
@@ -71,6 +74,7 @@ export function GeneratedPracticeSession({
     setPrevSig(sig);
     setStates(buildStates(questions));
     setDone(false);
+    setReward(null);
   }
 
   const totals = useMemo(() => {
@@ -155,7 +159,8 @@ export function GeneratedPracticeSession({
   }
 
   async function finish() {
-    await recordActivity(10 + totals.awarded, 5);
+    const r = await recordActivity(10 + totals.awarded, 5);
+    setReward(r.reward ?? null);
     setDone(true);
   }
 
@@ -169,6 +174,7 @@ export function GeneratedPracticeSession({
         <p className="text-ink-2 mb-6">
           You scored {totals.awarded}/{totals.max}. Generate another for a fresh set.
         </p>
+        {reward && <SessionReward reward={reward} />}
         <div className="flex gap-2 justify-center">
           <Button onClick={onRegenerate}>
             <RefreshCw size={16} /> New paper

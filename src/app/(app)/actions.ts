@@ -3,6 +3,8 @@
 import { createClient } from "@/lib/supabase/server";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { revalidatePath } from "next/cache";
+import { getGamification } from "@/lib/data";
+import { earnedBadges, type Reward } from "@/lib/gamification";
 
 /** Fills the current user's dashboard with realistic sample progress. */
 export async function seedDemoProgress() {
@@ -146,16 +148,26 @@ export async function recordActivity(xp = 10, minutes = 1) {
     data: { user },
   } = await supabase.auth.getUser();
   if (!user) return { skipped: true };
-  const { data: profile } = await supabase.from("profiles").select("role").eq("id", user.id).single();
+  const { data: profile } = await supabase.from("profiles").select("role, xp").eq("id", user.id).single();
   if (profile?.role !== "student") return { skipped: true };
 
+  // Arguments come from the browser, so keep them within a believable range.
   const { error } = await supabase.rpc("touch_streak", {
-    p_xp: xp,
-    p_minutes: minutes,
+    p_xp: Math.min(100, Math.max(0, Math.round(xp) || 0)),
+    p_minutes: Math.min(30, Math.max(0, Math.round(minutes) || 0)),
   });
   if (error) return { error: error.message };
   revalidatePath("/learn");
-  return { ok: true };
+
+  const stats = await getGamification();
+  const reward: Reward = {
+    xpGained: Math.max(0, stats.xp - (profile.xp ?? 0)),
+    xp: stats.xp,
+    seed: stats.seed,
+    streak: stats.currentStreak,
+    badges: earnedBadges(stats),
+  };
+  return { ok: true, reward };
 }
 
 // ── Curriculum editing (admin) ───────────────────────────────────────────────

@@ -25,6 +25,8 @@ export type GamiStats = {
   maxMastery: number;
   submissions: number;
   cardReviews: number;
+  /** Stable per-student value that shapes their tree. */
+  seed: string;
 };
 
 export type Achievement = {
@@ -51,6 +53,22 @@ export const ACHIEVEMENTS: Achievement[] = [
   { id: "card_shark", name: "Card Shark", desc: "Review 50 flashcards", emoji: "🃏", target: 50, value: (s) => s.cardReviews },
 ];
 
-export function earnedCount(s: GamiStats): number {
-  return ACHIEVEMENTS.filter((a) => a.value(s) >= a.target).length;
+/** Earned badges as plain data (safe to hand to client components). */
+export function earnedBadges(s: GamiStats) {
+  return ACHIEVEMENTS.filter((a) => a.value(s) >= a.target).map(
+    ({ id, name, desc }) => ({ id, name, desc })
+  );
 }
+
+export function earnedCount(s: GamiStats): number {
+  return earnedBadges(s).length;
+}
+
+/** What a finished study session hands back to the celebration screen. */
+export type Reward = {
+  xpGained: number;
+  xp: number;
+  seed: string;
+  streak: number;
+  badges: ReturnType<typeof earnedBadges>;
+};
