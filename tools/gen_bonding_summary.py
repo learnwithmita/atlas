@@ -2,7 +2,7 @@
 """Topic 3 - Chemical Bonding and Structure summary sheet, A4-print-safe.
 
 Two A4 pages (1000 x 1414). All diagrams drawn as clean vector, styled to match
-the other summary sheets: white cards on #f7f7fb, single indigo accent (#5b5bd6),
+the other summary sheets: white cards on #f7f9f7, single indigo accent (#2f6249),
 indigo-tint info boxes, yellow only for an exam-catch.
 
 Page 1: the three types of bonding - ionic (dot-and-cross for NaCl, MgCl2),
@@ -15,13 +15,13 @@ import math
 import os
 
 ROOT = "/Users/ramita/Desktop/atlas"
-IND = "#5b5bd6"
+IND = "#2f6249"
 INK = "#1d2430"
 GREY = "#5e6673"
-TINT = "#eeeefb"
+TINT = "#e8efe9"
 YEL = "#fff3bf"
 YINK = "#6b5300"
-DOTC = "#3f3fae"     # dot colour (one atom)
+DOTC = "#1f4d37"     # dot colour (one atom)
 CRSC = "#c0453f"     # cross colour (other atom)
 PAGE_W, PAGE_H = 1000, 1414
 
@@ -41,7 +41,7 @@ def card(x, y, w, h, title, sub=""):
     return s
 
 
-def infobox(x, y, w, s, h=28, bg=TINT, fill="#3b3b86", size=13):
+def infobox(x, y, w, s, h=28, bg=TINT, fill="#244c39", size=13):
     out = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="8" fill="{bg}"/>'
     out += f'<text x="{x+14}" y="{y+h/2+4.5}" font-size="{size}" font-weight="700" fill="{fill}">{s}</text>'
     return out
@@ -150,7 +150,7 @@ def page_frame(body):
   .sub{{font-size:12.5px;font-weight:700;fill:#5e6673;letter-spacing:1px}}
  </style>
 </defs>
-<rect width="{PAGE_W}" height="{PAGE_H}" fill="#f7f7fb"/>
+<rect width="{PAGE_W}" height="{PAGE_H}" fill="#f7f9f7"/>
 {body}
 </svg>'''
 
@@ -289,7 +289,7 @@ p1 = f'''
 <g transform="translate(560,186) scale(0.84)">{mgcl2()}</g>
 {txt(84,410,"Ionic bond = strong electrostatic attraction between oppositely charged ions.",13.5,"700",INK)}
 {txt(84,432,"Giant ionic lattice: regular, alternating + and - ions held in all directions.",13,"500",GREY)}
-{infobox(70,454,860,"Properties: high melting point; conducts only when molten or dissolved (ions free to move); hard but brittle.",32,TINT,"#3b3b86",12.5)}
+{infobox(70,454,860,"Properties: high melting point; conducts only when molten or dissolved (ions free to move); hard but brittle.",32,TINT,"#244c39",12.5)}
 
 {card(40,500,920,470,"Covalent bonding","NON-METALS · SHARED PAIRS OF ELECTRONS")}
 <g transform="translate(120,622)">{h2(0,0)}</g>
@@ -301,8 +301,8 @@ p1 = f'''
  <circle cx="10" cy="-4" r="3.4" fill="{DOTC}"/>{txt(24,0,"one atom's electrons",12,"500",GREY)}
  <g transform="translate(220,0)">{cross(10,-4)}{txt(24,0,"other atom's electrons",12,"500",GREY)}</g>
 </g>
-{infobox(70,784,860,"Simple molecular: strong bonds inside molecules, weak forces between them.",30,TINT,"#3b3b86",12.5)}
-{infobox(70,822,860,"Properties: low melting point (weak forces between molecules); do not conduct (no free electrons or ions).",32,TINT,"#3b3b86",12.5)}
+{infobox(70,784,860,"Simple molecular: strong bonds inside molecules, weak forces between them.",30,TINT,"#244c39",12.5)}
+{infobox(70,822,860,"Properties: low melting point (weak forces between molecules); do not conduct (no free electrons or ions).",32,TINT,"#244c39",12.5)}
 {infobox(70,864,860,"Exam catch: melting a molecular solid breaks the WEAK forces between molecules, not the covalent bonds.",34,YEL,YINK,12.5)}
 {txt(84,932,"Deduce other molecules: bonds = electrons needed for a full shell (H 1, O 2, N 3, C 4, Cl 1).",13,"500",GREY)}
 
@@ -386,7 +386,7 @@ p2 = f'''
 {txt(84,138,"Element",14,"800",INK)}{txt(84,160,"one type of atom only",12.5,"500",GREY)}
 {txt(370,138,"Compound",14,"800",INK)}{txt(370,160,"different elements chemically",12.5,"500",GREY)}{txt(370,178,"combined, fixed ratio; new properties",12.5,"500",GREY)}
 {txt(690,138,"Mixture",14,"800",INK)}{txt(690,160,"not combined, any ratio;",12.5,"500",GREY)}{txt(690,178,"keeps components' properties",12.5,"500",GREY)}
-{infobox(70,206,860,"A compound forms in a chemical reaction and has different properties from its elements; a mixture separates by physical methods.",34,TINT,"#3b3b86",12)}
+{infobox(70,206,860,"A compound forms in a chemical reaction and has different properties from its elements; a mixture separates by physical methods.",34,TINT,"#244c39",12)}
 
 {card(40,280,920,260,"Alloys","MIXTURE OF A METAL WITH OTHER ELEMENTS")}
 <g transform="translate(70,362)">{alloy_diagram(0,0)}</g>
@@ -405,7 +405,7 @@ p2 = f'''
 {trow(70,736,["Macromolecule","moderate","no","poly(ethene)"],[250,170,230,200],bold=True)}
 {trow(70,770,["Giant covalent","very high","no (graphite: yes)","diamond, SiO2"],[250,170,230,200],bold=True)}
 {trow(70,804,["Metallic","high","yes (solid too)","copper, iron"],[250,170,230,200],bold=True)}
-{infobox(70,828,860,"Macromolecule = a very large molecule of many repeating units joined by covalent bonds (long chains).",34,TINT,"#3b3b86",12)}
+{infobox(70,828,860,"Macromolecule = a very large molecule of many repeating units joined by covalent bonds (long chains).",34,TINT,"#244c39",12)}
 
 {card(40,900,920,290,"Diamond and graphite","BOTH GIANT COVALENT CARBON")}
 <g transform="translate(90,958)">{diamond_graphite(0,0)}</g>

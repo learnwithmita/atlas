@@ -4,8 +4,8 @@
 
 /* ============================================================
    Atlas — Apple-minimalist / premium design tokens
-   No green. Ink + a single refined indigo accent + warm amber
-   reserved for streaks. Generous whitespace, soft depth.
+   Ink on warm paper, one deep forest-green accent, warm amber
+   reserved for streaks. No blue, indigo or purple (reads AI-made). Generous whitespace, soft depth.
    ============================================================ */
 
 @theme {
@@ -24,10 +24,10 @@
      dark with white text in both themes, e.g. the marketing CTA. */
   --color-ink-static: #1d1d1f;
 
-  /* Brand accent — refined indigo */
-  --color-accent: #5b5bd6;
-  --color-accent-strong: #4b4bc4;
-  --color-accent-soft: #eeeefb;
+  /* Brand accent: deep forest green */
+  --color-accent: #2f6249;
+  --color-accent-strong: #244c39;
+  --color-accent-soft: #e8efe9;
 
   /* Semantic (used sparingly) */
   --color-flame: #ff9f0a; /* streaks */
@@ -68,9 +68,9 @@
   --color-ink: #eeede8;
   --color-ink-2: #b4b3ac;
   --color-ink-3: #8f8e87;
-  --color-accent: #7c7cf0;
-  --color-accent-strong: #9a9af5;
-  --color-accent-soft: #1e1e3a;
+  --color-accent: #579573;
+  --color-accent-strong: #74b190;
+  --color-accent-soft: #1d2a23;
   --color-flame-soft: #2a2213;
 }
 

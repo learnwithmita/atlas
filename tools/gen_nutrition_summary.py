@@ -13,7 +13,7 @@ import base64, os
 ROOT = "/Users/ramita/Desktop/atlas"
 GUT = os.path.join(ROOT, "assets/diagrams/gut-anatomy-raw.jpg")
 VIL = os.path.join(ROOT, "assets/diagrams/villus-raw.jpg")
-IND = "#5b5bd6"
+IND = "#2f6249"
 INK = "#1d2430"
 GREY = "#5e6673"
 PAGE_W, PAGE_H = 1000, 1414          # A4 ratio
@@ -58,7 +58,7 @@ def imglabel(side, tx, ty, ax, ay, title, sub=""):
 
 def card(x, y, w, h, title, sub):
     s = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="20" class="card"/>'
-    s += f'<rect x="{x}" y="{y}" width="6" height="{h}" rx="3" fill="#5b5bd6"/>'
+    s += f'<rect x="{x}" y="{y}" width="6" height="{h}" rx="3" fill="#2f6249"/>'
     s += f'<text x="{x + 30}" y="{y + 40}" class="sect">{title}</text>'
     if sub:
         s += f'<text x="{x + 30}" y="{y + 64}" class="sub">{sub}</text>'
@@ -75,7 +75,7 @@ def svg_page(body):
   .sub{{font-size:13.5px;font-weight:700;fill:#5e6673;letter-spacing:1.0px}}
  </style>
 </defs>
-<rect width="{PAGE_W}" height="{PAGE_H}" fill="#f7f7fb"/>
+<rect width="{PAGE_W}" height="{PAGE_H}" fill="#f7f9f7"/>
 {body}
 </svg>'''
 
@@ -104,15 +104,15 @@ gut_parts = "".join(imglabel(*l) for l in gut_labels)
 
 page1 = f'''
 <text x="40" y="66" font-size="40" font-weight="800" fill="#1d2430">Nutrition in Humans</text>
-<rect x="40" y="84" width="228" height="30" rx="15" fill="#eeeefb"/>
-<text x="56" y="105" font-size="14" font-weight="700" fill="#5b5bd6" letter-spacing="1.4">BIOLOGY · AT A GLANCE</text>
+<rect x="40" y="84" width="228" height="30" rx="15" fill="#e8efe9"/>
+<text x="56" y="105" font-size="14" font-weight="700" fill="#2f6249" letter-spacing="1.4">BIOLOGY · AT A GLANCE</text>
 <text x="960" y="70" text-anchor="end" font-size="15" font-weight="600" fill="#5e6673">G3 Biology · summary · 1 of 2</text>
 
 {card(40,140,920,700,"The digestive system","WHERE EACH ORGAN IS")}
 <image x="284" y="220" width="433" height="580" xlink:href="data:image/jpeg;base64,{gut_b64}"/>
 {gut_parts}
-<rect x="70" y="810" width="880" height="24" rx="8" fill="#eeeefb"/>
-<text x="84" y="827" font-size="13" font-weight="700" fill="#3b3b86">Peristalsis: rhythmic wave-like muscle contractions that mix and push food along the gut.</text>
+<rect x="70" y="810" width="880" height="24" rx="8" fill="#e8efe9"/>
+<text x="84" y="827" font-size="13" font-weight="700" fill="#244c39">Peristalsis: rhythmic wave-like muscle contractions that mix and push food along the gut.</text>
 
 {card(40,860,920,320,"What each part does","THE PATH OF FOOD")}
 {organ(70,956,"Mouth",["The teeth chew the food into small pieces,","and salivary amylase begins to digest starch."])}
@@ -153,12 +153,12 @@ page2 = f'''
 {card(40,330,920,540,"The villus","ADAPTED FOR ABSORPTION (IN THE ILEUM)")}
 <image x="290" y="396" width="420" height="420" xlink:href="data:image/jpeg;base64,{vil_b64}"/>
 {vil_parts}
-<rect x="70" y="834" width="880" height="26" rx="8" fill="#eeeefb"/>
-<text x="84" y="852" font-size="12.5" font-weight="700" fill="#3b3b86">Huge surface area (villi and microvilli) · wall one cell thick (short diffusion distance) · dense capillaries · a lacteal for fats.</text>
+<rect x="70" y="834" width="880" height="26" rx="8" fill="#e8efe9"/>
+<text x="84" y="852" font-size="12.5" font-weight="700" fill="#244c39">Huge surface area (villi and microvilli) · wall one cell thick (short diffusion distance) · dense capillaries · a lacteal for fats.</text>
 
 {card(40,890,920,268,"The liver","AND THE HEPATIC PORTAL VEIN")}
-<rect x="70" y="974" width="880" height="30" rx="8" fill="#eeeefb"/>
-<text x="84" y="994" font-size="13" font-weight="700" fill="#3b3b86">Hepatic portal vein: carries blood rich in absorbed nutrients from the small intestine to the liver.</text>
+<rect x="70" y="974" width="880" height="30" rx="8" fill="#e8efe9"/>
+<text x="84" y="994" font-size="13" font-weight="700" fill="#244c39">Hepatic portal vein: carries blood rich in absorbed nutrients from the small intestine to the liver.</text>
 {organ(70,1038,"Stores sugar",["It converts excess glucose into glycogen,","and back to glucose when needed."])}
 {organ(360,1038,"Makes urea",["It breaks down excess amino acids","(deamination) to form urea."])}
 {organ(650,1038,"Makes bile",["It makes bile to emulsify fats","(stored in the gall bladder)."])}

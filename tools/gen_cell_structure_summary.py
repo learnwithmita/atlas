@@ -71,16 +71,16 @@ svg=f'''<svg viewBox="0 0 1000 1480" xmlns="http://www.w3.org/2000/svg" font-fam
   .lab{{font-size:13.5px;font-weight:600;fill:#5e6673}}
  </style>
 </defs>
-<rect width="1000" height="1480" fill="#f7f7fb"/>
+<rect width="1000" height="1480" fill="#f7f9f7"/>
 
 <text x="40" y="66" font-size="40" font-weight="800" fill="#1d2430">Cell Structure and Organisation</text>
-<rect x="40" y="84" width="228" height="30" rx="15" fill="#eeeefb"/>
-<text x="56" y="105" font-size="14" font-weight="700" fill="#5b5bd6" letter-spacing="1.4">BIOLOGY · AT A GLANCE</text>
+<rect x="40" y="84" width="228" height="30" rx="15" fill="#e8efe9"/>
+<text x="56" y="105" font-size="14" font-weight="700" fill="#2f6249" letter-spacing="1.4">BIOLOGY · AT A GLANCE</text>
 <text x="960" y="70" text-anchor="end" font-size="15" font-weight="600" fill="#5e6673">G3 Biology · summary</text>
 
 <!-- Card A: the two cells -->
 <rect x="40" y="140" width="920" height="470" rx="20" class="card"/>
-<rect x="40" y="140" width="6" height="470" rx="3" fill="#5b5bd6"/>
+<rect x="40" y="140" width="6" height="470" rx="3" fill="#2f6249"/>
 <text x="70" y="180" class="sect">Animal cell and plant cell</text>
 <text x="70" y="204" class="sub">ANIMAL-ONLY (LEFT) · SHARED (CENTRE, POINTS TO BOTH) · PLANT-ONLY (RIGHT)</text>
 <g clip-path="url(#cA)">
@@ -90,7 +90,7 @@ svg=f'''<svg viewBox="0 0 1000 1480" xmlns="http://www.w3.org/2000/svg" font-fam
 </g>
 
 <!-- Card B: what each part does (1a + 1b) -->
-<rect x="40" y="630" width="920" height="372" rx="20" class="card"/><rect x="40" y="630" width="6" height="372" rx="3" fill="#5b5bd6"/>
+<rect x="40" y="630" width="920" height="372" rx="20" class="card"/><rect x="40" y="630" width="6" height="372" rx="3" fill="#2f6249"/>
 <text x="70" y="670" class="sect">What each part does</text>
 <g>
  {fn("Cell membrane","Partially permeable; controls what enters and leaves",70,710)}
@@ -106,7 +106,7 @@ svg=f'''<svg viewBox="0 0 1000 1480" xmlns="http://www.w3.org/2000/svg" font-fam
 </g>
 
 <!-- Card C: animal vs plant (1c) -->
-<rect x="40" y="1022" width="920" height="214" rx="20" class="card"/><rect x="40" y="1022" width="6" height="214" rx="3" fill="#5b5bd6"/>
+<rect x="40" y="1022" width="920" height="214" rx="20" class="card"/><rect x="40" y="1022" width="6" height="214" rx="3" fill="#2f6249"/>
 <text x="70" y="1062" class="sect">Animal vs plant cells</text>
 <g transform="translate(70,1078)">
  <rect x="0" y="0" width="415" height="134" rx="14" fill="#f3f8f4" stroke="#d6e8dc" stroke-width="1.2"/>
@@ -115,7 +115,7 @@ svg=f'''<svg viewBox="0 0 1000 1480" xmlns="http://www.w3.org/2000/svg" font-fam
  <text x="18" y="78" class="body">mitochondria, ribosomes,</text>
  <text x="18" y="100" class="body">endoplasmic reticulum, Golgi body</text>
  <rect x="435" y="0" width="415" height="134" rx="14" fill="#f1f1fb" stroke="#dcdcf1" stroke-width="1.2"/>
- <text x="453" y="30" font-size="15" font-weight="800" fill="#5b5bd6">Only plant cells have</text>
+ <text x="453" y="30" font-size="15" font-weight="800" fill="#2f6249">Only plant cells have</text>
  <text x="453" y="56" class="body">Cell wall and a regular (fixed) shape</text>
  <text x="453" y="78" class="body">Chloroplasts for photosynthesis</text>
  <text x="453" y="100" class="body">One large, permanent sap vacuole</text>
@@ -123,22 +123,22 @@ svg=f'''<svg viewBox="0 0 1000 1480" xmlns="http://www.w3.org/2000/svg" font-fam
 </g>
 
 <!-- Card D: specialised cells (1d) -->
-<rect x="40" y="1256" width="920" height="200" rx="20" class="card"/><rect x="40" y="1256" width="6" height="200" rx="3" fill="#5b5bd6"/>
+<rect x="40" y="1256" width="920" height="200" rx="20" class="card"/><rect x="40" y="1256" width="6" height="200" rx="3" fill="#2f6249"/>
 <text x="70" y="1296" class="sect">Specialised cells</text>
 <text x="70" y="1320" class="sub">EACH SHAPE IS ADAPTED TO ITS JOB</text>
 <g transform="translate(70,1334)" font-size="14">
  <rect x="0" y="0" width="274" height="104" rx="14" fill="#faf9ff" stroke="#e7e7f3" stroke-width="1.2"/>
- <text x="18" y="30" font-size="15" font-weight="800" fill="#5b5bd6">Red blood cell</text>
+ <text x="18" y="30" font-size="15" font-weight="800" fill="#2f6249">Red blood cell</text>
  <text x="18" y="56" class="ink">No nucleus, so more room for</text>
  <text x="18" y="74" class="ink">haemoglobin to carry oxygen.</text>
  <text x="18" y="96" class="ink">Biconcave: large surface area.</text>
  <rect x="292" y="0" width="274" height="104" rx="14" fill="#faf9ff" stroke="#e7e7f3" stroke-width="1.2"/>
- <text x="310" y="30" font-size="15" font-weight="800" fill="#5b5bd6">Root hair cell</text>
+ <text x="310" y="30" font-size="15" font-weight="800" fill="#2f6249">Root hair cell</text>
  <text x="310" y="56" class="ink">Long, narrow projection gives a</text>
  <text x="310" y="74" class="ink">large surface area to absorb</text>
  <text x="310" y="96" class="ink">water and mineral salts.</text>
  <rect x="584" y="0" width="274" height="104" rx="14" fill="#faf9ff" stroke="#e7e7f3" stroke-width="1.2"/>
- <text x="602" y="30" font-size="15" font-weight="800" fill="#5b5bd6">Muscle cell</text>
+ <text x="602" y="30" font-size="15" font-weight="800" fill="#2f6249">Muscle cell</text>
  <text x="602" y="56" class="ink">Many mitochondria to release</text>
  <text x="602" y="74" class="ink">more energy for contraction.</text>
 </g>

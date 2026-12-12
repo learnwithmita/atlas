@@ -3,7 +3,7 @@
 
 For each raw image: tight-crop to content, embed it in an SVG, and add
 leader-line + white-halo labels and a caption, in the house style
-(indigo #5b5bd6 accent, neutral ink, no em dashes). Emits one SVG per
+(indigo #2f6249 accent, neutral ink, no em dashes). Emits one SVG per
 diagram to docs/guides/ for rendering with qlmanage + sips.
 """
 import base64, io, math, os
@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIAG = os.path.join(ROOT, "assets", "diagrams")
 OUT = os.path.join(ROOT, "docs", "guides")
 
-IND = "#5b5bd6"      # indigo accent
+IND = "#2f6249"      # indigo accent
 INK = "#1d2430"      # near-black text
 GREY = "#5e6673"     # secondary text
 LEAD = "#2b3240"     # dark leader line (over a white casing, as on the apparatus sheets)

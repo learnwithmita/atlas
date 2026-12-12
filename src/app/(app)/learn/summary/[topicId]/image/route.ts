@@ -12,7 +12,7 @@ import { coarseDevice } from "@/lib/request";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-const SHEET_BG = "#f3f4fb"; // matches the summary sheet background
+const SHEET_BG = "#f4f7f4"; // matches the summary sheet background
 // Footer proportions at the sheet's base width of 1000px; scaled up for the 2x
 // masters at render time.
 const BASE_W = 1000;

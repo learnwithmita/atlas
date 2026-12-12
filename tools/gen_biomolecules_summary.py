@@ -2,7 +2,7 @@
 """Topic 3 — Biological Molecules. All diagrams drawn in SVG."""
 import os, math
 ROOT="/Users/ramita/Desktop/atlas"
-IND="#5b5bd6"
+IND="#2f6249"
 def ah(x1,y1,x2,y2,color,size=8.0):
     ang=math.atan2(y2-y1,x2-x1); a1,a2=ang+math.radians(150),ang-math.radians(150)
     p1=(x2+size*math.cos(a1),y2+size*math.sin(a1)); p2=(x2+size*math.cos(a2),y2+size*math.sin(a2))
@@ -68,7 +68,7 @@ def ph_curve(ox,oy,w,h):
     return d,[(opt[0],opt[1],"optimum pH","middle")]
 
 def col3(x,name,elements,role,built):
-    s=f'<text x="{x}" y="0" font-size="17" font-weight="800" fill="#5b5bd6">{name}</text>'
+    s=f'<text x="{x}" y="0" font-size="17" font-weight="800" fill="#2f6249">{name}</text>'
     s+=f'<text x="{x}" y="28" font-size="13.5" font-weight="800" fill="#1d2430">Elements</text><text x="{x}" y="48" font-size="14" fill="#1d2430">{elements}</text>'
     s+=f'<text x="{x}" y="80" font-size="13.5" font-weight="800" fill="#1d2430">Main role</text>'
     yy=100
@@ -82,7 +82,7 @@ def foodtest(x,name,reagent,result,color,note):
     s=f'<g transform="translate({x},0)">'+tube(78,0,color)
     s+=f'<text x="100" y="150" text-anchor="middle" font-size="15" font-weight="800" fill="#1d2430">{name}</text>'
     s+=f'<text x="100" y="174" text-anchor="middle" font-size="13" fill="#1d2430">{reagent}</text>'
-    s+=f'<text x="100" y="198" text-anchor="middle" font-size="13" font-weight="700" fill="#5b5bd6">{result}</text>'
+    s+=f'<text x="100" y="198" text-anchor="middle" font-size="13" font-weight="700" fill="#2f6249">{result}</text>'
     if note: s+=f'<text x="100" y="220" text-anchor="middle" font-size="12" fill="#5e6673">{note}</text>'
     return s+'</g>'
 
@@ -104,14 +104,14 @@ svg=f'''<svg viewBox="0 0 1000 1512" xmlns="http://www.w3.org/2000/svg" font-fam
   .ink{{fill:#1d2430}}.ink2{{fill:#5e6673}}.body{{font-size:15px;font-weight:500;fill:#1d2430}}
  </style>
 </defs>
-<rect width="1000" height="1512" fill="#f7f7fb"/>
+<rect width="1000" height="1512" fill="#f7f9f7"/>
 <text x="40" y="66" font-size="40" font-weight="800" fill="#1d2430">Biological Molecules</text>
-<rect x="40" y="84" width="228" height="30" rx="15" fill="#eeeefb"/>
-<text x="56" y="105" font-size="14" font-weight="700" fill="#5b5bd6" letter-spacing="1.4">BIOLOGY · AT A GLANCE</text>
+<rect x="40" y="84" width="228" height="30" rx="15" fill="#e8efe9"/>
+<text x="56" y="105" font-size="14" font-weight="700" fill="#2f6249" letter-spacing="1.4">BIOLOGY · AT A GLANCE</text>
 <text x="960" y="70" text-anchor="end" font-size="15" font-weight="600" fill="#5e6673">G3 Biology · summary</text>
 
 <!-- Card A: three food groups -->
-<rect x="40" y="140" width="920" height="300" rx="20" class="card"/><rect x="40" y="140" width="6" height="300" rx="3" fill="#5b5bd6"/>
+<rect x="40" y="140" width="920" height="300" rx="20" class="card"/><rect x="40" y="140" width="6" height="300" rx="3" fill="#2f6249"/>
 <text x="70" y="180" class="sect">The three food groups</text>
 <text x="70" y="204" class="sub">ELEMENTS · MAIN ROLE · BUILDING BLOCKS</text>
 <g transform="translate(70,236)">
@@ -121,13 +121,13 @@ svg=f'''<svg viewBox="0 0 1000 1512" xmlns="http://www.w3.org/2000/svg" font-fam
 </g>
 
 <!-- Card B: food tests -->
-<rect x="40" y="460" width="920" height="320" rx="20" class="card"/><rect x="40" y="460" width="6" height="320" rx="3" fill="#5b5bd6"/>
+<rect x="40" y="460" width="920" height="320" rx="20" class="card"/><rect x="40" y="460" width="6" height="320" rx="3" fill="#2f6249"/>
 <text x="70" y="500" class="sect">Food tests</text>
 <text x="70" y="524" class="sub">REAGENT · POSITIVE RESULT</text>
 <g transform="translate(70,548)">{tubes}</g>
 
 <!-- Card C: enzymes lock and key -->
-<rect x="40" y="800" width="920" height="360" rx="20" class="card"/><rect x="40" y="800" width="6" height="360" rx="3" fill="#5b5bd6"/>
+<rect x="40" y="800" width="920" height="360" rx="20" class="card"/><rect x="40" y="800" width="6" height="360" rx="3" fill="#2f6249"/>
 <text x="70" y="840" class="sect">Enzymes: the lock and key model</text>
 <g>
  <text x="170" y="878" text-anchor="middle" font-size="14" font-weight="700" fill="#1d2430">1. Substrate fits the active site</text>
@@ -144,17 +144,17 @@ svg=f'''<svg viewBox="0 0 1000 1512" xmlns="http://www.w3.org/2000/svg" font-fam
 </g>
 <g transform="translate(70,1040)" font-size="14">
  <rect x="0" y="0" width="415" height="96" rx="14" fill="#faf9ff" stroke="#e7e7f3" stroke-width="1.2"/>
- <text x="18" y="28" font-size="14.5" font-weight="800" fill="#5b5bd6">Key idea</text>
+ <text x="18" y="28" font-size="14.5" font-weight="800" fill="#2f6249">Key idea</text>
  <text x="18" y="52" class="ink">Enzymes are biological catalysts: they speed</text>
  <text x="18" y="72" class="ink">up reactions and are not used up.</text>
  <rect x="435" y="0" width="415" height="96" rx="14" fill="#faf9ff" stroke="#e7e7f3" stroke-width="1.2"/>
- <text x="453" y="28" font-size="14.5" font-weight="800" fill="#5b5bd6">Specific</text>
+ <text x="453" y="28" font-size="14.5" font-weight="800" fill="#2f6249">Specific</text>
  <text x="453" y="52" class="ink">Each enzyme's active site fits only one</text>
  <text x="453" y="72" class="ink">substrate (its complementary shape).</text>
 </g>
 
 <!-- Card D: temperature and pH -->
-<rect x="40" y="1180" width="920" height="300" rx="20" class="card"/><rect x="40" y="1180" width="6" height="300" rx="3" fill="#5b5bd6"/>
+<rect x="40" y="1180" width="920" height="300" rx="20" class="card"/><rect x="40" y="1180" width="6" height="300" rx="3" fill="#2f6249"/>
 <text x="70" y="1220" class="sect">Temperature and pH</text>
 <text x="70" y="1244" class="sub">RATE OF ENZYME-CATALYSED REACTIONS</text>
 <text x="217" y="1298" text-anchor="middle" font-size="12.5" fill="#5e6673">rises to an optimum (~37°C), then denatures</text>
@@ -163,7 +163,7 @@ svg=f'''<svg viewBox="0 0 1000 1512" xmlns="http://www.w3.org/2000/svg" font-fam
 {graph(440,1440,135,95,pd,"pH","Rate",pm)}
 <g transform="translate(650,1262)" font-size="14">
  <rect x="0" y="0" width="282" height="200" rx="14" fill="#faf9ff" stroke="#e7e7f3" stroke-width="1.2"/>
- <text x="18" y="28" font-size="14.5" font-weight="800" fill="#5b5bd6">Denatured</text>
+ <text x="18" y="28" font-size="14.5" font-weight="800" fill="#2f6249">Denatured</text>
  <text x="18" y="52" class="ink">High temperature or the wrong pH</text>
  <text x="18" y="72" class="ink">changes the active site's shape, so</text>
  <text x="18" y="92" class="ink">the substrate no longer fits.</text>

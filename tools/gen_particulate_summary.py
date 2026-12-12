@@ -2,7 +2,7 @@
 """Topic 2 - The Particulate Nature of Matter summary sheet, A4-print-safe.
 
 Two A4 pages (1000 x 1414). All diagrams drawn as clean vector, styled to match
-the other summary sheets: white cards on #f7f7fb, single indigo accent (#5b5bd6),
+the other summary sheets: white cards on #f7f9f7, single indigo accent (#2f6249),
 indigo-tint info boxes, yellow only for an exam-catch.
 
 Page 1: kinetic particle theory - the three states (particle diagrams), changing
@@ -13,10 +13,10 @@ import math
 import os
 
 ROOT = "/Users/ramita/Desktop/atlas"
-IND = "#5b5bd6"
+IND = "#2f6249"
 INK = "#1d2430"
 GREY = "#5e6673"
-TINT = "#eeeefb"
+TINT = "#e8efe9"
 YEL = "#fff3bf"
 YINK = "#6b5300"
 PAGE_W, PAGE_H = 1000, 1414
@@ -37,7 +37,7 @@ def card(x, y, w, h, title, sub=""):
     return s
 
 
-def infobox(x, y, w, s, h=28, bg=TINT, fill="#3b3b86", size=13):
+def infobox(x, y, w, s, h=28, bg=TINT, fill="#244c39", size=13):
     out = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="8" fill="{bg}"/>'
     out += f'<text x="{x+14}" y="{y+h/2+4.5}" font-size="{size}" font-weight="700" fill="{fill}">{s}</text>'
     return out
@@ -55,7 +55,7 @@ def trow(x, y, cells, widths, bold=False, head=False):
 
 
 def particle(cx, cy, r=11):
-    return f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{IND}" stroke="#3f3fae" stroke-width="1.2"/>'
+    return f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{IND}" stroke="#1f4d37" stroke-width="1.2"/>'
 
 
 def state_box(ox, oy, w, h, kind, label):
@@ -118,7 +118,7 @@ def page_frame(body):
   .sub{{font-size:12.5px;font-weight:700;fill:#5e6673;letter-spacing:1px}}
  </style>
 </defs>
-<rect width="{PAGE_W}" height="{PAGE_H}" fill="#f7f7fb"/>
+<rect width="{PAGE_W}" height="{PAGE_H}" fill="#f7f9f7"/>
 {body}
 </svg>'''
 
@@ -139,7 +139,7 @@ p1 = f'''
 {trow(70,468,["Solid","closely packed, regular","vibrate in place","fixed / fixed"],[150,250,240,230],bold=True)}
 {trow(70,498,["Liquid","close, irregular","slide past","none / fixed"],[150,250,240,230],bold=True)}
 {trow(70,528,["Gas","far apart, random","fast, all directions","none / none"],[150,250,240,230],bold=True)}
-{infobox(70,556,860,"Heating gives particles kinetic energy to overcome the forces of attraction; during melting/boiling the temperature stays constant.",38,TINT,"#3b3b86",12.5)}
+{infobox(70,556,860,"Heating gives particles kinetic energy to overcome the forces of attraction; during melting/boiling the temperature stays constant.",38,TINT,"#244c39",12.5)}
 
 {card(40,632,920,250,"Changing state","ON HEATING AND COOLING")}
 {txt(84,712,"Melting", 15, "800", INK)}{txt(84,732,"solid to liquid", 12.5, "500", GREY)}
@@ -158,7 +158,7 @@ p1 = f'''
 {txt(84,1174,"Everyday examples", 15, "800", INK)}
 {txt(84,1200,"Smell of perfume / cooking spreading (gas); tea or coffee colour", 13, "500", GREY)}
 {txt(84,1222,"spreading through water (liquid).", 13, "500", GREY)}
-{infobox(70,1268,860,"Ammonia (Mr 17) diffuses faster than HCl (Mr 36.5): the white ring forms nearer the HCl end.",34,TINT,"#3b3b86",12.5)}
+{infobox(70,1268,860,"Ammonia (Mr 17) diffuses faster than HCl (Mr 36.5): the white ring forms nearer the HCl end.",34,TINT,"#244c39",12.5)}
 '''
 
 # ============================ PAGE 2 ============================
@@ -194,7 +194,7 @@ p2 = f'''
 {card(40,784,920,180,"Isotopes","SAME ELEMENT, DIFFERENT NEUTRONS")}
 {txt(84,862,"Atoms of the same element (same proton number) with different numbers of", 13.5, "500", GREY)}
 {txt(84,882,"neutrons (different nucleon numbers).", 13.5, "500", GREY)}
-{infobox(70,906,860,"Same number of electrons = same chemical properties. e.g. chlorine-35 and chlorine-37.",34,TINT,"#3b3b86",12.5)}
+{infobox(70,906,860,"Same number of electrons = same chemical properties. e.g. chlorine-35 and chlorine-37.",34,TINT,"#244c39",12.5)}
 
 {card(40,986,920,384,"Counting protons, neutrons, electrons","FROM PROTON AND NUCLEON NUMBERS")}
 {txt(84,1062,"For a neutral atom", 15, "800", INK)}
@@ -203,7 +203,7 @@ p2 = f'''
 {txt(84,1160,"positive ion: electrons = protons - charge (lost electrons)", 13, "500", GREY)}
 {txt(84,1180,"negative ion: electrons = protons + charge (gained electrons)", 13, "500", GREY)}
 {txt(84,1200,"protons and neutrons stay the same as in the atom", 13, "500", GREY)}
-{infobox(70,1240,860,"Worked example: Mg(2+), nucleon 24, proton 12: 12 protons, 12 neutrons, 10 electrons (12 minus 2).",34,TINT,"#3b3b86",12.5)}
+{infobox(70,1240,860,"Worked example: Mg(2+), nucleon 24, proton 12: 12 protons, 12 neutrons, 10 electrons (12 minus 2).",34,TINT,"#244c39",12.5)}
 {infobox(70,1296,860,"Exam catch: for an ion, change only the electrons by the charge - never the protons or neutrons.",40,YEL,YINK,13)}
 '''
 

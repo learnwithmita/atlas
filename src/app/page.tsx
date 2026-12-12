@@ -209,7 +209,7 @@ export default async function Landing() {
             className="absolute inset-0 opacity-80"
             style={{
               background:
-                "radial-gradient(90% 120% at 20% 0%, #2a2a52 0%, transparent 60%)",
+                "radial-gradient(90% 120% at 20% 0%, #2b4a38 0%, transparent 60%)",
             }}
           />
           <div className="relative z-10">

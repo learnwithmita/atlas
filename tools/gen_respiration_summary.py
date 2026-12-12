@@ -74,16 +74,16 @@ svg=f'''<svg viewBox="0 0 1000 1736" xmlns="http://www.w3.org/2000/svg" font-fam
   .lab{{font-size:13.5px;font-weight:600;fill:#5e6673}}
  </style>
 </defs>
-<rect width="1000" height="1736" fill="#f7f7fb"/>
+<rect width="1000" height="1736" fill="#f7f9f7"/>
 
 <text x="40" y="66" font-size="44" font-weight="800" fill="#1d2430">Respiration in Humans</text>
-<rect x="40" y="84" width="228" height="30" rx="15" fill="#eeeefb"/>
-<text x="56" y="105" font-size="14" font-weight="700" fill="#5b5bd6" letter-spacing="1.4">BIOLOGY · AT A GLANCE</text>
+<rect x="40" y="84" width="228" height="30" rx="15" fill="#e8efe9"/>
+<text x="56" y="105" font-size="14" font-weight="700" fill="#2f6249" letter-spacing="1.4">BIOLOGY · AT A GLANCE</text>
 <text x="960" y="70" text-anchor="end" font-size="15" font-weight="600" fill="#5e6673">G3 Biology · summary</text>
 
 <!-- Card A -->
 <rect x="40" y="140" width="920" height="600" rx="20" class="card"/>
-<rect x="40" y="140" width="6" height="600" rx="3" fill="#5b5bd6"/>
+<rect x="40" y="140" width="6" height="600" rx="3" fill="#2f6249"/>
 <text x="70" y="180" class="sect">Gaseous exchange</text>
 <text x="70" y="204" class="sub">OXYGEN DIFFUSES INTO THE BLOOD, CARBON DIOXIDE DIFFUSES OUT, IN THE ALVEOLI</text>
 <g clip-path="url(#cA)">
@@ -102,7 +102,7 @@ svg=f'''<svg viewBox="0 0 1000 1736" xmlns="http://www.w3.org/2000/svg" font-fam
 </g>
 
 <!-- Card B Breathing -->
-<rect x="40" y="760" width="920" height="236" rx="20" class="card"/><rect x="40" y="760" width="6" height="236" rx="3" fill="#5b5bd6"/>
+<rect x="40" y="760" width="920" height="236" rx="20" class="card"/><rect x="40" y="760" width="6" height="236" rx="3" fill="#2f6249"/>
 <text x="70" y="800" class="sect">Breathing</text>
 <g transform="translate(70,818)"><rect x="0" y="0" width="415" height="158" rx="14" fill="#f3f8f4" stroke="#d6e8dc" stroke-width="1.2"/>
  <text x="18" y="30" font-size="15" font-weight="800" fill="#2e7d5b">Breathing in (Inhalation)</text>
@@ -120,55 +120,55 @@ svg=f'''<svg viewBox="0 0 1000 1736" xmlns="http://www.w3.org/2000/svg" font-fam
  <text x="18" y="152" class="body">so air is pushed out</text></g>
 
 <!-- Card C Respiration -->
-<rect x="40" y="1016" width="448" height="238" rx="20" class="card"/><rect x="40" y="1016" width="6" height="238" rx="3" fill="#5b5bd6"/>
+<rect x="40" y="1016" width="448" height="238" rx="20" class="card"/><rect x="40" y="1016" width="6" height="238" rx="3" fill="#2f6249"/>
 <text x="70" y="1056" class="sect">Respiration</text>
 <text x="70" y="1086" class="sub">AEROBIC · needs oxygen</text>
 <text x="70" y="1112" class="body">Glucose + oxygen → carbon dioxide</text><text x="70" y="1134" class="body">+ water (releases energy)</text>
-<rect x="70" y="1148" width="388" height="30" rx="8" fill="#eeeefb"/><text x="84" y="1169" font-size="15.5" font-weight="700" fill="#3b3b86">C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O</text>
+<rect x="70" y="1148" width="388" height="30" rx="8" fill="#e8efe9"/><text x="84" y="1169" font-size="15.5" font-weight="700" fill="#244c39">C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O</text>
 <text x="70" y="1210" class="sub">ANAEROBIC · no oxygen (in muscle)</text>
 <text x="70" y="1236" class="body">Glucose → lactic acid (releases less energy)</text>
 
 <!-- Card D Oxygen debt -->
-<rect x="512" y="1016" width="448" height="238" rx="20" class="card"/><rect x="512" y="1016" width="6" height="238" rx="3" fill="#5b5bd6"/>
+<rect x="512" y="1016" width="448" height="238" rx="20" class="card"/><rect x="512" y="1016" width="6" height="238" rx="3" fill="#2f6249"/>
 <text x="542" y="1056" class="sect">Oxygen debt (hard exercise)</text>
 <g transform="translate(542,1082)">
- <circle cx="11" cy="4" r="12" fill="#5b5bd6"/><text x="11" y="9" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">1</text>
+ <circle cx="11" cy="4" r="12" fill="#2f6249"/><text x="11" y="9" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">1</text>
  <text x="32" y="1" font-size="14.5" font-weight="800" fill="#1d2430">During hard exercise</text>
  <text x="32" y="21" font-size="13.5" fill="#1d2430">oxygen can't reach the muscles fast enough</text>
- <circle cx="11" cy="46" r="12" fill="#5b5bd6"/><text x="11" y="51" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">2</text>
+ <circle cx="11" cy="46" r="12" fill="#2f6249"/><text x="11" y="51" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">2</text>
  <text x="32" y="43" font-size="14.5" font-weight="800" fill="#1d2430">Muscles respire anaerobically</text>
  <text x="32" y="63" font-size="13.5" fill="#1d2430">glucose → lactic acid, which causes fatigue</text>
- <circle cx="11" cy="88" r="12" fill="#5b5bd6"/><text x="11" y="93" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">3</text>
+ <circle cx="11" cy="88" r="12" fill="#2f6249"/><text x="11" y="93" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">3</text>
  <text x="32" y="85" font-size="14.5" font-weight="800" fill="#1d2430">Oxygen debt builds up</text>
  <text x="32" y="105" font-size="13.5" fill="#1d2430">the extra oxygen needed to remove the lactic acid</text>
- <circle cx="11" cy="130" r="12" fill="#5b5bd6"/><text x="11" y="135" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">4</text>
+ <circle cx="11" cy="130" r="12" fill="#2f6249"/><text x="11" y="135" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">4</text>
  <text x="32" y="127" font-size="14.5" font-weight="800" fill="#1d2430">Recovery after exercise</text>
  <text x="32" y="147" font-size="13.5" fill="#1d2430">breathe deeply and fast to oxidise the lactic acid</text></g>
 
 <!-- Card E Air pathway -->
-<rect x="40" y="1274" width="920" height="128" rx="20" class="card"/><rect x="40" y="1274" width="6" height="128" rx="3" fill="#5b5bd6"/>
+<rect x="40" y="1274" width="920" height="128" rx="20" class="card"/><rect x="40" y="1274" width="6" height="128" rx="3" fill="#2f6249"/>
 <text x="70" y="1312" class="sect">Air pathway</text>
 <g transform="translate(70,1328)" font-size="15" font-weight="700">
- <g><rect x="0" y="0" width="84" height="34" rx="10" fill="#eeeefb"/><text x="42" y="23" text-anchor="middle" fill="#3b3b86">Larynx</text></g><text x="94" y="23" fill="#9aa0ac">→</text>
- <g><rect x="110" y="0" width="92" height="34" rx="10" fill="#eeeefb"/><text x="156" y="23" text-anchor="middle" fill="#3b3b86">Trachea</text></g><text x="212" y="23" fill="#9aa0ac">→</text>
- <g><rect x="228" y="0" width="92" height="34" rx="10" fill="#eeeefb"/><text x="274" y="23" text-anchor="middle" fill="#3b3b86">Bronchi</text></g><text x="330" y="23" fill="#9aa0ac">→</text>
- <g><rect x="346" y="0" width="124" height="34" rx="10" fill="#eeeefb"/><text x="408" y="23" text-anchor="middle" fill="#3b3b86">Bronchioles</text></g><text x="480" y="23" fill="#9aa0ac">→</text>
- <g><rect x="496" y="0" width="90" height="34" rx="10" fill="#eeeefb"/><text x="541" y="23" text-anchor="middle" fill="#3b3b86">Alveoli</text></g></g>
+ <g><rect x="0" y="0" width="84" height="34" rx="10" fill="#e8efe9"/><text x="42" y="23" text-anchor="middle" fill="#244c39">Larynx</text></g><text x="94" y="23" fill="#9aa0ac">→</text>
+ <g><rect x="110" y="0" width="92" height="34" rx="10" fill="#e8efe9"/><text x="156" y="23" text-anchor="middle" fill="#244c39">Trachea</text></g><text x="212" y="23" fill="#9aa0ac">→</text>
+ <g><rect x="228" y="0" width="92" height="34" rx="10" fill="#e8efe9"/><text x="274" y="23" text-anchor="middle" fill="#244c39">Bronchi</text></g><text x="330" y="23" fill="#9aa0ac">→</text>
+ <g><rect x="346" y="0" width="124" height="34" rx="10" fill="#e8efe9"/><text x="408" y="23" text-anchor="middle" fill="#244c39">Bronchioles</text></g><text x="480" y="23" fill="#9aa0ac">→</text>
+ <g><rect x="496" y="0" width="90" height="34" rx="10" fill="#e8efe9"/><text x="541" y="23" text-anchor="middle" fill="#244c39">Alveoli</text></g></g>
 <text x="70" y="1384" class="lab">The trachea has cartilage rings and a ciliated lining; the cilia sweep mucus and trapped dust up to the throat.</text>
 
 <!-- Card F Tobacco -->
-<rect x="40" y="1422" width="920" height="278" rx="20" class="card"/><rect x="40" y="1422" width="6" height="278" rx="3" fill="#5b5bd6"/>
+<rect x="40" y="1422" width="920" height="278" rx="20" class="card"/><rect x="40" y="1422" width="6" height="278" rx="3" fill="#2f6249"/>
 <text x="70" y="1462" class="sect">Tobacco smoke: three toxins</text>
 <g transform="translate(70,1484)" font-size="14">
  <rect x="0" y="0" width="274" height="186" rx="14" fill="#faf9ff" stroke="#e7e7f3" stroke-width="1.2"/>
- <text x="18" y="32" font-size="16" font-weight="800" fill="#5b5bd6">Nicotine</text>
+ <text x="18" y="32" font-size="16" font-weight="800" fill="#2f6249">Nicotine</text>
  <text x="18" y="62" class="ink">Addictive.</text>
  <text x="18" y="88" class="ink">Increases heart rate and</text>
  <text x="18" y="108" class="ink">blood pressure.</text>
  <text x="18" y="138" class="ink">Increases the risk of</text>
  <text x="18" y="158" class="ink">heart disease.</text>
  <rect x="292" y="0" width="274" height="186" rx="14" fill="#faf9ff" stroke="#e7e7f3" stroke-width="1.2"/>
- <text x="310" y="32" font-size="16" font-weight="800" fill="#5b5bd6">Tar</text>
+ <text x="310" y="32" font-size="16" font-weight="800" fill="#2f6249">Tar</text>
  <text x="310" y="62" class="ink">A carcinogen that causes</text>
  <text x="310" y="82" class="ink">lung cancer.</text>
  <text x="310" y="108" class="ink">Destroys cilia and makes</text>
@@ -176,7 +176,7 @@ svg=f'''<svg viewBox="0 0 1000 1736" xmlns="http://www.w3.org/2000/svg" font-fam
  <text x="310" y="148" class="ink">chronic bronchitis. Damages</text>
  <text x="310" y="168" class="ink">alveoli, causing emphysema.</text>
  <rect x="584" y="0" width="274" height="186" rx="14" fill="#faf9ff" stroke="#e7e7f3" stroke-width="1.2"/>
- <text x="602" y="32" font-size="16" font-weight="800" fill="#5b5bd6">Carbon monoxide</text>
+ <text x="602" y="32" font-size="16" font-weight="800" fill="#2f6249">Carbon monoxide</text>
  <text x="602" y="62" class="ink">Binds irreversibly to</text>
  <text x="602" y="82" class="ink">haemoglobin, forming</text>
  <text x="602" y="102" class="ink">carboxyhaemoglobin,</text>

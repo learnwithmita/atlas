@@ -12,7 +12,7 @@ OUT = os.path.join(ROOT, "docs/guides/nutrition-villus.svg")
 
 INK = "#1d2430"
 GREY = "#5e6673"
-ACCENT = "#5b5bd6"
+ACCENT = "#2f6249"
 WALL = "#d98b78"
 FILL = "#f6d9d0"
 RED = "#d14b5a"

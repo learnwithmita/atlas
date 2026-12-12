@@ -15,7 +15,7 @@ def dot(cx,cy,r,fill,stroke=None):
 def dots(pts,r,fill,stroke=None):
     return "".join(dot(x,y,r,fill,stroke) for x,y in pts)
 
-IND="#5b5bd6"; WATER="#5aa0e6"; SOL="#e07a86"; ION="#2fae77"; GREEN="#2e7d5b"; RED="#d0514a"; YEL="#ffd84d"
+IND="#2f6249"; WATER="#5aa0e6"; SOL="#e07a86"; ION="#2fae77"; GREEN="#2e7d5b"; RED="#d0514a"; YEL="#ffd84d"
 PANEL='fill="#f6f8fc" stroke="#e4e8f1" stroke-width="1.4"'
 MEM=f'stroke="#9aa3b2" stroke-width="2.4" stroke-dasharray="3,7" stroke-linecap="round"'
 
@@ -64,8 +64,8 @@ def defn(x,y,name,lines,tag):
     for ln in lines:
         t+=f'<text x="{x}" y="{yy}" font-size="14" fill="#1d2430">{ln}</text>'; yy+=20
     tw=len(tag)*6.6+24
-    t+=f'<rect x="{x}" y="{yy-2}" width="{tw:.0f}" height="26" rx="8" fill="#eeeefb"/>'
-    t+=f'<text x="{x+12}" y="{yy+16}" font-size="12.5" font-weight="700" fill="#3b3b86">{tag}</text>'
+    t+=f'<rect x="{x}" y="{yy-2}" width="{tw:.0f}" height="26" rx="8" fill="#e8efe9"/>'
+    t+=f'<text x="{x+12}" y="{yy+16}" font-size="12.5" font-weight="700" fill="#244c39">{tag}</text>'
     return t
 
 # ---- plant cell osmosis states (local box ~150x150) ----
@@ -115,14 +115,14 @@ svg=f'''<svg viewBox="0 0 1000 1392" xmlns="http://www.w3.org/2000/svg" font-fam
   .ink{{fill:#1d2430}}.ink2{{fill:#5e6673}}.body{{font-size:15px;font-weight:500;fill:#1d2430}}
  </style>
 </defs>
-<rect width="1000" height="1392" fill="#f7f7fb"/>
+<rect width="1000" height="1392" fill="#f7f9f7"/>
 <text x="40" y="66" font-size="40" font-weight="800" fill="#1d2430">Movement of Substances</text>
-<rect x="40" y="84" width="228" height="30" rx="15" fill="#eeeefb"/>
-<text x="56" y="105" font-size="14" font-weight="700" fill="#5b5bd6" letter-spacing="1.4">BIOLOGY · AT A GLANCE</text>
+<rect x="40" y="84" width="228" height="30" rx="15" fill="#e8efe9"/>
+<text x="56" y="105" font-size="14" font-weight="700" fill="#2f6249" letter-spacing="1.4">BIOLOGY · AT A GLANCE</text>
 <text x="960" y="70" text-anchor="end" font-size="15" font-weight="600" fill="#5e6673">G3 Biology · summary</text>
 
 <!-- Card A: three processes -->
-<rect x="40" y="140" width="920" height="476" rx="20" class="card"/><rect x="40" y="140" width="6" height="476" rx="3" fill="#5b5bd6"/>
+<rect x="40" y="140" width="920" height="476" rx="20" class="card"/><rect x="40" y="140" width="6" height="476" rx="3" fill="#2f6249"/>
 <text x="70" y="180" class="sect">The three processes</text>
 <text x="70" y="204" class="sub">HOW SUBSTANCES MOVE IN AND OUT OF CELLS</text>
 <g transform="translate(70,224)">{p_diffusion()}</g>
@@ -133,7 +133,7 @@ svg=f'''<svg viewBox="0 0 1000 1392" xmlns="http://www.w3.org/2000/svg" font-fam
 {defn(662,408,"Active transport",["Movement of particles against the","gradient, from lower to higher","concentration, using energy."],"Against the gradient · Uses energy")}
 
 <!-- Card B: osmosis in living cells -->
-<rect x="40" y="636" width="920" height="470" rx="20" class="card"/><rect x="40" y="636" width="6" height="470" rx="3" fill="#5b5bd6"/>
+<rect x="40" y="636" width="920" height="470" rx="20" class="card"/><rect x="40" y="636" width="6" height="470" rx="3" fill="#2f6249"/>
 <text x="70" y="676" class="sect">Osmosis in living cells</text>
 <text x="70" y="700" class="sub">PLANT CELL (HAS A WALL) · NO BURSTING</text>
 <g transform="translate(96,718)">{plant_cell("turgid")}</g>{cellcap(171,900,"Turgid","In water: vacuole swells,")}<text x="171" y="937" text-anchor="middle" font-size="12.5" fill="#5e6673">pushes on the wall, firm</text>
@@ -146,23 +146,23 @@ svg=f'''<svg viewBox="0 0 1000 1392" xmlns="http://www.w3.org/2000/svg" font-fam
 <g transform="translate(878,724)"><g transform="scale(0.62)">{rbc_cell("shrunken")}</g></g><text x="926" y="852" text-anchor="middle" font-size="13" font-weight="800" fill="#1d2430">Concentrated</text><text x="926" y="871" text-anchor="middle" font-size="12" fill="#5e6673">shrinks, crinkled</text>
 
 <!-- Card C: where it matters -->
-<rect x="40" y="1126" width="920" height="232" rx="20" class="card"/><rect x="40" y="1126" width="6" height="232" rx="3" fill="#5b5bd6"/>
+<rect x="40" y="1126" width="920" height="232" rx="20" class="card"/><rect x="40" y="1126" width="6" height="232" rx="3" fill="#2f6249"/>
 <text x="70" y="1166" class="sect">Where it matters</text>
 <g transform="translate(70,1186)" font-size="14">
  <rect x="0" y="0" width="274" height="140" rx="14" fill="#faf9ff" stroke="#e7e7f3" stroke-width="1.2"/>
- <text x="18" y="30" font-size="15" font-weight="800" fill="#5b5bd6">Diffusion</text>
+ <text x="18" y="30" font-size="15" font-weight="800" fill="#2f6249">Diffusion</text>
  <text x="18" y="56" class="ink">Oxygen and carbon dioxide are</text>
  <text x="18" y="74" class="ink">exchanged at the alveoli.</text>
  <text x="18" y="100" class="ink">Digested food is absorbed in</text>
  <text x="18" y="118" class="ink">the small intestine.</text>
  <rect x="292" y="0" width="274" height="140" rx="14" fill="#faf9ff" stroke="#e7e7f3" stroke-width="1.2"/>
- <text x="310" y="30" font-size="15" font-weight="800" fill="#5b5bd6">Osmosis</text>
+ <text x="310" y="30" font-size="15" font-weight="800" fill="#2f6249">Osmosis</text>
  <text x="310" y="56" class="ink">Water is absorbed from the soil</text>
  <text x="310" y="74" class="ink">into root hair cells.</text>
  <text x="310" y="100" class="ink">Keeps plant cells turgid to</text>
  <text x="310" y="118" class="ink">support the plant.</text>
  <rect x="584" y="0" width="274" height="140" rx="14" fill="#faf9ff" stroke="#e7e7f3" stroke-width="1.2"/>
- <text x="602" y="30" font-size="15" font-weight="800" fill="#5b5bd6">Active transport</text>
+ <text x="602" y="30" font-size="15" font-weight="800" fill="#2f6249">Active transport</text>
  <text x="602" y="56" class="ink">Mineral ions are absorbed into</text>
  <text x="602" y="74" class="ink">root hair cells.</text>
  <text x="602" y="100" class="ink">Glucose is absorbed in the villi</text>

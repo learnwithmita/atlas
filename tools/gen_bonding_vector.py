@@ -5,7 +5,7 @@
   - dot-cross-covalent : H2, H2O, CH4, CO2 dot-and-cross
 These are built as vector (not AI art) because image models misrender electron
 counts, and the counts are exactly what G3 examines. House style: indigo accent
-#5b5bd6, dots = one atom's electrons, crosses = the other's, no em dashes.
+#2f6249, dots = one atom's electrons, crosses = the other's, no em dashes.
 Emits one SVG per diagram to docs/guides/_vec_*.svg.
 """
 import math, os
@@ -13,11 +13,11 @@ import math, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "docs", "guides")
 
-IND = "#5b5bd6"
+IND = "#2f6249"
 INK = "#1d2430"
 GREY = "#5e6673"
-TINT = "#eeeefb"
-DOTC = "#3f3fae"     # dot colour (one atom)
+TINT = "#e8efe9"
+DOTC = "#1f4d37"     # dot colour (one atom)
 CRSC = "#c0453f"     # cross colour (other atom)
 MINUS = chr(8722)
 FONT = "Helvetica, Arial, sans-serif"

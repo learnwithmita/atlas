@@ -3,7 +3,7 @@
 
 Two A4 pages (1000 x 1414, the A4 ratio). All apparatus is drawn as clean
 vector line art (no photos), styled to match the Biology summary sheets:
-white cards on #f7f7fb, single indigo accent (#5b5bd6), indigo-tint info boxes.
+white cards on #f7f9f7, single indigo accent (#2f6249), indigo-tint info boxes.
 
 Page 1: measuring apparatus, drying gases, collecting gases, following a rate.
 Page 2: separating mixtures (filtration, fractional distillation, separating
@@ -35,12 +35,12 @@ def apimg(name, x, y, w, h):
     uri = "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode()
     return (f'<image x="{x}" y="{y}" width="{w}" height="{h}" href="{uri}" '
             f'preserveAspectRatio="xMidYMid meet"/>')
-IND = "#5b5bd6"      # single accent
+IND = "#2f6249"      # single accent
 INK = "#1d2430"      # body ink / glass outlines
 GREY = "#5e6673"
-LIQ = "#d7ddf7"      # liquid fill (indigo tint)
+LIQ = "#d9e7de"      # liquid fill (indigo tint)
 WATER = "#cfe0f3"    # water fill (blue tint)
-TINT = "#eeeefb"     # info-box background (matches bio sheets)
+TINT = "#e8efe9"     # info-box background (matches bio sheets)
 YEL = "#fff3bf"      # reserved: one "exam catch" highlight per page
 YINK = "#6b5300"
 PAGE_W, PAGE_H = 1000, 1414
@@ -72,7 +72,7 @@ def card(x, y, w, h, title, sub=""):
     return s
 
 
-def infobox(x, y, w, s, h=28, bg=TINT, fill="#3b3b86", size=13):
+def infobox(x, y, w, s, h=28, bg=TINT, fill="#244c39", size=13):
     out = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="8" fill="{bg}"/>'
     out += f'<text x="{x+14}" y="{y+h/2+4.5}" font-size="{size}" font-weight="700" fill="{fill}">{s}</text>'
     return out
@@ -289,7 +289,7 @@ def page_frame(body, n):
   .sub{{font-size:12.5px;font-weight:700;fill:#5e6673;letter-spacing:1px}}
  </style>
 </defs>
-<rect width="{PAGE_W}" height="{PAGE_H}" fill="#f7f7fb"/>
+<rect width="{PAGE_W}" height="{PAGE_H}" fill="#f7f9f7"/>
 {body}
 </svg>'''
 
@@ -310,7 +310,7 @@ p1 = f'''
 {trow(70,356,["Volume of liquid (rough)","measuring cylinder","least accurate"],[300,340,240],bold=True)}
 {trow(70,384,["Fixed volume of liquid","pipette","one fixed volume"],[300,340,240],bold=True)}
 {trow(70,412,["Any accurate volume","burette","titrations"],[300,340,240],bold=True)}
-{infobox(70,424,860,"Accuracy: pipette and burette are more accurate than a measuring cylinder.",22,TINT,"#3b3b86",12.5)}
+{infobox(70,424,860,"Accuracy: pipette and burette are more accurate than a measuring cylinder.",22,TINT,"#244c39",12.5)}
 
 {card(40,476,920,300,"Drying a gas","PASS IT THROUGH A DRYING AGENT")}
 {trow(70,572,["Drying agent","Dries","Cannot dry"],[320,300,260],head=True)}
@@ -319,13 +319,13 @@ p1 = f'''
 {trow(70,636,["fused calcium chloride","most gases","ammonia"],[320,300,260],bold=True)}
 {trow(70,664,["calcium oxide","neutral + basic gases","acidic gases"],[320,300,260],bold=True)}
 {infobox(70,676,860,"Exam catch: ammonia is the awkward one. Only calcium oxide can dry ammonia.",30,YEL,YINK,13)}
-{infobox(70,714,860,"Calcium oxide cannot dry acidic gases (carbon dioxide, sulfur dioxide, hydrogen chloride).",26,TINT,"#3b3b86",12.5)}
+{infobox(70,714,860,"Calcium oxide cannot dry acidic gases (carbon dioxide, sulfur dioxide, hydrogen chloride).",26,TINT,"#244c39",12.5)}
 
 {card(40,796,920,340,"Collecting a gas","CHOOSE BY SOLUBILITY AND DENSITY")}
 {gas_jar(90,872,"water","e.g. hydrogen, oxygen")}
 {gas_jar(420,872,"up","e.g. carbon dioxide")}
 {gas_jar(750,872,"down","e.g. ammonia")}
-{infobox(70,1092,860,"A very soluble gas cannot be collected over water: collect it by displacement of air instead.",30,TINT,"#3b3b86",12.5)}
+{infobox(70,1092,860,"A very soluble gas cannot be collected over water: collect it by displacement of air instead.",30,TINT,"#244c39",12.5)}
 
 {card(40,1156,920,200,"Following the rate of a reaction","WHEN A GAS IS GIVEN OFF")}
 {txt(84,1256,"Volume of gas vs time", 15, "800", INK)}
@@ -359,10 +359,10 @@ p2 = f'''
 {txt(430,784,"        distance moved by the solvent front", 15, "800", INK)}
 <line x1="430" y1="769" x2="792" y2="769" stroke="{INK}" stroke-width="1.6"/>
 {txt(430,814,"= a  ÷  b   ·   always less than 1   ·   no units", 13.5, "600", GREY)}
-{infobox(430,838,500,"Same Rf as a known sample (same solvent) = likely the same substance.",30,TINT,"#3b3b86",12.5)}
-{infobox(430,878,500,"A pure substance gives a single spot; a mixture gives more than one.",30,TINT,"#3b3b86",12.5)}
+{infobox(430,838,500,"Same Rf as a known sample (same solvent) = likely the same substance.",30,TINT,"#244c39",12.5)}
+{infobox(430,878,500,"A pure substance gives a single spot; a mixture gives more than one.",30,TINT,"#244c39",12.5)}
 {infobox(430,918,500,"Locating agent: makes colourless spots visible so their Rf can be measured.",30,YEL,YINK,12.5)}
-{txt(110,1000,"Measure from the baseline to the centre of each spot, not the top of the paper.",12.5,"700","#3b3b86")}
+{txt(110,1000,"Measure from the baseline to the centre of each spot, not the top of the paper.",12.5,"700","#244c39")}
 
 {card(40,1098,920,276,"Purity from melting and boiling points","PURE = SHARP AND FIXED")}
 {purity_graph(90,1188)}
@@ -371,7 +371,7 @@ p2 = f'''
 {txt(410,1236,"Impurity", 15, "800", INK)}
 {txt(410,1258,"lowers the melting point and spreads it over a range;", 12.5, "500", GREY)}
 {txt(410,1276,"raises the boiling point", 12.5, "500", GREY)}
-{infobox(70,1320,860,"Why it matters: foodstuffs and medicines must be pure, impurities may be toxic and the dose must be known.",34,TINT,"#3b3b86",12.5)}
+{infobox(70,1320,860,"Why it matters: foodstuffs and medicines must be pure, impurities may be toxic and the dose must be known.",34,TINT,"#244c39",12.5)}
 '''
 
 os.makedirs(os.path.join(ROOT, "docs/guides"), exist_ok=True)

@@ -15,7 +15,7 @@ W, H = 2000, 2000
 PAD = 430  # side margins so labels never clip
 INK = "#1d2430"
 GREY = "#5e6673"
-ACCENT = "#5b5bd6"
+ACCENT = "#2f6249"
 
 b64 = base64.b64encode(open(RAW, "rb").read()).decode()
 

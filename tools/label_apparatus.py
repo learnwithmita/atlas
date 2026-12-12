@@ -11,7 +11,7 @@ Renders assets/diagrams/<name>-labelled.png via qlmanage + sips.
 import base64, os, subprocess, sys, tempfile
 
 ROOT = "/Users/ramita/Desktop/atlas"
-IND, INK, GREY = "#5b5bd6", "#1d2430", "#5e6673"
+IND, INK, GREY = "#2f6249", "#1d2430", "#5e6673"
 LEAD = "#2b3240"  # dark leader line, drawn over a white casing so it never vanishes
 
 # label = (text_x, text_y, anchor_px_x, anchor_px_y, "Title", "subtitle", anchor)

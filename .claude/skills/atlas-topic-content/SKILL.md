@@ -50,7 +50,7 @@ These are the rules that were repeatedly corrected by hand — follow them up fr
 - **Biology:** spell out **oxygen** and **carbon dioxide** in prose (not O₂/CO₂).
   **Chemistry:** formulae ARE the content, so use them (H₂SO₄, CO₂, mol/dm³),
   with correct subscripts/superscripts and state symbols in the notes/sheets.
-- **Highlighting is yellow only.** The one brand accent is indigo (`#5b5bd6`);
+- **Highlighting is yellow only.** The one brand accent is forest green, never blue, forest-green or purple (`#2f6249`);
   highlights/emphasis boxes use yellow/amber. Apple-minimalist and calm, never
   Duolingo-loud. Never introduce new accent colours.
 - **Mark-scheme wording & keywords.** Bold the keywords an examiner looks for.
@@ -107,8 +107,8 @@ A single, dense one-page revision sheet per topic.
     Pro PDF download (so it prints cleanly and isn't tiny).
 - **Build tool:** `tools/gen_<topic>_summary.py` (copy an existing one such as
   `tools/gen_nutrition_summary.py`). It emits the SVG(s) to `docs/guides/`.
-  Pages are A4 `viewBox="0 0 1000 1414"`, white cards on `#f7f7fb`, indigo
-  accent `#5b5bd6`, info boxes in indigo-tint `#eeeefb` (match the Bio sheets);
+  Pages are A4 `viewBox="0 0 1000 1414"`, white cards on `#f7f9f7`, forest-green
+  accent `#2f6249`, info boxes in forest-green-tint `#e8efe9` (match the Bio sheets);
   reserve yellow for a true "exam catch" highlight only.
 - **Render recipe (only `qlmanage` + `sips` are on the machine; no rsvg/cairo):**
   for each A4 page SVG, render to a square then crop out the letterbox to a
@@ -123,7 +123,7 @@ A single, dense one-page revision sheet per topic.
   ```
   Always re-render and eyeball a screenshot after each change — the apparatus
   diagrams need visual checking (labels not clipped, nothing overlapping).
-- **Label standard:** leader lines with accent dots (`#5b5bd6`), labels in a
+- **Label standard:** leader lines with accent dots (`#2f6249`), labels in a
   clear sans-serif with a white halo (`stroke="#ffffff" paint-order="stroke"`)
   so they stay legible over the image. Font large enough to read on a phone.
   **Never crop a key diagram's content away**; keep the whole figure. Keep clear
@@ -148,7 +148,7 @@ avoids garbled AI text.
 
 - **House look (chosen):** flat modern science-textbook illustration, soft subtle
   shading, smooth rounded glassware (not harsh CAD lines), pure white background,
-  single indigo accent `#5b5bd6`, everything else neutral.
+  single forest-green accent `#2f6249`, everything else neutral.
 - **Every prompt must say:** "no text, no labels, no numbers anywhere in the
   image" — labels are added later in SVG.
 - Give one prompt per diagram slot, each with a shared STYLE preamble, and list
