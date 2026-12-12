@@ -1,0 +1,99 @@
+{
+  "id": "0e8a26c4-beac-44f1-871b-1c0b9931f5f5",
+  "name": "Chemical Calculations",
+  "subtopics": [
+    {
+      "id": "c606222a-3ddc-4cdc-92fb-afe69cb802d0",
+      "name": "Formulae and Equation Writing",
+      "sort_order": 0,
+      "learning_outcomes": [
+        {
+          "id": "b025db57-3604-481d-b539-1c1402c121a4",
+          "code": "4.1a",
+          "statement": "state the symbols of the elements and formulae of the compounds mentioned in the syllabus",
+          "frequency_score": 3
+        },
+        {
+          "id": "5a6dd601-8f45-48fe-8bf3-767b1aab3c4f",
+          "code": "4.1b",
+          "statement": "deduce the formulae of simple compounds from the relative numbers of atoms present and vice versa",
+          "frequency_score": 3
+        },
+        {
+          "id": "4bddc04b-f9ce-465f-a0a9-52add285cf55",
+          "code": "4.1c",
+          "statement": "deduce the formulae of ionic compounds from the charges on the ions present and vice versa",
+          "frequency_score": 3
+        },
+        {
+          "id": "dc508f38-5707-4b37-aaab-f379f881ff9c",
+          "code": "4.1d",
+          "statement": "interpret chemical equations with state symbols",
+          "frequency_score": 3
+        },
+        {
+          "id": "fbacab46-8cf4-461f-b2aa-2549bfe9f43c",
+          "code": "4.1e",
+          "statement": "construct chemical equations, with state symbols, including ionic equations.",
+          "frequency_score": 3
+        }
+      ]
+    },
+    {
+      "id": "be573039-242a-4b8b-8023-4ef4042e561f",
+      "name": "The Mole Concept and Stoichiometry",
+      "sort_order": 1,
+      "learning_outcomes": [
+        {
+          "id": "99fd226f-a90d-4abe-b6bc-8eb8911832bf",
+          "code": "4.2a",
+          "statement": "define relative atomic mass, $A_r$",
+          "frequency_score": 3
+        },
+        {
+          "id": "35fb35d2-fc34-4996-a41e-da758eb347c6",
+          "code": "4.2b",
+          "statement": "define relative molecular mass, $M_r$, and calculate relative molecular mass (and relative formula mass) as the sum of relative atomic masses",
+          "frequency_score": 3
+        },
+        {
+          "id": "f99e5806-6ddd-431b-97e0-3a4e71a3f620",
+          "code": "4.2c",
+          "statement": "define the term mole in terms of the Avogadro constant",
+          "frequency_score": 3
+        },
+        {
+          "id": "a00c9d94-b648-40c5-a48f-e1645814d64f",
+          "code": "4.2d",
+          "statement": "calculate the percentage mass of an element in a compound when given appropriate information",
+          "frequency_score": 3
+        },
+        {
+          "id": "dd7b3950-b928-4840-b798-66cad2abb2b7",
+          "code": "4.2e",
+          "statement": "calculate empirical and molecular formulae from relevant data",
+          "frequency_score": 3
+        },
+        {
+          "id": "40cc6d0a-55e0-4bd2-8a0f-25d9d0667040",
+          "code": "4.2f",
+          "statement": "calculate stoichiometric reacting masses and volumes of gases (one mole of gas occupies $24\\text{ dm}^3$ at room temperature and pressure); calculations involving the idea of limiting reactants may be set (knowledge of the gas laws and the calculations of gaseous volumes at different temperatures and pressures are not required)",
+          "frequency_score": 3
+        },
+        {
+          "id": "4661d033-1015-45fc-a613-23063bba788b",
+          "code": "4.2g",
+          "statement": "apply the concept of solution concentration (in $\\text{mol/dm}^3$ or $\\text{g/dm}^3$) to process the results of volumetric experiments (e.g. titration) and to solve simple problems (appropriate guidance will be provided where unfamiliar reactions are involved)",
+          "frequency_score": 3
+        },
+        {
+          "id": "2c4a37af-1521-4dd1-a193-a66cc4f00a4e",
+          "code": "4.2h",
+          "statement": "calculate % yield and % purity.",
+          "frequency_score": 3
+        }
+      ]
+    }
+  ],
+  "sort_order": 3
+}
