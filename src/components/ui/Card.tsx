@@ -4,6 +4,7 @@ import type { ComponentProps } from "react";
 export function Card({ className, ...props }: ComponentProps<"div">) {
   return (
     <div
+      data-card
       className={cn(
         "bg-surface border border-hairline shadow-sm",
         className

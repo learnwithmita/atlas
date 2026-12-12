@@ -58,7 +58,7 @@ export default async function Landing() {
               "radial-gradient(60% 50% at 50% 0%, var(--color-accent-soft) 0%, transparent 70%)",
           }}
         />
-        <div className="mx-auto max-w-4xl px-5 sm:px-8 pt-20 pb-16 text-center">
+        <div className="stagger mx-auto max-w-4xl px-5 sm:px-8 pt-20 pb-16 text-center">
           <span className="inline-flex items-center gap-1.5 rounded-full border border-hairline bg-surface px-3.5 py-1.5 text-sm text-ink-2 mb-8 shadow-xs">
             <Sparkles size={14} className="text-accent" />
             Biology & Chemistry · Built for Singapore
@@ -133,7 +133,7 @@ export default async function Landing() {
       </section>
 
       {/* Features */}
-      <section id="features" className="mx-auto max-w-6xl px-5 sm:px-8 py-20">
+      <section id="features" className="reveal mx-auto max-w-6xl px-5 sm:px-8 py-20">
         <div className="text-center max-w-2xl mx-auto mb-14">
           <h2 className="text-4xl font-semibold text-ink tracking-tight">
             Built by a tutor. Sharpened by AI.
@@ -165,7 +165,7 @@ export default async function Landing() {
       </section>
 
       {/* How it works */}
-      <section id="how" className="mx-auto max-w-6xl px-5 sm:px-8 py-20">
+      <section id="how" className="reveal mx-auto max-w-6xl px-5 sm:px-8 py-20">
         <div className="text-center max-w-2xl mx-auto mb-14">
           <h2 className="text-4xl font-semibold text-ink tracking-tight">
             Three steps to a better grade.
@@ -203,7 +203,7 @@ export default async function Landing() {
       </section>
 
       {/* CTA */}
-      <section className="mx-auto max-w-6xl px-5 sm:px-8 py-10 pb-24">
+      <section className="reveal mx-auto max-w-6xl px-5 sm:px-8 py-10 pb-24">
         <div className="rounded-[28px] bg-ink-static text-white p-12 sm:p-16 text-center relative overflow-hidden">
           <div
             className="absolute inset-0 opacity-80"

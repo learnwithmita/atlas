@@ -19,7 +19,7 @@ export function MasteryBar({
       )}
     >
       <div
-        className="h-full rounded-full transition-[width] duration-700"
+        className="bar-fill h-full rounded-full transition-[width] duration-700"
         style={{
           width: `${v}%`,
           background:

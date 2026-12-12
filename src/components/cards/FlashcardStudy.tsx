@@ -112,9 +112,10 @@ export function FlashcardStudy({
         />
       </div>
 
+      <div key={card.id} className="card-next">
       <button
         onClick={() => setFlipped((f) => !f)}
-        className="w-full min-h-[16rem] rounded-[24px] border border-hairline bg-surface shadow-sm p-8 flex flex-col items-center justify-center text-center transition-colors hover:border-accent/40"
+        className={`${flipped ? "flip-back" : "flip-front"} w-full min-h-[16rem] rounded-[24px] border border-hairline bg-surface shadow-sm p-8 flex flex-col items-center justify-center text-center transition-colors hover:border-accent/40`}
       >
         {card.isNew && (
           <span className="text-xs font-medium text-accent mb-3">New card</span>
@@ -136,6 +137,7 @@ export function FlashcardStudy({
           </span>
         )}
       </button>
+      </div>
 
       {flipped ? (
         <div className="grid grid-cols-3 gap-2 mt-6">

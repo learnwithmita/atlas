@@ -239,9 +239,9 @@ export function GeneratedPracticeSession({
                       className={cn(
                         "w-full text-left rounded-[14px] border p-3 text-[15px] flex gap-2.5 items-start transition disabled:cursor-default",
                         good
-                          ? "border-mint bg-mint/10"
+                          ? "answer-right border-mint bg-mint/10"
                           : bad
-                            ? "border-danger bg-danger/10"
+                            ? "answer-wrong border-danger bg-danger/10"
                             : chosen && !r
                               ? "border-accent"
                               : "border-hairline hover:border-accent"
@@ -257,7 +257,7 @@ export function GeneratedPracticeSession({
                   );
                 })}
                 {r && (
-                  <div className="rounded-[12px] bg-surface-2/60 p-3">
+                  <div className="result-in rounded-[12px] bg-surface-2/60 p-3">
                     <p className="text-sm font-semibold text-ink mb-1">
                       {r.awarded > 0 ? "Correct" : "Not quite"} · {r.awarded}/{r.max}
                     </p>
@@ -329,7 +329,7 @@ export function GeneratedPracticeSession({
                   </div>
                 )}
                 {r && (
-                  <div className="mt-3 rounded-[14px] bg-surface-2/60 p-4">
+                  <div className="result-in mt-3 rounded-[14px] bg-surface-2/60 p-4">
                     <div className="flex items-center justify-between mb-3">
                       <span className="text-2xl font-semibold text-ink tabular-nums">
                         {r.awarded}

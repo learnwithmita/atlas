@@ -20,6 +20,8 @@ export function UpgradeDialog({
   if (!open) return null;
   return (
     <div
+      role="dialog"
+      aria-modal="true"
       className="fixed inset-0 z-50 grid place-items-center bg-ink-static/40 backdrop-blur-sm p-5"
       onClick={onClose}
     >
