@@ -1,7 +1,19 @@
 import type { Metadata, Viewport } from "next";
+import { Source_Serif_4 } from "next/font/google";
 import "katex/dist/katex.min.css";
 import "./globals.css";
 import { ServiceWorker } from "@/components/app/ServiceWorker";
+
+// Academic serif for headings only — gives Atlas the voice of real study
+// material (not a generic AI sans). Self-hosted by next/font, headings-only,
+// so body stays system-fast.
+const serif = Source_Serif_4({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-serif",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: "Atlas — Your G3 Biology & Chemistry Tutor",
@@ -38,7 +50,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className="h-full" suppressHydrationWarning>
+    <html lang="en" className={`h-full ${serif.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>

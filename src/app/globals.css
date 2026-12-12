@@ -10,15 +10,15 @@
 
 @theme {
   /* Surfaces */
-  --color-canvas: #fbfbfd; /* page background (light) */
+  --color-canvas: #fbfbf8; /* warm paper white — real study material, not cold AI white */
   --color-surface: #ffffff; /* cards */
-  --color-surface-2: #f5f5f7; /* subtle fills */
+  --color-surface-2: #f3f3ef; /* subtle warm-neutral fills */
   --color-hairline: rgba(0, 0, 0, 0.08);
 
-  /* Text */
-  --color-ink: #1d1d1f; /* primary text */
-  --color-ink-2: #6e6e73; /* secondary */
-  --color-ink-3: #86868b; /* tertiary */
+  /* Text — true neutral ink (no indigo tint), reads like real print */
+  --color-ink: #1a1a19; /* primary text */
+  --color-ink-2: #5c5c57; /* secondary */
+  --color-ink-3: #8a8a83; /* tertiary */
 
   /* Always-dark surface (does NOT invert in dark mode) — for panels that stay
      dark with white text in both themes, e.g. the marketing CTA. */
@@ -38,6 +38,9 @@
   /* Typography — SF Pro on Apple devices, Inter fallback */
   --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display",
     "SF Pro Text", "Inter", system-ui, "Segoe UI", Roboto, sans-serif;
+  /* Academic serif for headings (loaded in layout.tsx via next/font) */
+  --font-display: var(--font-serif), "Source Serif 4", Georgia, Cambria,
+    "Times New Roman", serif;
 
   /* Radii — generous, Apple-like */
   --radius-sm: 10px;
@@ -92,15 +95,15 @@ body {
 h1,
 h2,
 h3 {
-  letter-spacing: -0.025em;
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.014em;
 }
 
-/* Subtle premium gradient text helper */
+/* Was a gradient-text helper (a generic AI tell). Now solid ink, so the serif
+   display carries the emphasis instead. */
 .text-gradient {
-  background: linear-gradient(135deg, var(--color-ink) 0%, var(--color-accent) 140%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--color-ink);
 }
 
 /* Focus ring */

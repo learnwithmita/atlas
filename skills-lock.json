@@ -1,11 +1,18 @@
 {
-  "version": 1,
   "skills": {
     "brag-slim": {
-      "source": "latent-spaces/brag",
-      "sourceType": "github",
+      "computedHash": "5ebbe89632acc969f51b1d8be6115975e5bcf496ef037b59b5326c39c4f55d5b",
       "skillPath": "skills/brag-slim/SKILL.md",
-      "computedHash": "6dab27b4473fb5dd900c383f503e2f65d2f7b089b3cd5fd46b0897ad781a404d"
+      "source": "latent-spaces/brag",
+      "sourceType": "github"
+    },
+    "frontend-design": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
