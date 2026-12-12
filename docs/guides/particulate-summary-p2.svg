@@ -31,9 +31,10 @@
 <text x="84" y="610" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">number of protons in the nucleus (identifies the element)</text>
 <text x="84" y="650" font-size="15" font-weight="800" fill="#1d2430" text-anchor="start">Nucleon (mass) number</text>
 <text x="84" y="672" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">total number of protons + neutrons</text>
-<text x="700" y="620" font-size="46" font-weight="800" fill="#1d2430">
-<tspan font-size="22" dx="0" dy="-16">12</tspan><tspan font-size="22" dx="-24" dy="30">6</tspan><tspan dx="2" dy="-14">C</tspan></text>
-<text x="640" y="665" font-size="12" fill="#5e6673">nucleon number (top), proton number (bottom)</text>
+<text x="720" y="626" font-size="46" font-weight="800" fill="#1d2430">C</text>
+<text x="710" y="601" font-size="22" font-weight="700" fill="#1d2430" text-anchor="end">12</text>
+<text x="710" y="631" font-size="22" font-weight="700" fill="#1d2430" text-anchor="end">6</text>
+<text x="690" y="665" font-size="12" fill="#5e6673">nucleon number (top), proton number (bottom)</text>
 <rect x="70" y="712" width="860" height="34" rx="8" fill="#fff3bf"/><text x="84" y="733.5" font-size="13" font-weight="700" fill="#6b5300">Number of neutrons = nucleon number - proton number.</text>
 
 <rect x="40" y="784" width="920" height="180" rx="20" class="card"/><rect x="40" y="784" width="6" height="180" rx="3" fill="#5b5bd6"/><text x="70" y="824" class="sect">Isotopes</text><text x="70" y="846" class="sub">SAME ELEMENT, DIFFERENT NEUTRONS</text>

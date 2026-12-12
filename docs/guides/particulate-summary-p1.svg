@@ -34,14 +34,14 @@
 <rect x="70" y="836" width="860" height="30" rx="8" fill="#fff3bf"/><text x="84" y="855.5" font-size="13" font-weight="700" fill="#6b5300">Lighter particles (lower molecular mass) diffuse faster; higher temperature = faster diffusion.</text>
 
 <rect x="40" y="904" width="920" height="466" rx="20" class="card"/><rect x="40" y="904" width="6" height="466" rx="3" fill="#5b5bd6"/><text x="70" y="944" class="sect">Diffusion</text><text x="70" y="966" class="sub">PARTICLES SPREAD FROM HIGH TO LOW CONCENTRATION</text>
-<text x="84" y="980" font-size="15" font-weight="800" fill="#1d2430" text-anchor="start">What it is</text>
-<text x="84" y="1002" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">Movement of particles from a region of higher concentration to lower</text>
-<text x="84" y="1020" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">concentration until evenly spread. Happens in liquids and gases.</text>
-<text x="84" y="1064" font-size="15" font-weight="800" fill="#1d2430" text-anchor="start">Evidence</text>
-<text x="84" y="1086" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">Shows particles are moving on their own and have spaces between them.</text>
-<text x="84" y="1130" font-size="15" font-weight="800" fill="#1d2430" text-anchor="start">Everyday examples</text>
-<text x="84" y="1152" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">Smell of perfume / cooking spreading (gas); tea or coffee colour</text>
-<text x="84" y="1170" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">spreading through water (liquid).</text>
-<rect x="70" y="1210" width="860" height="34" rx="8" fill="#eeeefb"/><text x="84" y="1231.5" font-size="12.5" font-weight="700" fill="#3b3b86">Ammonia (Mr 17) diffuses faster than HCl (Mr 36.5): the white ring forms nearer the HCl end.</text>
+<text x="84" y="1000" font-size="15" font-weight="800" fill="#1d2430" text-anchor="start">What it is</text>
+<text x="84" y="1026" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">Movement of particles from a region of higher concentration to lower</text>
+<text x="84" y="1048" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">concentration until evenly spread. Happens in liquids and gases.</text>
+<text x="84" y="1098" font-size="15" font-weight="800" fill="#1d2430" text-anchor="start">Evidence</text>
+<text x="84" y="1124" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">Shows particles are moving on their own and have spaces between them.</text>
+<text x="84" y="1174" font-size="15" font-weight="800" fill="#1d2430" text-anchor="start">Everyday examples</text>
+<text x="84" y="1200" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">Smell of perfume / cooking spreading (gas); tea or coffee colour</text>
+<text x="84" y="1222" font-size="13" font-weight="500" fill="#5e6673" text-anchor="start">spreading through water (liquid).</text>
+<rect x="70" y="1268" width="860" height="34" rx="8" fill="#eeeefb"/><text x="84" y="1289.5" font-size="12.5" font-weight="700" fill="#3b3b86">Ammonia (Mr 17) diffuses faster than HCl (Mr 36.5): the white ring forms nearer the HCl end.</text>
 
 </svg>

@@ -150,15 +150,15 @@ p1 = f'''
 {infobox(70,836,860,"Lighter particles (lower molecular mass) diffuse faster; higher temperature = faster diffusion.",30,YEL,YINK,13)}
 
 {card(40,904,920,466,"Diffusion","PARTICLES SPREAD FROM HIGH TO LOW CONCENTRATION")}
-{txt(84,980,"What it is", 15, "800", INK)}
-{txt(84,1002,"Movement of particles from a region of higher concentration to lower", 13, "500", GREY)}
-{txt(84,1020,"concentration until evenly spread. Happens in liquids and gases.", 13, "500", GREY)}
-{txt(84,1064,"Evidence", 15, "800", INK)}
-{txt(84,1086,"Shows particles are moving on their own and have spaces between them.", 13, "500", GREY)}
-{txt(84,1130,"Everyday examples", 15, "800", INK)}
-{txt(84,1152,"Smell of perfume / cooking spreading (gas); tea or coffee colour", 13, "500", GREY)}
-{txt(84,1170,"spreading through water (liquid).", 13, "500", GREY)}
-{infobox(70,1210,860,"Ammonia (Mr 17) diffuses faster than HCl (Mr 36.5): the white ring forms nearer the HCl end.",34,TINT,"#3b3b86",12.5)}
+{txt(84,1000,"What it is", 15, "800", INK)}
+{txt(84,1026,"Movement of particles from a region of higher concentration to lower", 13, "500", GREY)}
+{txt(84,1048,"concentration until evenly spread. Happens in liquids and gases.", 13, "500", GREY)}
+{txt(84,1098,"Evidence", 15, "800", INK)}
+{txt(84,1124,"Shows particles are moving on their own and have spaces between them.", 13, "500", GREY)}
+{txt(84,1174,"Everyday examples", 15, "800", INK)}
+{txt(84,1200,"Smell of perfume / cooking spreading (gas); tea or coffee colour", 13, "500", GREY)}
+{txt(84,1222,"spreading through water (liquid).", 13, "500", GREY)}
+{infobox(70,1268,860,"Ammonia (Mr 17) diffuses faster than HCl (Mr 36.5): the white ring forms nearer the HCl end.",34,TINT,"#3b3b86",12.5)}
 '''
 
 # ============================ PAGE 2 ============================
@@ -185,9 +185,10 @@ p2 = f'''
 {txt(84,610,"number of protons in the nucleus (identifies the element)", 13, "500", GREY)}
 {txt(84,650,"Nucleon (mass) number", 15, "800", INK)}
 {txt(84,672,"total number of protons + neutrons", 13, "500", GREY)}
-<text x="700" y="620" font-size="46" font-weight="800" fill="{INK}">
-<tspan font-size="22" dx="0" dy="-16">12</tspan><tspan font-size="22" dx="-24" dy="30">6</tspan><tspan dx="2" dy="-14">C</tspan></text>
-<text x="640" y="665" font-size="12" fill="{GREY}">nucleon number (top), proton number (bottom)</text>
+<text x="720" y="626" font-size="46" font-weight="800" fill="{INK}">C</text>
+<text x="710" y="601" font-size="22" font-weight="700" fill="{INK}" text-anchor="end">12</text>
+<text x="710" y="631" font-size="22" font-weight="700" fill="{INK}" text-anchor="end">6</text>
+<text x="690" y="665" font-size="12" fill="{GREY}">nucleon number (top), proton number (bottom)</text>
 {infobox(70,712,860,"Number of neutrons = nucleon number - proton number.",34,YEL,YINK,13)}
 
 {card(40,784,920,180,"Isotopes","SAME ELEMENT, DIFFERENT NEUTRONS")}

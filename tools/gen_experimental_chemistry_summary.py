@@ -13,9 +13,28 @@ Outputs two page SVGs to docs/guides/. A companion render step
 (qlmanage + sips) turns them into 2000x2828 PNG masters and a stacked
 2000x5656 in-app image.
 """
+import base64
+import io
 import os
+from PIL import Image
 
 ROOT = "/Users/ramita/Desktop/atlas"
+DIAG = os.path.join(ROOT, "assets", "diagrams")
+
+
+def apimg(name, x, y, w, h):
+    """Embed a labelled apparatus PNG (Mita's art), auto-cropped to its content
+    and fit inside the box (x,y,w,h) keeping its aspect ratio."""
+    im = Image.open(os.path.join(DIAG, name)).convert("RGB")
+    g = im.convert("L").point(lambda p: 0 if p < 250 else 255)
+    bbox = g.point(lambda p: 255 - p).getbbox()
+    if bbox:
+        im = im.crop(bbox)
+    buf = io.BytesIO()
+    im.save(buf, "PNG")
+    uri = "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode()
+    return (f'<image x="{x}" y="{y}" width="{w}" height="{h}" href="{uri}" '
+            f'preserveAspectRatio="xMidYMid meet"/>')
 IND = "#5b5bd6"      # single accent
 INK = "#1d2430"      # body ink / glass outlines
 GREY = "#5e6673"
@@ -321,10 +340,13 @@ p2 = f'''
 <text x="960" y="52" text-anchor="end" font-size="15" font-weight="600" fill="{GREY}">G3 Chemistry · summary · 2 of 2</text>
 
 {card(40,70,920,566,"Separating mixtures","MATCH THE METHOD TO THE PROPERTY")}
-{filtration(90,150)}
-{frac_distillation(400,146)}
-{sep_funnel(760,150)}
-{trow(70,500,["Mixture","Method"],[300,560],head=True)}
+{apimg("filtration-labelled.png", 48, 150, 300, 300)}
+{apimg("fractional-distillation-labelled.png", 352, 146, 300, 320)}
+{apimg("separating-funnel-labelled.png", 660, 146, 300, 320)}
+{txt(198,476,"Filtration",12.5,"800",INK,"middle")}
+{txt(502,476,"Fractional distillation",12.5,"800",INK,"middle")}
+{txt(810,476,"Separating funnel",12.5,"800",INK,"middle")}
+{trow(70,512,["Mixture","Method"],[300,560],head=True)}
 <line x1="70" y1="510" x2="930" y2="510" stroke="#e4e8f1" stroke-width="1.4"/>
 {trow(70,538,["Solid + solid","dissolve one, filter, then crystallise (or sublimation)"],[300,560],bold=True)}
 {trow(70,566,["Solid + liquid (insoluble)","filtration"],[300,560],bold=True)}
@@ -332,7 +354,7 @@ p2 = f'''
 {trow(70,622,["Liquid + liquid (miscible / immiscible)","fractional distillation / separating funnel"],[300,560],bold=True)}
 
 {card(40,656,920,422,"Paper chromatography and Rf","SEPARATE DISSOLVED SUBSTANCES")}
-{chromatogram(90,720)}
+{apimg("chromatography-labelled.png", 56, 724, 360, 300)}
 {txt(430,760,"Rf = distance moved by the substance", 15, "800", INK)}
 {txt(430,784,"        distance moved by the solvent front", 15, "800", INK)}
 <line x1="430" y1="769" x2="792" y2="769" stroke="{INK}" stroke-width="1.6"/>
