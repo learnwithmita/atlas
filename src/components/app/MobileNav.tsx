@@ -5,7 +5,6 @@ import { usePathname } from "next/navigation";
 import {
   BarChart3,
   BookOpen,
-  GraduationCap,
   Home,
   Layers,
   Library,
@@ -36,7 +35,6 @@ export function MobileNav({
     role === "admin"
       ? [
           { href: "/admin", label: "Analytics", icon: BarChart3 },
-          { href: "/admin/syllabus", label: "Syllabus", icon: GraduationCap },
           { href: "/admin/curriculum", label: "Curriculum", icon: Library },
           { href: "/admin/bank", label: "Bank", icon: BookOpen },
           { href: "/admin/cards", label: "Cards", icon: Layers },

@@ -21,8 +21,8 @@ export default async function AdminContentPage() {
         <p className="text-ink-2 mt-1">
           Upload past papers and mark schemes. Files are stored privately and
           queued for review. To load a <strong>syllabus</strong>, use the{" "}
-          <Link href="/admin/syllabus" className="text-accent hover:underline">
-            Syllabus
+          <Link href="/admin/curriculum" className="text-accent hover:underline">
+            Curriculum
           </Link>{" "}
           page — it builds the curriculum automatically.
         </p>

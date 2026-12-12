@@ -36,8 +36,10 @@ export function StudyStudio({
       key: "notes",
       title: "Revision notes",
       icon: BookText,
-      desc: "Full revision notes covering every learning outcome. Shown to all students. Review them in Student preview.",
+      desc: "Full revision notes covering every learning outcome. Shown to all students.",
       status: hasNotes ? "Published" : "Not published yet",
+      viewHref: hasNotes ? `/learn/notes/${topicId}` : undefined,
+      viewLabel: "Preview notes",
     },
     {
       key: "flashcards",

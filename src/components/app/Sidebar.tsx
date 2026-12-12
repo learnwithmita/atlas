@@ -40,7 +40,7 @@ const tutorNav: NavItem[] = [
 
 const adminNav: NavItem[] = [
   { href: "/admin", label: "Analytics", icon: BarChart3 },
-  { href: "/admin/syllabus", label: "Syllabus", icon: GraduationCap },
+  // Syllabus upload now lives inside Curriculum (it builds the curriculum).
   { href: "/admin/curriculum", label: "Curriculum", icon: Library },
   { href: "/admin/bank", label: "Question Bank", icon: BookOpen },
   { href: "/admin/cards", label: "Flashcards", icon: Layers },
