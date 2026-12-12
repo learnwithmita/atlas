@@ -441,7 +441,7 @@ export async function generateTopicNotes(
 ): Promise<TopicNotes> {
   if (!isGeminiConfigured) throw new Error("GEMINI_API_KEY missing");
 
-  const prompt = `Write concise revision notes for the G3 O-Level science topic "${topicName}".
+  const prompt = `Write concise revision notes for the G3 SEC science topic "${topicName}".
 ${outcomes.length ? `Cover these learning outcomes:\n${outcomes.map((o) => `- ${o}`).join("\n")}` : ""}
 
 Return:
@@ -974,7 +974,7 @@ export async function generateCloze(
 ): Promise<GeneratedCloze[]> {
   if (!isGeminiConfigured) throw new Error("GEMINI_API_KEY missing");
 
-  const prompt = `Create ${count} fill-in-the-blank revision sentences for the G3 O-Level topic "${subtopicName}".
+  const prompt = `Create ${count} fill-in-the-blank revision sentences for the G3 SEC topic "${subtopicName}".
 ${outcomes.length ? `Base them on these learning outcomes:\n${outcomes.map((o) => `- ${o}`).join("\n")}` : ""}
 
 Rules: each sentence must state a key fact and hide ONE important keyword/phrase (the answer a student must recall) by wrapping it in double braces, e.g. "Osmosis moves water across a {{partially permeable}} membrane." The "answer" field = the exact text inside the braces. Keep sentences short and unambiguous, with only ONE blank each. Use British spelling.`;
@@ -1177,7 +1177,7 @@ export async function markOpenEnded(input: {
     };
   }
 
-  const prompt = `You are a Singapore O-Level (G3) examiner. First derive the mark scheme for the question, then mark the student's answer against it.
+  const prompt = `You are a Singapore SEC G3 examiner. First derive the mark scheme for the question, then mark the student's answer against it.
 
 ${NOTATION_NOTE}
 

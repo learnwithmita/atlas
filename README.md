@@ -89,7 +89,7 @@ Restart `npm run dev` after editing `.env.local`.
 
 ### 3. Try it
 
-- Sign up as a **student** → open Home → **Load sample progress** to populate the
+- Sign up as a **student** → answer some practice questions to populate the
   dashboard, streak, and study plan instantly.
 - Go to **Practice** → answer the osmosis question → Atlas marks it like an examiner.
 - Sign up (separately) as an **admin** to see the analytics dashboard.

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Choosing the Right Apparatus — Sec 4 G3 Pure Chemistry (O-Level)
+Choosing the Right Apparatus — Sec 4 G3 Pure Chemistry (SEC)
 Minimal, reel-ready explainer (Reels / TikTok / Shorts safe zone), rendered
 frame-by-frame with Skia and encoded to H.264 MP4 (1080x1920, 9:16, 30 fps).
 Visual rules live in STYLE.md.

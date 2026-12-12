@@ -35,7 +35,6 @@ export function AuthForm({ mode }: { mode: "signin" | "signup" }) {
     { v: "G3", label: "Sec 3–4 (G3)" },
     { v: "G2", label: "Sec 3–4 (G2)" },
     { v: "G1", label: "Sec 3–4 (G1)" },
-    { v: "O", label: "O-Level" },
   ];
   const toggleSubject = (t: string) =>
     setSubjects((cur) =>

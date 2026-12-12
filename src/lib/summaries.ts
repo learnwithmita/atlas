@@ -76,6 +76,17 @@ const TOPIC_SUMMARY_PDF_PAGES: Record<string, string[]> = {
   ],
 };
 
+const CHEMISTRY_SHEETS = new Set([
+  "experimental-chemistry.png",
+  "the-particulate-nature-of-matter.png",
+  "chemical-bonding-and-structure.png",
+]);
+
+/** Subject printed in the watermark footer of a topic's sheet. */
+export function summarySubject(topicId: string): "Biology" | "Chemistry" {
+  return CHEMISTRY_SHEETS.has(TOPIC_SUMMARY_FILES[topicId]) ? "Chemistry" : "Biology";
+}
+
 /** Server-only master filename for a topic's single in-app image, or null. */
 export function summaryFileForTopic(topicId: string): string | null {
   return TOPIC_SUMMARY_FILES[topicId] ?? null;

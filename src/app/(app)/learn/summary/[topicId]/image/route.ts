@@ -6,7 +6,7 @@ import sharp from "sharp";
 import { createClient } from "@/lib/supabase/server";
 import { createServiceClient, isServiceConfigured } from "@/lib/supabase/admin";
 import { getEntitlement } from "@/lib/entitlements";
-import { summaryFileForTopic } from "@/lib/summaries";
+import { summaryFileForTopic, summarySubject } from "@/lib/summaries";
 import { coarseDevice } from "@/lib/request";
 
 export const runtime = "nodejs";
@@ -87,7 +87,7 @@ export async function GET(
     year: "numeric",
   });
   const year = new Date().getFullYear();
-  const line1 = `© ${year} Atlas · G3 Biology — personal study use only. Not to be copied, resold or redistributed.`;
+  const line1 = `© ${year} Atlas · G3 ${summarySubject(topicId)} · personal study use only. Not to be copied, resold or redistributed.`;
   const line2 = `Licensed to ${email} · viewed ${today}`;
 
   // Scale the footer to the master's resolution (masters are 2x, so ~2).

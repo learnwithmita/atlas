@@ -6,17 +6,6 @@ import { revalidatePath } from "next/cache";
 import { getGamification } from "@/lib/data";
 import { earnedBadges, type Reward } from "@/lib/gamification";
 
-/** Fills the current user's dashboard with realistic sample progress. */
-export async function seedDemoProgress() {
-  if (!isSupabaseConfigured) return { error: "Supabase not connected." };
-  const supabase = await createClient();
-  const { error } = await supabase.rpc("seed_demo_progress");
-  if (error) return { error: error.message };
-  revalidatePath("/learn");
-  revalidatePath("/plan");
-  return { ok: true };
-}
-
 /** Student joins a classroom via its invite code. */
 export async function joinClassroom(
   _prev: { error?: string; ok?: boolean } | undefined,

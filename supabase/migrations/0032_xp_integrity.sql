@@ -7,7 +7,7 @@
 --   * call touch_streak() with any p_xp.
 --
 -- After this, XP only moves through touch_streak(), which limits each call and
--- each day. (seed_demo_progress() still writes sample XP by design.)
+-- each day. The "Load sample progress" function is removed.
 --
 -- Re-runnable. Run AFTER 0001.
 -- ============================================================================
@@ -98,3 +98,6 @@ begin
 
   return query select v_streak, v_longest, (select profiles.xp from profiles where id = auth.uid());
 end $$;
+
+-- 4. Remove sample progress: any signed-in student could call it for free XP.
+drop function if exists public.seed_demo_progress();

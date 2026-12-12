@@ -1,4 +1,4 @@
-# Choosing the Right Apparatus — Sec 4 G3 Pure Chemistry (O-Level)
+# Choosing the Right Apparatus — Sec 4 G3 Pure Chemistry (SEC)
 
 This is a 113.6-second minimal explainer reel with a calm female teacher voice-over. It teaches how to measure **time, temperature, mass and volume**, and how to choose between a stopwatch, thermometer, electronic balance, measuring cylinder, burette and volumetric pipette. The visual system is documented in **STYLE.md**, which you can reuse for other videos.
 

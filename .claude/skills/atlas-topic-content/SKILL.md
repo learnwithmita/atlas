@@ -39,8 +39,8 @@ approved standard for the notes/flashcards/summary lane.
 
 These are the rules that were repeatedly corrected by hand — follow them up front.
 
-- **Audience & name.** Singapore **G3** (SEC / O-Level) Biology or Chemistry.
-  Write **"G3"**, never "SEAB" or "O-Level exam board" in anything a student sees.
+- **Audience & name.** Singapore **G3** (SEC) Biology or Chemistry.
+  Write **"G3"**, never "SEAB" or "O-Level" (the exam is now SEC) in anything a student sees.
 - **Proper, full terms.** No vague phrasing, no short forms, no casual wording.
   Write the exact term a mark scheme rewards, in a sentence a student can copy
   into an answer. "Teeth break food into smaller pieces", not "teeth chew food".

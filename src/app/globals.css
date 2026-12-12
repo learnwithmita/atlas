@@ -61,13 +61,13 @@
 }
 .dark {
   color-scheme: dark;
-  --color-canvas: #000000;
-  --color-surface: #1c1c1e;
-  --color-surface-2: #2c2c2e;
+  --color-canvas: #161614; /* warm charcoal, not pure black */
+  --color-surface: #1f1f1c;
+  --color-surface-2: #2a2a26;
   --color-hairline: rgba(255, 255, 255, 0.1);
-  --color-ink: #f5f5f7;
-  --color-ink-2: #aeaeb2;
-  --color-ink-3: #8e8e93;
+  --color-ink: #eeede8;
+  --color-ink-2: #b4b3ac;
+  --color-ink-3: #8f8e87;
   --color-accent: #7c7cf0;
   --color-accent-strong: #9a9af5;
   --color-accent-soft: #1e1e3a;

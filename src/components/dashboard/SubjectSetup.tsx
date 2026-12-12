@@ -16,7 +16,6 @@ const LEVELS = [
   { v: "G3", label: "Sec 3–4 (G3)" },
   { v: "G2", label: "Sec 3–4 (G2)" },
   { v: "G1", label: "Sec 3–4 (G1)" },
-  { v: "O", label: "O-Level" },
 ];
 
 export function SubjectSetup({
@@ -30,7 +29,7 @@ export function SubjectSetup({
 }) {
   const router = useRouter();
   const [picked, setPicked] = useState<string[]>(initial);
-  const [level, setLevel] = useState(initialLevel);
+  const [level, setLevel] = useState(initialLevel === "O" ? "G3" : initialLevel);
   const [error, setError] = useState<string | null>(null);
   const [saved, setSaved] = useState(false);
   const [pending, start] = useTransition();

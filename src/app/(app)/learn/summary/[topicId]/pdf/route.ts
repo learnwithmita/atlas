@@ -4,7 +4,7 @@ import { PDFDocument, StandardFonts, rgb } from "pdf-lib";
 import { createClient } from "@/lib/supabase/server";
 import { createServiceClient, isServiceConfigured } from "@/lib/supabase/admin";
 import { getEntitlement } from "@/lib/entitlements";
-import { summaryPdfPagesForTopic } from "@/lib/summaries";
+import { summaryPdfPagesForTopic, summarySubject } from "@/lib/summaries";
 import { coarseDevice } from "@/lib/request";
 
 export const runtime = "nodejs";
@@ -58,7 +58,7 @@ export async function GET(
   });
   const year = new Date().getFullYear();
   // Helvetica (WinAnsi) cannot encode an em dash, so the footer uses middots.
-  const line1 = `© ${year} Atlas · G3 Biology · personal study use only. Not to be copied, resold or redistributed.`;
+  const line1 = `© ${year} Atlas · G3 ${summarySubject(topicId)} · personal study use only. Not to be copied, resold or redistributed.`;
   const line2 = `Licensed to ${email} · viewed ${today}`;
 
   const pdf = await PDFDocument.create();
