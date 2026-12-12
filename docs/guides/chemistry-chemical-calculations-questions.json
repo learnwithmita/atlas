@@ -6,10 +6,22 @@
       "stem": "State the chemical symbol for the element sodium, and state the formula of the compound sulfuric acid.",
       "marks": 2,
       "type": "structured",
-      "commandWords": ["State"],
+      "commandWords": [
+        "State"
+      ],
       "markScheme": [
-        { "point": "Symbol for sodium is Na (capital N, lower-case a).", "keywords": ["Na"] },
-        { "point": "Formula of sulfuric acid is H₂SO₄.", "keywords": ["H₂SO₄"] }
+        {
+          "point": "Symbol for sodium is Na (capital N, lower-case a).",
+          "keywords": [
+            "Na"
+          ]
+        },
+        {
+          "point": "Formula of sulfuric acid is H₂SO₄.",
+          "keywords": [
+            "H₂SO₄"
+          ]
+        }
       ],
       "modelAnswer": "The symbol for sodium is Na. The formula of sulfuric acid is H₂SO₄.",
       "hint": "One is a two-letter element symbol; the other needs the right subscripts for 2 H, 1 S and 4 O."
@@ -18,34 +30,78 @@
       "stem": "A molecule contains one nitrogen atom and three hydrogen atoms. Deduce its formula. Then state the total number of atoms in one formula unit of magnesium nitrate, Mg(NO₃)₂.",
       "marks": 2,
       "type": "structured",
-      "commandWords": ["Deduce", "State"],
+      "commandWords": [
+        "Deduce",
+        "State"
+      ],
       "markScheme": [
-        { "point": "Formula of the molecule is NH₃.", "keywords": ["NH₃"] },
-        { "point": "Mg(NO₃)₂ contains 1 Mg + 2 N + 6 O = 9 atoms.", "keywords": ["9 atoms", "1 Mg + 2 N + 6 O"] }
+        {
+          "point": "Formula of the molecule is NH₃.",
+          "keywords": [
+            "NH₃"
+          ]
+        },
+        {
+          "point": "Mg(NO₃)₂ contains 1 Mg + 2 N + 6 O = 9 atoms.",
+          "keywords": [
+            "9 atoms",
+            "1 Mg + 2 N + 6 O"
+          ]
+        }
       ],
       "modelAnswer": "The molecule is NH₃. In Mg(NO₃)₂ the 2 outside the bracket multiplies both the N and the three O inside, giving 1 Mg, 2 N and 6 O, which is 9 atoms in total.",
       "hint": "Write the atom counts as subscripts; the bracket subscript multiplies every atom inside it."
     },
     {
-      "stem": "Deduce the formula of the ionic compound formed between iron(III) ions, Fe³⁺, and oxide ions, O²⁻. Show how the charges balance.",
+      "stem": "A metal oxide has the formula M₂O₃. The oxide ion is O²⁻. Deduce the charge on the ion of metal M and explain your answer.",
       "marks": 2,
       "type": "structured",
-      "commandWords": ["Deduce"],
-      "markScheme": [
-        { "point": "Charges balance when 2 Fe³⁺ (total +6) combine with 3 O²⁻ (total −6).", "keywords": ["2 Fe³⁺", "3 O²⁻", "+6", "−6"] },
-        { "point": "Formula is Fe₂O₃.", "keywords": ["Fe₂O₃"] }
+      "commandWords": [
+        "Deduce"
       ],
-      "modelAnswer": "The compound must be neutral overall. Two Fe³⁺ give +6 and three O²⁻ give −6, so the ratio is 2 : 3 and the formula is Fe₂O₃.",
-      "hint": "Make the total positive charge equal the total negative charge, then read off the ion ratio."
+      "markScheme": [
+        {
+          "point": "The three oxide ions give a total charge of 6−.",
+          "keywords": [
+            "total charge of 6−",
+            "6−"
+          ]
+        },
+        {
+          "point": "The two metal ions must total 6+, so each ion of M is 3+.",
+          "keywords": [
+            "3+",
+            "M³⁺"
+          ]
+        }
+      ],
+      "modelAnswer": "Three O²⁻ ions give a total charge of 6−. The compound is neutral, so two ions of M must give 6+. Each ion is M³⁺, with a charge of 3+.",
+      "hint": "Work out the total negative charge first, then share it between the metal ions."
     },
     {
       "stem": "Deduce the formula of aluminium sulfate, formed from aluminium ions, Al³⁺, and sulfate ions, SO₄²⁻.",
       "marks": 2,
       "type": "structured",
-      "commandWords": ["Deduce"],
+      "commandWords": [
+        "Deduce"
+      ],
       "markScheme": [
-        { "point": "Two Al³⁺ (total +6) balance three SO₄²⁻ (total −6).", "keywords": ["Two Al³⁺", "three SO₄²⁻", "+6", "−6"] },
-        { "point": "Formula is Al₂(SO₄)₃ with brackets around the sulfate group.", "keywords": ["Al₂(SO₄)₃", "brackets"] }
+        {
+          "point": "Two Al³⁺ (total +6) balance three SO₄²⁻ (total −6).",
+          "keywords": [
+            "Two Al³⁺",
+            "three SO₄²⁻",
+            "+6",
+            "−6"
+          ]
+        },
+        {
+          "point": "Formula is Al₂(SO₄)₃ with brackets around the sulfate group.",
+          "keywords": [
+            "Al₂(SO₄)₃",
+            "brackets"
+          ]
+        }
       ],
       "modelAnswer": "Al³⁺ has charge +3 and SO₄²⁻ has charge −2. The smallest whole-number balance is two Al³⁺ (+6) with three SO₄²⁻ (−6), so the formula is Al₂(SO₄)₃, with brackets because the sulfate group appears three times.",
       "hint": "Balance +3 against −2 using the smallest whole numbers, and bracket the polyatomic ion."
@@ -54,10 +110,24 @@
       "stem": "A student is given the unfamiliar equation Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s). State the mole ratio of zinc to copper, and state what the symbol (s) beside Cu tells you about the copper.",
       "marks": 2,
       "type": "structured",
-      "commandWords": ["State"],
+      "commandWords": [
+        "State"
+      ],
       "markScheme": [
-        { "point": "Mole ratio of Zn : Cu = 1 : 1.", "keywords": ["1 : 1", "Mole ratio"] },
-        { "point": "(s) shows the copper is formed as a solid.", "keywords": ["solid", "(s)"] }
+        {
+          "point": "Mole ratio of Zn : Cu = 1 : 1.",
+          "keywords": [
+            "1 : 1",
+            "Mole ratio"
+          ]
+        },
+        {
+          "point": "(s) shows the copper is formed as a solid.",
+          "keywords": [
+            "solid",
+            "(s)"
+          ]
+        }
       ],
       "modelAnswer": "All the coefficients are 1, so the mole ratio of Zn to Cu is 1 : 1. The state symbol (s) shows that the copper is produced as a solid.",
       "hint": "Read the ratio from the coefficients; the state symbol on Cu tells you its physical state."
@@ -66,11 +136,34 @@
       "stem": "Construct the balanced chemical equation, with state symbols, for solid magnesium reacting with hydrochloric acid to form magnesium chloride solution and hydrogen gas.",
       "marks": 3,
       "type": "structured",
-      "commandWords": ["Construct"],
+      "commandWords": [
+        "Construct"
+      ],
       "markScheme": [
-        { "point": "Correct formulae: Mg + HCl → MgCl₂ + H₂.", "keywords": ["Mg", "HCl", "MgCl₂", "H₂"] },
-        { "point": "Correctly balanced with 2HCl on the left.", "keywords": ["2HCl", "balanced"] },
-        { "point": "Correct state symbols: Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g).", "keywords": ["(s)", "(aq)", "(g)"] }
+        {
+          "point": "Correct formulae: Mg + HCl → MgCl₂ + H₂.",
+          "keywords": [
+            "Mg",
+            "HCl",
+            "MgCl₂",
+            "H₂"
+          ]
+        },
+        {
+          "point": "Correctly balanced with 2HCl on the left.",
+          "keywords": [
+            "2HCl",
+            "balanced"
+          ]
+        },
+        {
+          "point": "Correct state symbols: Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g).",
+          "keywords": [
+            "(s)",
+            "(aq)",
+            "(g)"
+          ]
+        }
       ],
       "modelAnswer": "Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g). Check: 1 Mg, 2 H and 2 Cl on each side.",
       "hint": "Write correct formulae first, balance only with big numbers (2HCl), then add state symbols."
@@ -79,10 +172,26 @@
       "stem": "Write the ionic equation, with state symbols, for the precipitation of barium sulfate from barium ions and sulfate ions, and for the precipitation of lead(II) iodide from lead(II) ions and iodide ions.",
       "marks": 2,
       "type": "structured",
-      "commandWords": ["Write"],
+      "commandWords": [
+        "Write"
+      ],
       "markScheme": [
-        { "point": "Barium sulfate: Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s).", "keywords": ["Ba²⁺(aq)", "SO₄²⁻(aq)", "BaSO₄(s)"] },
-        { "point": "Lead(II) iodide: Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s).", "keywords": ["Pb²⁺(aq)", "2I⁻(aq)", "PbI₂(s)"] }
+        {
+          "point": "Barium sulfate: Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s).",
+          "keywords": [
+            "Ba²⁺(aq)",
+            "SO₄²⁻(aq)",
+            "BaSO₄(s)"
+          ]
+        },
+        {
+          "point": "Lead(II) iodide: Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s).",
+          "keywords": [
+            "Pb²⁺(aq)",
+            "2I⁻(aq)",
+            "PbI₂(s)"
+          ]
+        }
       ],
       "modelAnswer": "Barium sulfate: Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s). Lead(II) iodide: Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s). Only the ions that form the precipitate are shown, and the charges balance on each side.",
       "hint": "Show only the ions that form the solid; include the 2 in front of I⁻ so the charges balance."
@@ -91,10 +200,25 @@
       "stem": "Balance the following equation for the combustion of aluminium and add state symbols: Al + O₂ → Al₂O₃.",
       "marks": 2,
       "type": "structured",
-      "commandWords": ["Balance"],
+      "commandWords": [
+        "Balance"
+      ],
       "markScheme": [
-        { "point": "Balanced equation: 4Al + 3O₂ → 2Al₂O₃.", "keywords": ["4Al", "3O₂", "2Al₂O₃"] },
-        { "point": "State symbols: 4Al(s) + 3O₂(g) → 2Al₂O₃(s).", "keywords": ["(s)", "(g)"] }
+        {
+          "point": "Balanced equation: 4Al + 3O₂ → 2Al₂O₃.",
+          "keywords": [
+            "4Al",
+            "3O₂",
+            "2Al₂O₃"
+          ]
+        },
+        {
+          "point": "State symbols: 4Al(s) + 3O₂(g) → 2Al₂O₃(s).",
+          "keywords": [
+            "(s)",
+            "(g)"
+          ]
+        }
       ],
       "modelAnswer": "4Al(s) + 3O₂(g) → 2Al₂O₃(s). Check: 4 Al and 6 O on each side.",
       "hint": "Do not change any subscripts; balance Al and O using only the big numbers, then add state symbols."
@@ -103,23 +227,54 @@
       "stem": "Define relative atomic mass, Ar.",
       "marks": 2,
       "type": "structured",
-      "commandWords": ["Define"],
+      "commandWords": [
+        "Define"
+      ],
       "markScheme": [
-        { "point": "The average mass of one atom of the element.", "keywords": ["average mass of one atom"] },
-        { "point": "Compared to 1/12 of the mass of one atom of carbon-12.", "keywords": ["1/12", "carbon-12"] }
+        {
+          "point": "The average mass of one atom of the element.",
+          "keywords": [
+            "average mass of one atom"
+          ]
+        },
+        {
+          "point": "Compared to 1/12 of the mass of one atom of carbon-12.",
+          "keywords": [
+            "1/12",
+            "carbon-12"
+          ]
+        }
       ],
       "modelAnswer": "The relative atomic mass, Ar, is the average mass of one atom of the element compared to 1/12 of the mass of one atom of carbon-12. It has no units.",
       "hint": "You must include the word average and the carbon-12 standard; Ar has no units."
     },
     {
-      "stem": "Calculate the relative molecular mass, Mr, of magnesium nitrate, Mg(NO₃)₂. (Ar: Mg = 24, N = 14, O = 16)",
+      "stem": "Calculate the relative formula mass, Mr, of magnesium nitrate, Mg(NO₃)₂. (Ar: Mg = 24, N = 14, O = 16)",
       "marks": 3,
       "type": "structured",
-      "commandWords": ["Calculate"],
+      "commandWords": [
+        "Calculate"
+      ],
       "markScheme": [
-        { "point": "Mg: 1 x 24 = 24.", "keywords": ["1 x 24 = 24"] },
-        { "point": "N: 2 x 14 = 28 and O: 6 x 16 = 96 (the bracket doubles both).", "keywords": ["2 x 14 = 28", "6 x 16 = 96"] },
-        { "point": "Mr = 24 + 28 + 96 = 148.", "keywords": ["148"] }
+        {
+          "point": "Mg: 1 x 24 = 24.",
+          "keywords": [
+            "1 x 24 = 24"
+          ]
+        },
+        {
+          "point": "N: 2 x 14 = 28 and O: 6 x 16 = 96 (the bracket doubles both).",
+          "keywords": [
+            "2 x 14 = 28",
+            "6 x 16 = 96"
+          ]
+        },
+        {
+          "point": "Mr = 24 + 28 + 96 = 148.",
+          "keywords": [
+            "148"
+          ]
+        }
       ],
       "modelAnswer": "The bracket subscript 2 multiplies the N and the three O inside. Mg: 1 x 24 = 24; N: 2 x 14 = 28; O: 6 x 16 = 96. Mr = 24 + 28 + 96 = 148.",
       "hint": "The 2 outside the bracket doubles both the N and the three O atoms; add all the Ar x count values."
@@ -128,11 +283,29 @@
       "stem": "Calculate the total number of atoms in 0.1 mol of carbon dioxide, CO₂. (Avogadro constant = 6.02 x 10²³ /mol)",
       "marks": 3,
       "type": "structured",
-      "commandWords": ["Calculate"],
+      "commandWords": [
+        "Calculate"
+      ],
       "markScheme": [
-        { "point": "number of molecules = 0.1 x (6.02 x 10²³) = 6.02 x 10²².", "keywords": ["0.1 x (6.02 x 10²³)", "6.02 x 10²²"] },
-        { "point": "each CO₂ molecule contains 3 atoms.", "keywords": ["3 atoms"] },
-        { "point": "total atoms = 3 x 6.02 x 10²² = 1.806 x 10²³.", "keywords": ["1.806 x 10²³"] }
+        {
+          "point": "number of molecules = 0.1 x (6.02 x 10²³) = 6.02 x 10²².",
+          "keywords": [
+            "0.1 x (6.02 x 10²³)",
+            "6.02 x 10²²"
+          ]
+        },
+        {
+          "point": "each CO₂ molecule contains 3 atoms.",
+          "keywords": [
+            "3 atoms"
+          ]
+        },
+        {
+          "point": "total atoms = 3 x 6.02 x 10²² = 1.806 x 10²³.",
+          "keywords": [
+            "1.806 x 10²³"
+          ]
+        }
       ],
       "modelAnswer": "number of molecules = moles x Avogadro constant = 0.1 x (6.02 x 10²³) = 6.02 x 10²². Each CO₂ molecule contains 3 atoms (1 C + 2 O), so total atoms = 3 x 6.02 x 10²² = 1.806 x 10²³.",
       "hint": "Find the number of molecules first, then multiply by the number of atoms in one CO₂ molecule."
@@ -141,12 +314,35 @@
       "stem": "Ammonium sulfate has the formula (NH₄)₂SO₄. (a) Calculate the percentage by mass of nitrogen in it. (b) Calculate the mass of nitrogen in 66 g of ammonium sulfate. (Ar: N = 14, H = 1, S = 32, O = 16)",
       "marks": 4,
       "type": "structured",
-      "commandWords": ["Calculate"],
+      "commandWords": [
+        "Calculate"
+      ],
       "markScheme": [
-        { "point": "Mr of (NH₄)₂SO₄ = (2 x 18) + 32 + (4 x 16) = 132.", "keywords": ["132"] },
-        { "point": "total mass of nitrogen = 2 x 14 = 28.", "keywords": ["2 x 14 = 28"] },
-        { "point": "percentage of N = (28 ÷ 132) x 100% = 21.2%.", "keywords": ["28 ÷ 132", "21.2%"] },
-        { "point": "mass of N in 66 g = (28 ÷ 132) x 66 = 14 g.", "keywords": ["14 g"] }
+        {
+          "point": "Mr of (NH₄)₂SO₄ = (2 x 18) + 32 + (4 x 16) = 132.",
+          "keywords": [
+            "132"
+          ]
+        },
+        {
+          "point": "total mass of nitrogen = 2 x 14 = 28.",
+          "keywords": [
+            "2 x 14 = 28"
+          ]
+        },
+        {
+          "point": "percentage of N = (28 ÷ 132) x 100% = 21.2%.",
+          "keywords": [
+            "28 ÷ 132",
+            "21.2%"
+          ]
+        },
+        {
+          "point": "mass of N in 66 g = (28 ÷ 132) x 66 = 14 g.",
+          "keywords": [
+            "14 g"
+          ]
+        }
       ],
       "modelAnswer": "Mr of (NH₄)₂SO₄ = 2(14 + 4) + 32 + (4 x 16) = 36 + 32 + 64 = 132. There are 2 N atoms, so total mass of N = 2 x 14 = 28. Percentage of N = (28 ÷ 132) x 100% = 21.2%. Mass of N in 66 g = (28 ÷ 132) x 66 = 14 g.",
       "hint": "Use (total Ar of N ÷ Mr) x 100% for the percentage, then apply the same fraction to 66 g for the mass."
@@ -155,11 +351,31 @@
       "stem": "A sample of an iron oxide contains 1.12 g of iron combined with 0.48 g of oxygen. Determine its empirical formula. (Ar: Fe = 56, O = 16)",
       "marks": 3,
       "type": "structured",
-      "commandWords": ["Determine"],
+      "commandWords": [
+        "Determine"
+      ],
       "markScheme": [
-        { "point": "moles Fe = 1.12 ÷ 56 = 0.02; moles O = 0.48 ÷ 16 = 0.03.", "keywords": ["0.02", "0.03"] },
-        { "point": "divide by smallest (0.02): Fe : O = 1 : 1.5, then multiply by 2 to give 2 : 3.", "keywords": ["divide by smallest", "1 : 1.5", "2 : 3"] },
-        { "point": "empirical formula is Fe₂O₃.", "keywords": ["Fe₂O₃"] }
+        {
+          "point": "moles Fe = 1.12 ÷ 56 = 0.02; moles O = 0.48 ÷ 16 = 0.03.",
+          "keywords": [
+            "0.02",
+            "0.03"
+          ]
+        },
+        {
+          "point": "divide by smallest (0.02): Fe : O = 1 : 1.5, then multiply by 2 to give 2 : 3.",
+          "keywords": [
+            "divide by smallest",
+            "1 : 1.5",
+            "2 : 3"
+          ]
+        },
+        {
+          "point": "empirical formula is Fe₂O₃.",
+          "keywords": [
+            "Fe₂O₃"
+          ]
+        }
       ],
       "modelAnswer": "moles of Fe = 1.12 ÷ 56 = 0.02; moles of O = 0.48 ÷ 16 = 0.03. Dividing by the smallest (0.02) gives Fe : O = 1 : 1.5; multiplying both by 2 gives 2 : 3, so the empirical formula is Fe₂O₃.",
       "hint": "Divide each mass by Ar, divide by the smallest, then multiply up because 1.5 is not a whole number."
@@ -168,11 +384,31 @@
       "stem": "A compound is 52.2% carbon, 13.0% hydrogen and 34.8% oxygen by mass. Determine its empirical formula. (Ar: C = 12, H = 1, O = 16)",
       "marks": 3,
       "type": "structured",
-      "commandWords": ["Determine"],
+      "commandWords": [
+        "Determine"
+      ],
       "markScheme": [
-        { "point": "moles: C = 52.2 ÷ 12 = 4.35; H = 13.0 ÷ 1 = 13.0; O = 34.8 ÷ 16 = 2.175.", "keywords": ["4.35", "13.0", "2.175"] },
-        { "point": "divide by smallest (2.175): C : H : O = 2 : 6 : 1.", "keywords": ["divide by smallest", "2 : 6 : 1"] },
-        { "point": "empirical formula is C₂H₆O.", "keywords": ["C₂H₆O"] }
+        {
+          "point": "moles: C = 52.2 ÷ 12 = 4.35; H = 13.0 ÷ 1 = 13.0; O = 34.8 ÷ 16 = 2.175.",
+          "keywords": [
+            "4.35",
+            "13.0",
+            "2.175"
+          ]
+        },
+        {
+          "point": "divide by smallest (2.175): C : H : O = 2 : 6 : 1.",
+          "keywords": [
+            "divide by smallest",
+            "2 : 6 : 1"
+          ]
+        },
+        {
+          "point": "empirical formula is C₂H₆O.",
+          "keywords": [
+            "C₂H₆O"
+          ]
+        }
       ],
       "modelAnswer": "Treating each percentage as a mass in 100 g: moles of C = 52.2 ÷ 12 = 4.35; H = 13.0 ÷ 1 = 13.0; O = 34.8 ÷ 16 = 2.175. Dividing by the smallest (2.175) gives C : H : O = 2 : 6 : 1, so the empirical formula is C₂H₆O.",
       "hint": "Treat each percentage as a mass in 100 g, convert to moles, then divide by the smallest."
@@ -181,11 +417,29 @@
       "stem": "A compound has the empirical formula CH₂O and a relative molecular mass of 180. Determine its molecular formula. (Ar: C = 12, H = 1, O = 16)",
       "marks": 3,
       "type": "structured",
-      "commandWords": ["Determine"],
+      "commandWords": [
+        "Determine"
+      ],
       "markScheme": [
-        { "point": "mass of empirical unit CH₂O = 12 + 2 + 16 = 30.", "keywords": ["CH₂O", "30"] },
-        { "point": "number of units = 180 ÷ 30 = 6.", "keywords": ["180 ÷ 30 = 6"] },
-        { "point": "molecular formula is C₆H₁₂O₆.", "keywords": ["C₆H₁₂O₆"] }
+        {
+          "point": "mass of empirical unit CH₂O = 12 + 2 + 16 = 30.",
+          "keywords": [
+            "CH₂O",
+            "30"
+          ]
+        },
+        {
+          "point": "number of units = 180 ÷ 30 = 6.",
+          "keywords": [
+            "180 ÷ 30 = 6"
+          ]
+        },
+        {
+          "point": "molecular formula is C₆H₁₂O₆.",
+          "keywords": [
+            "C₆H₁₂O₆"
+          ]
+        }
       ],
       "modelAnswer": "The empirical unit CH₂O has a mass of 12 + 2 + 16 = 30. Number of units = 180 ÷ 30 = 6, so the molecular formula is C₆H₁₂O₆.",
       "hint": "Find the mass of the empirical unit, then divide the Mr by it to get the number of units."
@@ -194,11 +448,30 @@
       "stem": "Aluminium burns in oxygen: 4Al(s) + 3O₂(g) → 2Al₂O₃(s). Calculate the mass of aluminium oxide formed when 1.08 g of aluminium reacts completely. (Ar: Al = 27, O = 16)",
       "marks": 3,
       "type": "structured",
-      "commandWords": ["Calculate"],
+      "commandWords": [
+        "Calculate"
+      ],
       "markScheme": [
-        { "point": "moles of Al = 1.08 ÷ 27 = 0.04 mol.", "keywords": ["1.08 ÷ 27 = 0.04"] },
-        { "point": "mole ratio Al : Al₂O₃ = 4 : 2 = 2 : 1, so moles of Al₂O₃ = 0.02 mol.", "keywords": ["4 : 2 = 2 : 1", "0.02 mol"] },
-        { "point": "mass of Al₂O₃ = 0.02 x 102 = 2.04 g.", "keywords": ["0.02 x 102", "2.04 g"] }
+        {
+          "point": "moles of Al = 1.08 ÷ 27 = 0.04 mol.",
+          "keywords": [
+            "1.08 ÷ 27 = 0.04"
+          ]
+        },
+        {
+          "point": "mole ratio Al : Al₂O₃ = 4 : 2 = 2 : 1, so moles of Al₂O₃ = 0.02 mol.",
+          "keywords": [
+            "4 : 2 = 2 : 1",
+            "0.02 mol"
+          ]
+        },
+        {
+          "point": "mass of Al₂O₃ = 0.02 x 102 = 2.04 g.",
+          "keywords": [
+            "0.02 x 102",
+            "2.04 g"
+          ]
+        }
       ],
       "modelAnswer": "moles of Al = 1.08 ÷ 27 = 0.04 mol. The ratio Al : Al₂O₃ is 4 : 2 = 2 : 1, so moles of Al₂O₃ = 0.02 mol. Mr of Al₂O₃ = (2 x 27) + (3 x 16) = 102, so mass = 0.02 x 102 = 2.04 g.",
       "hint": "The ratio is not 1 : 1 here; halve the aluminium moles, then use mass = moles x Mr."
@@ -207,11 +480,30 @@
       "stem": "Calcium carbonate reacts with excess hydrochloric acid: CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g). Calculate the volume of carbon dioxide, in cm³ measured at r.t.p., produced when 0.5 g of calcium carbonate reacts completely. (Ar: Ca = 40, C = 12, O = 16; molar gas volume = 24 000 cm³/mol at r.t.p.)",
       "marks": 3,
       "type": "structured",
-      "commandWords": ["Calculate"],
+      "commandWords": [
+        "Calculate"
+      ],
       "markScheme": [
-        { "point": "moles of CaCO₃ = 0.5 ÷ 100 = 0.005 mol.", "keywords": ["0.5 ÷ 100 = 0.005"] },
-        { "point": "mole ratio CaCO₃ : CO₂ = 1 : 1, so moles of CO₂ = 0.005 mol.", "keywords": ["1 : 1", "0.005 mol"] },
-        { "point": "volume of CO₂ = 0.005 x 24 000 = 120 cm³.", "keywords": ["0.005 x 24 000", "120 cm³"] }
+        {
+          "point": "moles of CaCO₃ = 0.5 ÷ 100 = 0.005 mol.",
+          "keywords": [
+            "0.5 ÷ 100 = 0.005"
+          ]
+        },
+        {
+          "point": "mole ratio CaCO₃ : CO₂ = 1 : 1, so moles of CO₂ = 0.005 mol.",
+          "keywords": [
+            "1 : 1",
+            "0.005 mol"
+          ]
+        },
+        {
+          "point": "volume of CO₂ = 0.005 x 24 000 = 120 cm³.",
+          "keywords": [
+            "0.005 x 24 000",
+            "120 cm³"
+          ]
+        }
       ],
       "modelAnswer": "Mr of CaCO₃ = 100, so moles = 0.5 ÷ 100 = 0.005 mol. The ratio CaCO₃ : CO₂ is 1 : 1, so moles of CO₂ = 0.005 mol. Because the volume is wanted in cm³, use 24 000 cm³/mol: volume = 0.005 x 24 000 = 120 cm³.",
       "hint": "The volume is wanted in cm³, so multiply moles by 24 000, not 24."
@@ -220,11 +512,32 @@
       "stem": "Hydrogen burns in oxygen: 2H₂(g) + O₂(g) → 2H₂O(l). In a reaction 0.5 mol of hydrogen is mixed with 0.2 mol of oxygen. Identify the limiting reactant and calculate the number of moles of water formed.",
       "marks": 3,
       "type": "structured",
-      "commandWords": ["Identify", "Calculate"],
+      "commandWords": [
+        "Identify",
+        "Calculate"
+      ],
       "markScheme": [
-        { "point": "0.5 mol H₂ would need 0.25 mol O₂, but only 0.2 mol O₂ is present.", "keywords": ["would need 0.25 mol O₂", "only 0.2 mol"] },
-        { "point": "so oxygen is the limiting reactant (hydrogen is in excess).", "keywords": ["oxygen is the limiting reactant", "hydrogen is in excess"] },
-        { "point": "moles of H₂O = 0.2 x 2 = 0.4 mol.", "keywords": ["0.2 x 2", "0.4 mol"] }
+        {
+          "point": "0.5 mol H₂ would need 0.25 mol O₂, but only 0.2 mol O₂ is present.",
+          "keywords": [
+            "would need 0.25 mol O₂",
+            "only 0.2 mol"
+          ]
+        },
+        {
+          "point": "so oxygen is the limiting reactant (hydrogen is in excess).",
+          "keywords": [
+            "oxygen is the limiting reactant",
+            "hydrogen is in excess"
+          ]
+        },
+        {
+          "point": "moles of H₂O = 0.2 x 2 = 0.4 mol.",
+          "keywords": [
+            "0.2 x 2",
+            "0.4 mol"
+          ]
+        }
       ],
       "modelAnswer": "From the equation, 0.5 mol H₂ would need 0.25 mol O₂, but only 0.2 mol O₂ is present, so oxygen is the limiting reactant and hydrogen is in excess. Basing the answer on the oxygen: the ratio O₂ : H₂O is 1 : 2, so moles of H₂O = 0.2 x 2 = 0.4 mol.",
       "hint": "Check which reactant runs out first, then base the water on that limiting reactant."
@@ -233,37 +546,89 @@
       "stem": "Iron reacts with excess sulfuric acid: Fe(s) + H₂SO₄(aq) → FeSO₄(aq) + H₂(g). Calculate the volume of hydrogen, measured at r.t.p., produced when 1.4 g of iron reacts completely. (Ar: Fe = 56; molar gas volume = 24 dm³/mol at r.t.p.)",
       "marks": 3,
       "type": "structured",
-      "commandWords": ["Calculate"],
+      "commandWords": [
+        "Calculate"
+      ],
       "markScheme": [
-        { "point": "moles of Fe = 1.4 ÷ 56 = 0.025 mol.", "keywords": ["1.4 ÷ 56 = 0.025"] },
-        { "point": "mole ratio Fe : H₂ = 1 : 1, so moles of H₂ = 0.025 mol.", "keywords": ["1 : 1", "0.025 mol"] },
-        { "point": "volume of H₂ = 0.025 x 24 = 0.6 dm³.", "keywords": ["0.025 x 24", "0.6 dm³"] }
+        {
+          "point": "moles of Fe = 1.4 ÷ 56 = 0.025 mol.",
+          "keywords": [
+            "1.4 ÷ 56 = 0.025"
+          ]
+        },
+        {
+          "point": "mole ratio Fe : H₂ = 1 : 1, so moles of H₂ = 0.025 mol.",
+          "keywords": [
+            "1 : 1",
+            "0.025 mol"
+          ]
+        },
+        {
+          "point": "volume of H₂ = 0.025 x 24 = 0.6 dm³.",
+          "keywords": [
+            "0.025 x 24",
+            "0.6 dm³"
+          ]
+        }
       ],
       "modelAnswer": "moles of Fe = 1.4 ÷ 56 = 0.025 mol. The ratio Fe : H₂ is 1 : 1, so moles of H₂ = 0.025 mol. Volume at r.t.p. = 0.025 x 24 = 0.6 dm³.",
       "hint": "moles = mass ÷ Ar, apply the 1 : 1 ratio, then volume = moles x 24."
     },
     {
-      "stem": "Calculate the concentration, in mol/dm³, of a solution made by dissolving 0.0500 mol of solute in 200 cm³ of solution.",
-      "marks": 2,
+      "stem": "Define the term mole.",
+      "marks": 1,
       "type": "structured",
-      "commandWords": ["Calculate"],
-      "markScheme": [
-        { "point": "convert volume: 200 cm³ = 200 ÷ 1000 = 0.200 dm³.", "keywords": ["200 ÷ 1000", "0.200 dm³"] },
-        { "point": "concentration = 0.0500 ÷ 0.200 = 0.250 mol/dm³.", "keywords": ["0.0500 ÷ 0.200", "0.250 mol/dm³"] }
+      "commandWords": [
+        "Define"
       ],
-      "modelAnswer": "Convert the volume: 200 cm³ = 0.200 dm³. concentration = moles ÷ volume = 0.0500 ÷ 0.200 = 0.250 mol/dm³.",
-      "hint": "Convert cm³ to dm³ by dividing by 1000 first, then concentration = moles ÷ volume."
+      "markScheme": [
+        {
+          "point": "The amount of substance containing 6.02 x 10²³ particles (the Avogadro constant).",
+          "keywords": [
+            "6.02 x 10²³",
+            "Avogadro constant"
+          ]
+        }
+      ],
+      "modelAnswer": "A mole is the amount of substance that contains 6.02 x 10²³ particles, which is the Avogadro constant.",
+      "hint": "Say how many particles it contains and what that number is called."
     },
     {
       "stem": "25.0 cm³ of sodium hydroxide solution is exactly neutralised by 15.0 cm³ of 0.100 mol/dm³ sulfuric acid. The equation is H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l). Calculate the concentration of the sodium hydroxide in mol/dm³.",
       "marks": 4,
       "type": "structured",
-      "commandWords": ["Calculate"],
+      "commandWords": [
+        "Calculate"
+      ],
       "markScheme": [
-        { "point": "moles of H₂SO₄ = 0.100 x (15.0 ÷ 1000) = 0.00150 mol.", "keywords": ["0.100 x (15.0 ÷ 1000)", "0.00150 mol"] },
-        { "point": "mole ratio NaOH : H₂SO₄ = 2 : 1, so moles of NaOH = 2 x 0.00150 = 0.00300 mol.", "keywords": ["2 : 1", "0.00300 mol"] },
-        { "point": "volume of NaOH = 25.0 ÷ 1000 = 0.0250 dm³.", "keywords": ["25.0 ÷ 1000", "0.0250 dm³"] },
-        { "point": "concentration of NaOH = 0.00300 ÷ 0.0250 = 0.120 mol/dm³.", "keywords": ["0.00300 ÷ 0.0250", "0.120 mol/dm³"] }
+        {
+          "point": "moles of H₂SO₄ = 0.100 x (15.0 ÷ 1000) = 0.00150 mol.",
+          "keywords": [
+            "0.100 x (15.0 ÷ 1000)",
+            "0.00150 mol"
+          ]
+        },
+        {
+          "point": "mole ratio NaOH : H₂SO₄ = 2 : 1, so moles of NaOH = 2 x 0.00150 = 0.00300 mol.",
+          "keywords": [
+            "2 : 1",
+            "0.00300 mol"
+          ]
+        },
+        {
+          "point": "volume of NaOH = 25.0 ÷ 1000 = 0.0250 dm³.",
+          "keywords": [
+            "25.0 ÷ 1000",
+            "0.0250 dm³"
+          ]
+        },
+        {
+          "point": "concentration of NaOH = 0.00300 ÷ 0.0250 = 0.120 mol/dm³.",
+          "keywords": [
+            "0.00300 ÷ 0.0250",
+            "0.120 mol/dm³"
+          ]
+        }
       ],
       "modelAnswer": "moles of H₂SO₄ = concentration x volume = 0.100 x (15.0 ÷ 1000) = 0.00150 mol. The ratio NaOH : H₂SO₄ is 2 : 1, so moles of NaOH = 2 x 0.00150 = 0.00300 mol. Volume of NaOH = 25.0 ÷ 1000 = 0.0250 dm³. concentration = 0.00300 ÷ 0.0250 = 0.120 mol/dm³.",
       "hint": "The ratio is 2 : 1, not 1 : 1, so double the acid moles to get the NaOH moles before dividing by its volume."
@@ -272,32 +637,67 @@
       "stem": "A solution of sodium carbonate, Na₂CO₃, has a concentration of 0.200 mol/dm³. Calculate its concentration in g/dm³. (Ar: Na = 23, C = 12, O = 16)",
       "marks": 2,
       "type": "structured",
-      "commandWords": ["Calculate"],
+      "commandWords": [
+        "Calculate"
+      ],
       "markScheme": [
-        { "point": "Mr of Na₂CO₃ = (2 x 23) + 12 + (3 x 16) = 106.", "keywords": ["106"] },
-        { "point": "concentration = 0.200 x 106 = 21.2 g/dm³.", "keywords": ["0.200 x 106", "21.2 g/dm³"] }
+        {
+          "point": "Mr of Na₂CO₃ = (2 x 23) + 12 + (3 x 16) = 106.",
+          "keywords": [
+            "106"
+          ]
+        },
+        {
+          "point": "concentration = 0.200 x 106 = 21.2 g/dm³.",
+          "keywords": [
+            "0.200 x 106",
+            "21.2 g/dm³"
+          ]
+        }
       ],
       "modelAnswer": "Mr of Na₂CO₃ = (2 x 23) + 12 + (3 x 16) = 46 + 12 + 48 = 106. concentration in g/dm³ = concentration in mol/dm³ x Mr = 0.200 x 106 = 21.2 g/dm³.",
       "hint": "Work out the Mr, then multiply the mol/dm³ concentration by it."
     },
     {
-      "stem": "A reaction has a theoretical yield of 25.0 g of product, but only 20.0 g is actually obtained. Calculate the percentage yield.",
-      "marks": 1,
+      "stem": "Define relative molecular mass, Mr.",
+      "marks": 2,
       "type": "structured",
-      "commandWords": ["Calculate"],
-      "markScheme": [
-        { "point": "percentage yield = (20.0 ÷ 25.0) x 100% = 80%.", "keywords": ["20.0 ÷ 25.0", "80%"] }
+      "commandWords": [
+        "Define"
       ],
-      "modelAnswer": "percentage yield = (actual ÷ theoretical) x 100% = (20.0 ÷ 25.0) x 100% = 80%.",
-      "hint": "Divide the actual yield by the theoretical yield (never the other way round) and multiply by 100%."
+      "markScheme": [
+        {
+          "point": "The average mass of one molecule.",
+          "keywords": [
+            "average mass of one molecule"
+          ]
+        },
+        {
+          "point": "Compared to 1/12 of the mass of one atom of carbon-12.",
+          "keywords": [
+            "1/12",
+            "carbon-12"
+          ]
+        }
+      ],
+      "modelAnswer": "The relative molecular mass, Mr, is the average mass of one molecule compared to 1/12 of the mass of one atom of carbon-12.",
+      "hint": "It is a comparison: say what is averaged and what it is compared with."
     },
     {
       "stem": "An 8.0 g sample of impure sodium chloride contains 7.0 g of pure sodium chloride. Calculate the percentage purity.",
       "marks": 1,
       "type": "structured",
-      "commandWords": ["Calculate"],
+      "commandWords": [
+        "Calculate"
+      ],
       "markScheme": [
-        { "point": "percentage purity = (7.0 ÷ 8.0) x 100% = 87.5%.", "keywords": ["7.0 ÷ 8.0", "87.5%"] }
+        {
+          "point": "percentage purity = (7.0 ÷ 8.0) x 100% = 87.5%.",
+          "keywords": [
+            "7.0 ÷ 8.0",
+            "87.5%"
+          ]
+        }
       ],
       "modelAnswer": "percentage purity = (mass of pure substance ÷ total mass of sample) x 100% = (7.0 ÷ 8.0) x 100% = 87.5%.",
       "hint": "Divide the mass of the pure substance by the total sample mass and multiply by 100%."
@@ -306,11 +706,31 @@
       "stem": "0.05 mol of calcium carbonate is heated and decomposes: CaCO₃(s) → CaO(s) + CO₂(g). In practice only 2.24 g of calcium oxide is collected. Calculate the percentage yield. (Ar: Ca = 40, O = 16)",
       "marks": 3,
       "type": "structured",
-      "commandWords": ["Calculate"],
+      "commandWords": [
+        "Calculate"
+      ],
       "markScheme": [
-        { "point": "mole ratio CaCO₃ : CaO = 1 : 1, so theoretical moles of CaO = 0.05 mol.", "keywords": ["1 : 1", "0.05 mol"] },
-        { "point": "theoretical mass of CaO = 0.05 x 56 = 2.8 g.", "keywords": ["0.05 x 56", "2.8 g"] },
-        { "point": "percentage yield = (2.24 ÷ 2.8) x 100% = 80%.", "keywords": ["2.24 ÷ 2.8", "80%"] }
+        {
+          "point": "mole ratio CaCO₃ : CaO = 1 : 1, so theoretical moles of CaO = 0.05 mol.",
+          "keywords": [
+            "1 : 1",
+            "0.05 mol"
+          ]
+        },
+        {
+          "point": "theoretical mass of CaO = 0.05 x 56 = 2.8 g.",
+          "keywords": [
+            "0.05 x 56",
+            "2.8 g"
+          ]
+        },
+        {
+          "point": "percentage yield = (2.24 ÷ 2.8) x 100% = 80%.",
+          "keywords": [
+            "2.24 ÷ 2.8",
+            "80%"
+          ]
+        }
       ],
       "modelAnswer": "The ratio CaCO₃ : CaO is 1 : 1, so 0.05 mol of CaO should form. Mr of CaO = 56, so theoretical mass = 0.05 x 56 = 2.8 g. percentage yield = (2.24 ÷ 2.8) x 100% = 80%.",
       "hint": "Work out the theoretical mass of CaO from the equation first, then use (actual ÷ theoretical) x 100%."

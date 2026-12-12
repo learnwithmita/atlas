@@ -2111,6 +2111,16 @@ export async function serveBankQuestions(
 
   const out: ServedQuestion[] = [];
 
+  // Stored MCQs often put the right answer first, so reorder and relabel.
+  const shuffleOptions = (options: McqOption[]): McqOption[] => {
+    const copy = [...options];
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy.map((o, i) => ({ ...o, label: "ABCDEF"[i] ?? o.label }));
+  };
+
   // 1) AI-generated bank rows (with schemes), least-served first.
   // Tolerate the 0031 columns (options, hint) not existing yet.
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -2141,7 +2151,7 @@ export async function serveBankQuestions(
       topicId: q.topic_id ?? null,
       source: null,
       imageUrl: null,
-      options: Array.isArray(q.options) ? q.options : null,
+      options: Array.isArray(q.options) ? shuffleOptions(q.options) : null,
       hasHint: !!q.hint,
     });
   }

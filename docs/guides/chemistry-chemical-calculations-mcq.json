@@ -8,12 +8,32 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "H₂SO₄", "correct": true, "rationale": "Sulfuric acid has 2 H, 1 S and 4 O atoms: H₂SO₄." },
-        { "label": "B", "text": "H₂SO₃", "correct": false, "rationale": "That is sulfurous acid, which has only 3 oxygen atoms." },
-        { "label": "C", "text": "HSO₄", "correct": false, "rationale": "This has only 1 hydrogen; sulfuric acid has 2." },
-        { "label": "D", "text": "H₂S", "correct": false, "rationale": "That is hydrogen sulfide, which contains no oxygen." }
+        {
+          "label": "A",
+          "text": "H₂SO₃",
+          "correct": false,
+          "rationale": "That is sulfurous acid, which has only 3 oxygen atoms."
+        },
+        {
+          "label": "B",
+          "text": "HSO₄",
+          "correct": false,
+          "rationale": "This has only 1 hydrogen; sulfuric acid has 2."
+        },
+        {
+          "label": "C",
+          "text": "H₂SO₄",
+          "correct": true,
+          "rationale": "Sulfuric acid has 2 H, 1 S and 4 O atoms: H₂SO₄."
+        },
+        {
+          "label": "D",
+          "text": "H₂S",
+          "correct": false,
+          "rationale": "That is hydrogen sulfide, which contains no oxygen."
+        }
       ],
-      "modelAnswer": "A. H₂SO₄"
+      "modelAnswer": "C. H₂SO₄"
     },
     {
       "stem": "Which formula represents carbon monoxide?",
@@ -21,10 +41,30 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "CO", "correct": true, "rationale": "Carbon monoxide is one carbon and one oxygen: CO (capital C, capital O)." },
-        { "label": "B", "text": "Co", "correct": false, "rationale": "Co with a lower-case o is the symbol for the element cobalt, not a compound." },
-        { "label": "C", "text": "CO₂", "correct": false, "rationale": "CO₂ is carbon dioxide, which has two oxygen atoms." },
-        { "label": "D", "text": "C", "correct": false, "rationale": "C alone is the symbol for the element carbon, not a compound." }
+        {
+          "label": "A",
+          "text": "CO",
+          "correct": true,
+          "rationale": "Carbon monoxide is one carbon and one oxygen: CO (capital C, capital O)."
+        },
+        {
+          "label": "B",
+          "text": "Co",
+          "correct": false,
+          "rationale": "Co with a lower-case o is the symbol for the element cobalt, not a compound."
+        },
+        {
+          "label": "C",
+          "text": "CO₂",
+          "correct": false,
+          "rationale": "CO₂ is carbon dioxide, which has two oxygen atoms."
+        },
+        {
+          "label": "D",
+          "text": "C",
+          "correct": false,
+          "rationale": "C alone is the symbol for the element carbon, not a compound."
+        }
       ],
       "modelAnswer": "A. CO"
     },
@@ -34,12 +74,32 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "5", "correct": true, "rationale": "1 Ca + 2 O + 2 H = 5 atoms; the 2 outside the bracket multiplies both O and H." },
-        { "label": "B", "text": "3", "correct": false, "rationale": "This counts one atom of each element (Ca, O, H) and ignores that the bracket doubles the O and H." },
-        { "label": "C", "text": "4", "correct": false, "rationale": "This doubles only one of the atoms inside the bracket instead of both." },
-        { "label": "D", "text": "6", "correct": false, "rationale": "This wrongly multiplies the calcium by the bracket subscript too; only the O and H inside the bracket are doubled." }
+        {
+          "label": "A",
+          "text": "3",
+          "correct": false,
+          "rationale": "This counts one atom of each element (Ca, O, H) and ignores that the bracket doubles the O and H."
+        },
+        {
+          "label": "B",
+          "text": "4",
+          "correct": false,
+          "rationale": "This doubles only one of the atoms inside the bracket instead of both."
+        },
+        {
+          "label": "C",
+          "text": "6",
+          "correct": false,
+          "rationale": "This wrongly multiplies the calcium by the bracket subscript too; only the O and H inside the bracket are doubled."
+        },
+        {
+          "label": "D",
+          "text": "5",
+          "correct": true,
+          "rationale": "1 Ca + 2 O + 2 H = 5 atoms; the 2 outside the bracket multiplies both O and H."
+        }
       ],
-      "modelAnswer": "A. 5"
+      "modelAnswer": "D. 5"
     },
     {
       "stem": "How many oxygen atoms are in one formula unit of calcium nitrate, Ca(NO₃)₂?",
@@ -47,12 +107,32 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "6", "correct": true, "rationale": "The bracket contains 3 O, multiplied by 2 outside, giving 6 oxygen atoms." },
-        { "label": "B", "text": "3", "correct": false, "rationale": "This ignores the 2 outside the bracket." },
-        { "label": "C", "text": "2", "correct": false, "rationale": "This counts only the subscript outside the bracket, not the O inside." },
-        { "label": "D", "text": "5", "correct": false, "rationale": "This adds 3 and 2 instead of multiplying the bracket contents." }
+        {
+          "label": "A",
+          "text": "3",
+          "correct": false,
+          "rationale": "This ignores the 2 outside the bracket."
+        },
+        {
+          "label": "B",
+          "text": "6",
+          "correct": true,
+          "rationale": "The bracket contains 3 O, multiplied by 2 outside, giving 6 oxygen atoms."
+        },
+        {
+          "label": "C",
+          "text": "2",
+          "correct": false,
+          "rationale": "This counts only the subscript outside the bracket, not the O inside."
+        },
+        {
+          "label": "D",
+          "text": "5",
+          "correct": false,
+          "rationale": "This adds 3 and 2 instead of multiplying the bracket contents."
+        }
       ],
-      "modelAnswer": "A. 6"
+      "modelAnswer": "B. 6"
     },
     {
       "stem": "What is the formula of the compound formed from aluminium ions, Al³⁺, and oxide ions, O²⁻?",
@@ -60,12 +140,32 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "Al₂O₃", "correct": true, "rationale": "Two Al³⁺ (+6) balance three O²⁻ (−6), giving Al₂O₃." },
-        { "label": "B", "text": "AlO", "correct": false, "rationale": "A 1 : 1 ratio does not balance +3 against −2." },
-        { "label": "C", "text": "Al₃O₂", "correct": false, "rationale": "The subscripts are swapped the wrong way round." },
-        { "label": "D", "text": "AlO₂", "correct": false, "rationale": "This gives +3 against −4, so the charges do not balance." }
+        {
+          "label": "A",
+          "text": "AlO",
+          "correct": false,
+          "rationale": "A 1 : 1 ratio does not balance +3 against −2."
+        },
+        {
+          "label": "B",
+          "text": "Al₃O₂",
+          "correct": false,
+          "rationale": "The subscripts are swapped the wrong way round."
+        },
+        {
+          "label": "C",
+          "text": "AlO₂",
+          "correct": false,
+          "rationale": "This gives +3 against −4, so the charges do not balance."
+        },
+        {
+          "label": "D",
+          "text": "Al₂O₃",
+          "correct": true,
+          "rationale": "Two Al³⁺ (+6) balance three O²⁻ (−6), giving Al₂O₃."
+        }
       ],
-      "modelAnswer": "A. Al₂O₃"
+      "modelAnswer": "D. Al₂O₃"
     },
     {
       "stem": "Magnesium forms Mg²⁺ ions and chlorine forms Cl⁻ ions. What is the formula of magnesium chloride?",
@@ -73,12 +173,32 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "MgCl₂", "correct": true, "rationale": "One Mg²⁺ (+2) needs two Cl⁻ (−2) to balance: MgCl₂." },
-        { "label": "B", "text": "MgCl", "correct": false, "rationale": "This leaves +2 unbalanced by only −1." },
-        { "label": "C", "text": "Mg₂Cl", "correct": false, "rationale": "The subscripts are swapped; this does not balance the charges." },
-        { "label": "D", "text": "MgCl₃", "correct": false, "rationale": "Three Cl⁻ give −3, which does not balance +2." }
+        {
+          "label": "A",
+          "text": "MgCl",
+          "correct": false,
+          "rationale": "One Cl⁻ gives only 1−, which leaves 1+ of the Mg²⁺ charge unbalanced."
+        },
+        {
+          "label": "B",
+          "text": "MgCl₂",
+          "correct": true,
+          "rationale": "One Mg²⁺ (+2) needs two Cl⁻ (−2) to balance: MgCl₂."
+        },
+        {
+          "label": "C",
+          "text": "Mg₂Cl",
+          "correct": false,
+          "rationale": "The subscripts are swapped; this does not balance the charges."
+        },
+        {
+          "label": "D",
+          "text": "MgCl₃",
+          "correct": false,
+          "rationale": "Three Cl⁻ give −3, which does not balance +2."
+        }
       ],
-      "modelAnswer": "A. MgCl₂"
+      "modelAnswer": "B. MgCl₂"
     },
     {
       "stem": "In the equation 2H₂(g) + O₂(g) → 2H₂O(l), what is the mole ratio of hydrogen to oxygen?",
@@ -86,10 +206,30 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "2 : 1", "correct": true, "rationale": "The coefficients are 2 for H₂ and 1 for O₂, so the ratio is 2 : 1." },
-        { "label": "B", "text": "1 : 2", "correct": false, "rationale": "This reverses the ratio of the two reactants." },
-        { "label": "C", "text": "1 : 1", "correct": false, "rationale": "The coefficients are not equal; H₂ has a coefficient of 2." },
-        { "label": "D", "text": "2 : 2", "correct": false, "rationale": "This uses the coefficient of water, not of oxygen." }
+        {
+          "label": "A",
+          "text": "2 : 1",
+          "correct": true,
+          "rationale": "The coefficients are 2 for H₂ and 1 for O₂, so the ratio is 2 : 1."
+        },
+        {
+          "label": "B",
+          "text": "1 : 2",
+          "correct": false,
+          "rationale": "This reverses the ratio of the two reactants."
+        },
+        {
+          "label": "C",
+          "text": "1 : 1",
+          "correct": false,
+          "rationale": "The coefficients are not equal; H₂ has a coefficient of 2."
+        },
+        {
+          "label": "D",
+          "text": "2 : 3",
+          "correct": false,
+          "rationale": "This compares hydrogen with the total of the reactant coefficients (2 + 1 = 3), not with oxygen."
+        }
       ],
       "modelAnswer": "A. 2 : 1"
     },
@@ -99,12 +239,32 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "Dissolved in water", "correct": true, "rationale": "(aq) means aqueous, that is dissolved in water." },
-        { "label": "B", "text": "A pure liquid", "correct": false, "rationale": "A pure liquid is shown as (l), not (aq)." },
-        { "label": "C", "text": "A gas", "correct": false, "rationale": "A gas is shown as (g)." },
-        { "label": "D", "text": "A solid", "correct": false, "rationale": "A solid is shown as (s)." }
+        {
+          "label": "A",
+          "text": "A pure liquid",
+          "correct": false,
+          "rationale": "A pure liquid is shown as (l), not (aq)."
+        },
+        {
+          "label": "B",
+          "text": "A gas",
+          "correct": false,
+          "rationale": "A gas is shown as (g)."
+        },
+        {
+          "label": "C",
+          "text": "Dissolved in water",
+          "correct": true,
+          "rationale": "(aq) means aqueous, that is dissolved in water."
+        },
+        {
+          "label": "D",
+          "text": "A solid",
+          "correct": false,
+          "rationale": "A solid is shown as (s)."
+        }
       ],
-      "modelAnswer": "A. Dissolved in water"
+      "modelAnswer": "C. Dissolved in water"
     },
     {
       "stem": "Which is the correctly balanced equation for the complete combustion of methane?",
@@ -112,12 +272,32 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "CH₄ + 2O₂ → CO₂ + 2H₂O", "correct": true, "rationale": "There are 1 C, 4 H and 4 O on each side, so it is balanced." },
-        { "label": "B", "text": "CH₄ + O₂ → CO₂ + H₂O", "correct": false, "rationale": "Hydrogen and oxygen are not balanced." },
-        { "label": "C", "text": "CH₄ + O₂ → CO₂ + 2H₂O", "correct": false, "rationale": "Oxygen is not balanced: 2 on the left but 4 on the right." },
-        { "label": "D", "text": "2CH₄ + O₂ → 2CO₂ + 4H₂O", "correct": false, "rationale": "Oxygen is not balanced: 2 on the left but 8 on the right." }
+        {
+          "label": "A",
+          "text": "CH₄ + O₂ → CO₂ + H₂O",
+          "correct": false,
+          "rationale": "Hydrogen and oxygen are not balanced."
+        },
+        {
+          "label": "B",
+          "text": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+          "correct": true,
+          "rationale": "There are 1 C, 4 H and 4 O on each side, so it is balanced."
+        },
+        {
+          "label": "C",
+          "text": "CH₄ + O₂ → CO₂ + 2H₂O",
+          "correct": false,
+          "rationale": "Oxygen is not balanced: 2 on the left but 4 on the right."
+        },
+        {
+          "label": "D",
+          "text": "2CH₄ + O₂ → 2CO₂ + 4H₂O",
+          "correct": false,
+          "rationale": "Oxygen is not balanced: 2 on the left but 8 on the right."
+        }
       ],
-      "modelAnswer": "A. CH₄ + 2O₂ → CO₂ + 2H₂O"
+      "modelAnswer": "B. CH₄ + 2O₂ → CO₂ + 2H₂O"
     },
     {
       "stem": "What is the ionic equation for the neutralisation of an acid by an alkali?",
@@ -125,12 +305,32 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "H⁺(aq) + OH⁻(aq) → H₂O(l)", "correct": true, "rationale": "The spectator ions are removed, leaving the ions that actually react to form water." },
-        { "label": "B", "text": "HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)", "correct": false, "rationale": "This is the full equation; the spectator ions have not been removed." },
-        { "label": "C", "text": "Na⁺(aq) + Cl⁻(aq) → NaCl(aq)", "correct": false, "rationale": "These are the spectator ions, which do not take part in the reaction." },
-        { "label": "D", "text": "H⁺(aq) + OH⁻(aq) → H₂O₂(l)", "correct": false, "rationale": "The product of neutralisation is water, H₂O, not hydrogen peroxide." }
+        {
+          "label": "A",
+          "text": "HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)",
+          "correct": false,
+          "rationale": "This is the full equation; the spectator ions have not been removed."
+        },
+        {
+          "label": "B",
+          "text": "Na⁺(aq) + Cl⁻(aq) → NaCl(aq)",
+          "correct": false,
+          "rationale": "These are the spectator ions, which do not take part in the reaction."
+        },
+        {
+          "label": "C",
+          "text": "H⁺(aq) + OH⁻(aq) → H₂O₂(l)",
+          "correct": false,
+          "rationale": "The product of neutralisation is water, H₂O, not hydrogen peroxide."
+        },
+        {
+          "label": "D",
+          "text": "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+          "correct": true,
+          "rationale": "The spectator ions are removed, leaving the ions that actually react to form water."
+        }
       ],
-      "modelAnswer": "A. H⁺(aq) + OH⁻(aq) → H₂O(l)"
+      "modelAnswer": "D. H⁺(aq) + OH⁻(aq) → H₂O(l)"
     },
     {
       "stem": "Which statement correctly defines relative atomic mass?",
@@ -138,12 +338,32 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "The average mass of one atom compared to 1/12 of the mass of one atom of carbon-12", "correct": true, "rationale": "This is the exact definition of relative atomic mass." },
-        { "label": "B", "text": "The mass of one atom in grams", "correct": false, "rationale": "Relative atomic mass is a ratio with no units, not a mass in grams." },
-        { "label": "C", "text": "The total number of protons and neutrons in an atom", "correct": false, "rationale": "That describes the mass number of one isotope, not the relative atomic mass." },
-        { "label": "D", "text": "The mass of one atom compared to one hydrogen atom", "correct": false, "rationale": "The standard is carbon-12, not hydrogen." }
+        {
+          "label": "A",
+          "text": "The mass of one atom in grams",
+          "correct": false,
+          "rationale": "Relative atomic mass is a ratio with no units, not a mass in grams."
+        },
+        {
+          "label": "B",
+          "text": "The total number of protons and neutrons in an atom",
+          "correct": false,
+          "rationale": "That describes the mass number of one isotope, not the relative atomic mass."
+        },
+        {
+          "label": "C",
+          "text": "The average mass of one atom compared to 1/12 of the mass of one atom of carbon-12",
+          "correct": true,
+          "rationale": "This is the exact definition of relative atomic mass."
+        },
+        {
+          "label": "D",
+          "text": "The mass of one atom compared to one hydrogen atom",
+          "correct": false,
+          "rationale": "The standard is carbon-12, not hydrogen."
+        }
       ],
-      "modelAnswer": "A. The average mass of one atom compared to 1/12 of the mass of one atom of carbon-12"
+      "modelAnswer": "C. The average mass of one atom compared to 1/12 of the mass of one atom of carbon-12"
     },
     {
       "stem": "What is the relative formula mass, Mr, of sodium carbonate, Na₂CO₃? (Ar: Na = 23, C = 12, O = 16)",
@@ -151,10 +371,30 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "106", "correct": true, "rationale": "(2 x 23) + 12 + (3 x 16) = 46 + 12 + 48 = 106." },
-        { "label": "B", "text": "83", "correct": false, "rationale": "This counts only one sodium (23 + 12 + 48)." },
-        { "label": "C", "text": "74", "correct": false, "rationale": "This counts only one oxygen (46 + 12 + 16)." },
-        { "label": "D", "text": "51", "correct": false, "rationale": "This adds each Ar once, ignoring all the subscripts (23 + 12 + 16)." }
+        {
+          "label": "A",
+          "text": "106",
+          "correct": true,
+          "rationale": "(2 x 23) + 12 + (3 x 16) = 46 + 12 + 48 = 106."
+        },
+        {
+          "label": "B",
+          "text": "83",
+          "correct": false,
+          "rationale": "This counts only one sodium (23 + 12 + 48)."
+        },
+        {
+          "label": "C",
+          "text": "74",
+          "correct": false,
+          "rationale": "This counts only one oxygen (46 + 12 + 16)."
+        },
+        {
+          "label": "D",
+          "text": "51",
+          "correct": false,
+          "rationale": "This adds each Ar once, ignoring all the subscripts (23 + 12 + 16)."
+        }
       ],
       "modelAnswer": "A. 106"
     },
@@ -164,10 +404,30 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "63", "correct": true, "rationale": "1 + 14 + (3 x 16) = 1 + 14 + 48 = 63." },
-        { "label": "B", "text": "31", "correct": false, "rationale": "This counts only one oxygen (1 + 14 + 16)." },
-        { "label": "C", "text": "47", "correct": false, "rationale": "This counts only two oxygen atoms (1 + 14 + 32)." },
-        { "label": "D", "text": "79", "correct": false, "rationale": "This adds an extra oxygen (1 + 14 + 64)." }
+        {
+          "label": "A",
+          "text": "63",
+          "correct": true,
+          "rationale": "1 + 14 + (3 x 16) = 1 + 14 + 48 = 63."
+        },
+        {
+          "label": "B",
+          "text": "31",
+          "correct": false,
+          "rationale": "This counts only one oxygen (1 + 14 + 16)."
+        },
+        {
+          "label": "C",
+          "text": "47",
+          "correct": false,
+          "rationale": "This counts only two oxygen atoms (1 + 14 + 32)."
+        },
+        {
+          "label": "D",
+          "text": "79",
+          "correct": false,
+          "rationale": "This adds an extra oxygen (1 + 14 + 64)."
+        }
       ],
       "modelAnswer": "A. 63"
     },
@@ -177,12 +437,32 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "1.505 x 10²³", "correct": true, "rationale": "0.25 x 6.02 x 10²³ = 1.505 x 10²³ molecules." },
-        { "label": "B", "text": "6.02 x 10²³", "correct": false, "rationale": "This forgets to multiply by the 0.25 mol." },
-        { "label": "C", "text": "2.408 x 10²⁴", "correct": false, "rationale": "This divides by 0.25 (multiplying by 4) instead of multiplying by 0.25." },
-        { "label": "D", "text": "1.505 x 10²²", "correct": false, "rationale": "The power of ten is wrong by a factor of ten." }
+        {
+          "label": "A",
+          "text": "6.02 x 10²³",
+          "correct": false,
+          "rationale": "This forgets to multiply by the 0.25 mol."
+        },
+        {
+          "label": "B",
+          "text": "2.408 x 10²⁴",
+          "correct": false,
+          "rationale": "This divides by 0.25 (multiplying by 4) instead of multiplying by 0.25."
+        },
+        {
+          "label": "C",
+          "text": "1.505 x 10²²",
+          "correct": false,
+          "rationale": "The power of ten is wrong by a factor of ten."
+        },
+        {
+          "label": "D",
+          "text": "1.505 x 10²³",
+          "correct": true,
+          "rationale": "0.25 x 6.02 x 10²³ = 1.505 x 10²³ molecules."
+        }
       ],
-      "modelAnswer": "A. 1.505 x 10²³"
+      "modelAnswer": "D. 1.505 x 10²³"
     },
     {
       "stem": "What is the percentage by mass of oxygen in water, H₂O? (Ar: H = 1, O = 16)",
@@ -190,12 +470,32 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "88.9%", "correct": true, "rationale": "Mr = 18, so (16 ÷ 18) x 100% = 88.9%." },
-        { "label": "B", "text": "11.1%", "correct": false, "rationale": "This is the percentage of hydrogen, not oxygen." },
-        { "label": "C", "text": "50%", "correct": false, "rationale": "This counts atoms, not masses; oxygen is far heavier than hydrogen." },
-        { "label": "D", "text": "94.1%", "correct": false, "rationale": "This uses a wrong Mr of 17 (16 + 1, counting only one H), giving 16 ÷ 17 = 94.1%." }
+        {
+          "label": "A",
+          "text": "11.1%",
+          "correct": false,
+          "rationale": "This is the percentage of hydrogen, not oxygen."
+        },
+        {
+          "label": "B",
+          "text": "88.9%",
+          "correct": true,
+          "rationale": "Mr = 18, so (16 ÷ 18) x 100% = 88.9%."
+        },
+        {
+          "label": "C",
+          "text": "33.3%",
+          "correct": false,
+          "rationale": "This counts atoms (1 of the 3 atoms is oxygen) instead of using masses."
+        },
+        {
+          "label": "D",
+          "text": "94.1%",
+          "correct": false,
+          "rationale": "This uses a wrong Mr of 17 (16 + 1, counting only one H), giving 16 ÷ 17 = 94.1%."
+        }
       ],
-      "modelAnswer": "A. 88.9%"
+      "modelAnswer": "B. 88.9%"
     },
     {
       "stem": "What is the percentage by mass of nitrogen in ammonium nitrate, NH₄NO₃? (Mr = 80, Ar of N = 14)",
@@ -203,12 +503,32 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "35%", "correct": true, "rationale": "Two N atoms: (28 ÷ 80) x 100% = 35%." },
-        { "label": "B", "text": "17.5%", "correct": false, "rationale": "This uses only one N atom instead of two." },
-        { "label": "C", "text": "70%", "correct": false, "rationale": "This halves the Mr, using 40 instead of 80, giving 28 ÷ 40 = 70%." },
-        { "label": "D", "text": "28%", "correct": false, "rationale": "This quotes the mass of nitrogen, not its percentage of the Mr." }
+        {
+          "label": "A",
+          "text": "17.5%",
+          "correct": false,
+          "rationale": "This uses only one N atom instead of two."
+        },
+        {
+          "label": "B",
+          "text": "70%",
+          "correct": false,
+          "rationale": "This halves the Mr, using 40 instead of 80, giving 28 ÷ 40 = 70%."
+        },
+        {
+          "label": "C",
+          "text": "35%",
+          "correct": true,
+          "rationale": "Two N atoms: (28 ÷ 80) x 100% = 35%."
+        },
+        {
+          "label": "D",
+          "text": "28%",
+          "correct": false,
+          "rationale": "This quotes the mass of nitrogen, not its percentage of the Mr."
+        }
       ],
-      "modelAnswer": "A. 35%"
+      "modelAnswer": "C. 35%"
     },
     {
       "stem": "A compound contains 0.2 mol of carbon and 0.4 mol of hydrogen. What is its empirical formula?",
@@ -216,12 +536,32 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "CH₂", "correct": true, "rationale": "Dividing by the smallest (0.2) gives C : H = 1 : 2." },
-        { "label": "B", "text": "C₂H₄", "correct": false, "rationale": "This is not the simplest whole-number ratio; it simplifies to CH₂." },
-        { "label": "C", "text": "CH₄", "correct": false, "rationale": "This would need four times as much hydrogen as carbon." },
-        { "label": "D", "text": "C₂H", "correct": false, "rationale": "The ratio is inverted; there is more hydrogen than carbon." }
+        {
+          "label": "A",
+          "text": "C₂H₄",
+          "correct": false,
+          "rationale": "This is not the simplest whole-number ratio; it simplifies to CH₂."
+        },
+        {
+          "label": "B",
+          "text": "CH₄",
+          "correct": false,
+          "rationale": "This would need four times as much hydrogen as carbon."
+        },
+        {
+          "label": "C",
+          "text": "C₂H",
+          "correct": false,
+          "rationale": "The ratio is inverted; there is more hydrogen than carbon."
+        },
+        {
+          "label": "D",
+          "text": "CH₂",
+          "correct": true,
+          "rationale": "Dividing by the smallest (0.2) gives C : H = 1 : 2."
+        }
       ],
-      "modelAnswer": "A. CH₂"
+      "modelAnswer": "D. CH₂"
     },
     {
       "stem": "A compound has the empirical formula CH₂ and a relative molecular mass of 70. What is its molecular formula? (Ar: C = 12, H = 1)",
@@ -229,12 +569,32 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "C₅H₁₀", "correct": true, "rationale": "Empirical mass = 14, and 70 ÷ 14 = 5, so the formula is C₅H₁₀." },
-        { "label": "B", "text": "CH₂", "correct": false, "rationale": "This is the empirical formula and has an Mr of only 14." },
-        { "label": "C", "text": "C₂H₄", "correct": false, "rationale": "This has an Mr of 28, not 70." },
-        { "label": "D", "text": "C₆H₁₂", "correct": false, "rationale": "This has an Mr of 84, which is too large." }
+        {
+          "label": "A",
+          "text": "CH₂",
+          "correct": false,
+          "rationale": "This is the empirical formula and has an Mr of only 14."
+        },
+        {
+          "label": "B",
+          "text": "C₂H₄",
+          "correct": false,
+          "rationale": "This has an Mr of 28, not 70."
+        },
+        {
+          "label": "C",
+          "text": "C₅H₁₀",
+          "correct": true,
+          "rationale": "Empirical mass = 14, and 70 ÷ 14 = 5, so the formula is C₅H₁₀."
+        },
+        {
+          "label": "D",
+          "text": "C₆H₁₂",
+          "correct": false,
+          "rationale": "This has an Mr of 84, which is too large."
+        }
       ],
-      "modelAnswer": "A. C₅H₁₀"
+      "modelAnswer": "C. C₅H₁₀"
     },
     {
       "stem": "How many moles are in 8.0 g of calcium? (Ar: Ca = 40)",
@@ -242,10 +602,30 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "0.2 mol", "correct": true, "rationale": "moles = mass ÷ Ar = 8.0 ÷ 40 = 0.2 mol." },
-        { "label": "B", "text": "5 mol", "correct": false, "rationale": "This divides Ar by mass instead of mass by Ar." },
-        { "label": "C", "text": "320 mol", "correct": false, "rationale": "This multiplies mass by Ar instead of dividing." },
-        { "label": "D", "text": "0.02 mol", "correct": false, "rationale": "The decimal point is misplaced; 8.0 ÷ 40 = 0.2." }
+        {
+          "label": "A",
+          "text": "0.2 mol",
+          "correct": true,
+          "rationale": "moles = mass ÷ Ar = 8.0 ÷ 40 = 0.2 mol."
+        },
+        {
+          "label": "B",
+          "text": "5 mol",
+          "correct": false,
+          "rationale": "This divides Ar by mass instead of mass by Ar."
+        },
+        {
+          "label": "C",
+          "text": "320 mol",
+          "correct": false,
+          "rationale": "This multiplies mass by Ar instead of dividing."
+        },
+        {
+          "label": "D",
+          "text": "0.02 mol",
+          "correct": false,
+          "rationale": "The decimal point is misplaced; 8.0 ÷ 40 = 0.2."
+        }
       ],
       "modelAnswer": "A. 0.2 mol"
     },
@@ -255,12 +635,32 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "6 dm³", "correct": true, "rationale": "volume = moles x 24 = 0.25 x 24 = 6 dm³." },
-        { "label": "B", "text": "96 dm³", "correct": false, "rationale": "This divides 24 by the moles instead of multiplying." },
-        { "label": "C", "text": "0.0104 dm³", "correct": false, "rationale": "This divides the moles by 24 instead of multiplying." },
-        { "label": "D", "text": "24 dm³", "correct": false, "rationale": "This is the volume of 1 mol; it forgets to multiply by 0.25." }
+        {
+          "label": "A",
+          "text": "96 dm³",
+          "correct": false,
+          "rationale": "This divides 24 by the moles instead of multiplying."
+        },
+        {
+          "label": "B",
+          "text": "6 dm³",
+          "correct": true,
+          "rationale": "volume = moles x 24 = 0.25 x 24 = 6 dm³."
+        },
+        {
+          "label": "C",
+          "text": "0.0104 dm³",
+          "correct": false,
+          "rationale": "This divides the moles by 24 instead of multiplying."
+        },
+        {
+          "label": "D",
+          "text": "24 dm³",
+          "correct": false,
+          "rationale": "This is the volume of 1 mol; it forgets to multiply by 0.25."
+        }
       ],
-      "modelAnswer": "A. 6 dm³"
+      "modelAnswer": "B. 6 dm³"
     },
     {
       "stem": "In the reaction N₂ + 3H₂ → 2NH₃, 0.1 mol of nitrogen is mixed with 0.6 mol of hydrogen. Which is the limiting reactant?",
@@ -268,12 +668,32 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "Nitrogen", "correct": true, "rationale": "0.1 mol N₂ needs only 0.3 mol H₂, and 0.6 mol H₂ is available, so nitrogen runs out first." },
-        { "label": "B", "text": "Hydrogen", "correct": false, "rationale": "There is more hydrogen than needed (0.6 mol vs the 0.3 mol required), so it is in excess." },
-        { "label": "C", "text": "Both run out together", "correct": false, "rationale": "They are not present in the exact 1 : 3 ratio, so one must be in excess." },
-        { "label": "D", "text": "Ammonia", "correct": false, "rationale": "Ammonia is the product, not a reactant, so it cannot be the limiting reactant." }
+        {
+          "label": "A",
+          "text": "Hydrogen",
+          "correct": false,
+          "rationale": "There is more hydrogen than needed (0.6 mol vs the 0.3 mol required), so it is in excess."
+        },
+        {
+          "label": "B",
+          "text": "Both run out together",
+          "correct": false,
+          "rationale": "They are not present in the exact 1 : 3 ratio, so one must be in excess."
+        },
+        {
+          "label": "C",
+          "text": "Nitrogen",
+          "correct": true,
+          "rationale": "0.1 mol N₂ needs only 0.3 mol H₂, and 0.6 mol H₂ is available, so nitrogen runs out first."
+        },
+        {
+          "label": "D",
+          "text": "Ammonia",
+          "correct": false,
+          "rationale": "Ammonia is the product, not a reactant, so it cannot be the limiting reactant."
+        }
       ],
-      "modelAnswer": "A. Nitrogen"
+      "modelAnswer": "C. Nitrogen"
     },
     {
       "stem": "How many moles of solute are in 50.0 cm³ of a 0.200 mol/dm³ solution?",
@@ -281,10 +701,30 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "0.01 mol", "correct": true, "rationale": "moles = concentration x volume = 0.200 x (50.0 ÷ 1000) = 0.01 mol." },
-        { "label": "B", "text": "10 mol", "correct": false, "rationale": "This uses the volume in cm³ without converting to dm³." },
-        { "label": "C", "text": "0.1 mol", "correct": false, "rationale": "This divides by 100 instead of 1000 when converting the volume." },
-        { "label": "D", "text": "0.004 mol", "correct": false, "rationale": "This divides volume by concentration instead of multiplying." }
+        {
+          "label": "A",
+          "text": "0.01 mol",
+          "correct": true,
+          "rationale": "moles = concentration x volume = 0.200 x (50.0 ÷ 1000) = 0.01 mol."
+        },
+        {
+          "label": "B",
+          "text": "10 mol",
+          "correct": false,
+          "rationale": "This uses the volume in cm³ without converting to dm³."
+        },
+        {
+          "label": "C",
+          "text": "0.1 mol",
+          "correct": false,
+          "rationale": "This divides by 100 instead of 1000 when converting the volume."
+        },
+        {
+          "label": "D",
+          "text": "0.004 mol",
+          "correct": false,
+          "rationale": "This divides the concentration by the volume in cm³ (0.200 ÷ 50.0) instead of multiplying by the volume in dm³."
+        }
       ],
       "modelAnswer": "A. 0.01 mol"
     },
@@ -294,12 +734,32 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "4.0 g/dm³", "correct": true, "rationale": "concentration in g/dm³ = 0.100 x 40 = 4.0 g/dm³." },
-        { "label": "B", "text": "0.0025 g/dm³", "correct": false, "rationale": "This divides by the Mr instead of multiplying." },
-        { "label": "C", "text": "400 g/dm³", "correct": false, "rationale": "This divides the Mr by the concentration, which is not the right operation." },
-        { "label": "D", "text": "0.100 g/dm³", "correct": false, "rationale": "This just repeats the mol/dm³ value without multiplying by the Mr." }
+        {
+          "label": "A",
+          "text": "0.0025 g/dm³",
+          "correct": false,
+          "rationale": "This divides by the Mr instead of multiplying."
+        },
+        {
+          "label": "B",
+          "text": "4.0 g/dm³",
+          "correct": true,
+          "rationale": "concentration in g/dm³ = 0.100 x 40 = 4.0 g/dm³."
+        },
+        {
+          "label": "C",
+          "text": "400 g/dm³",
+          "correct": false,
+          "rationale": "This divides the Mr by the concentration, which is not the right operation."
+        },
+        {
+          "label": "D",
+          "text": "0.100 g/dm³",
+          "correct": false,
+          "rationale": "This just repeats the mol/dm³ value without multiplying by the Mr."
+        }
       ],
-      "modelAnswer": "A. 4.0 g/dm³"
+      "modelAnswer": "B. 4.0 g/dm³"
     },
     {
       "stem": "A reaction has a theoretical yield of 50 g but only 30 g is actually obtained. What is the percentage yield?",
@@ -307,12 +767,32 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "60%", "correct": true, "rationale": "(actual ÷ theoretical) x 100% = (30 ÷ 50) x 100% = 60%." },
-        { "label": "B", "text": "167%", "correct": false, "rationale": "This inverts the fraction; yield cannot be above 100%." },
-        { "label": "C", "text": "20%", "correct": false, "rationale": "This uses the mass difference (50 − 30 = 20) as if it were a percentage." },
-        { "label": "D", "text": "40%", "correct": false, "rationale": "This finds the percentage lost, (50 − 30) ÷ 50 x 100%, not the yield." }
+        {
+          "label": "A",
+          "text": "167%",
+          "correct": false,
+          "rationale": "This inverts the fraction; yield cannot be above 100%."
+        },
+        {
+          "label": "B",
+          "text": "20%",
+          "correct": false,
+          "rationale": "This uses the mass difference (50 − 30 = 20) as if it were a percentage."
+        },
+        {
+          "label": "C",
+          "text": "40%",
+          "correct": false,
+          "rationale": "This finds the percentage lost, (50 − 30) ÷ 50 x 100%, not the yield."
+        },
+        {
+          "label": "D",
+          "text": "60%",
+          "correct": true,
+          "rationale": "(actual ÷ theoretical) x 100% = (30 ÷ 50) x 100% = 60%."
+        }
       ],
-      "modelAnswer": "A. 60%"
+      "modelAnswer": "D. 60%"
     },
     {
       "stem": "A 20 g sample of impure copper(II) oxide contains 16 g of pure copper(II) oxide. What is the percentage purity?",
@@ -320,10 +800,30 @@
       "marks": 1,
       "commandWords": [],
       "options": [
-        { "label": "A", "text": "80%", "correct": true, "rationale": "(pure mass ÷ total mass) x 100% = (16 ÷ 20) x 100% = 80%." },
-        { "label": "B", "text": "125%", "correct": false, "rationale": "This inverts the fraction; purity cannot be above 100%." },
-        { "label": "C", "text": "4%", "correct": false, "rationale": "This uses the mass of impurity (20 − 16 = 4) as if it were the percentage." },
-        { "label": "D", "text": "20%", "correct": false, "rationale": "This gives the percentage of impurity, not the purity." }
+        {
+          "label": "A",
+          "text": "80%",
+          "correct": true,
+          "rationale": "(pure mass ÷ total mass) x 100% = (16 ÷ 20) x 100% = 80%."
+        },
+        {
+          "label": "B",
+          "text": "125%",
+          "correct": false,
+          "rationale": "This inverts the fraction; purity cannot be above 100%."
+        },
+        {
+          "label": "C",
+          "text": "4%",
+          "correct": false,
+          "rationale": "This uses the mass of impurity (20 − 16 = 4) as if it were the percentage."
+        },
+        {
+          "label": "D",
+          "text": "20%",
+          "correct": false,
+          "rationale": "This gives the percentage of impurity, not the purity."
+        }
       ],
       "modelAnswer": "A. 80%"
     }
